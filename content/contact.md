@@ -27,7 +27,7 @@ For questions about a result, include the report or event link so the tested con
     </span>
   </a>
 
-  <a class="contact-card" href="https://github.com/RIPPERONInCHEEZ/wumbolabs">
+  <a class="contact-card" href="https://github.com/WumboLabs/wumbolabs">
     <span class="contact-icon" aria-hidden="true">↗</span>
     <span>
       <strong>Website source repository</strong>
