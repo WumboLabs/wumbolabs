@@ -1,6 +1,6 @@
 +++
 title = "WELP: Evaluation Methodology"
-description = "WELP v1.7.0 Stable: ordinary Core, opt-in Text Core, evidence verification and limits on deployment comparisons."
+description = "WELP v1.7.1 Stable: how ordinary Core and opt-in Text Core work, how sealed evidence is verified and what deployment comparisons can show."
 template = "methodology.html"
 
 [extra]
@@ -8,7 +8,13 @@ back_label = "Back to Home"
 back_url = "/"
 +++
 
-WELP tests specific model deployments under reproducible conditions. The [v1.7.0 source release](https://github.com/WumboLabs/welp/releases/tag/v1.7.0) was independently verified and is now operational Stable. The [WELP repository](https://github.com/WumboLabs/welp) provides the software, fixtures and tests; the [v1.7.0 specification](https://github.com/WumboLabs/welp/blob/v1.7.0/SPEC.md) defines the methods. Ordinary Core still defaults to `model-baseline/4`. Operators can select `/2` or `/3` explicitly, and historical replay uses each campaign's recorded methodology, fixture and implementation.
+WELP tests specific model deployments under reproducible conditions. The [v1.7.1 source release](https://github.com/WumboLabs/welp/releases/tag/v1.7.1) is the current operational Stable version. The [WELP repository](https://github.com/WumboLabs/welp) provides the software, fixtures and tests; the [v1.7.1 specification](https://github.com/WumboLabs/welp/blob/v1.7.1/SPEC.md) defines the methods.
+
+**What changed in v1.7.1:** This maintenance release fixes verification when a Baseline summary was sealed using a relative campaign path and later opened using the equivalent absolute path, or vice versa. For relative paths, replay starts in the original working directory. WELP checks the manifest and requires an exact match for every reconstructed summary field without rewriting the sealed evidence.
+
+Advanced planning can replay a historical Baseline with its original pinned implementation and fixtures, preserving witness and gate identities. Methodologies, fixtures, scoring, budgets and advancement criteria are unchanged.
+
+Ordinary Core still defaults to `model-baseline/4`. Operators can select `/2` or `/3` explicitly, and historical replay uses each campaign's recorded methodology, fixture and implementation.
 
 Core `/4` retains 59 capability tasks and two separate performance workloads. The nine scoring contracts introduced with `/4` cover:
 
@@ -20,9 +26,9 @@ Ordinary `/4` requires qualified native tool support. Both Baseline and supporte
 
 `model-baseline-text/1` is an explicit opt-in for qualified text deployments without native tool protocol support. It retains 58 capability tasks and two separate performance workloads, omitting the native tool-recovery task. Textual tool proxies do not measure native Tool Use. Text Core does not produce official capability witnesses, authorize Advanced advancement or unlock scored Agentic execution.
 
-The exact v1.7.0 package passed **606 of 606 software checks** and formal offline release validation. Canonical `/4` qualification verified three Baselines and their standard witnesses, plus definitive Advanced executions across two distinct eligible deployments and two distinct routes. Text Core was qualified on specific AMD HIP and NVIDIA CUDA reference configurations. That evidence does not establish compatibility with other configurations or validate model capability beyond the tested tasks.
+The exact v1.7.1 package passed **609/609 software checks** and formal offline release validation. Canonical `/4` qualification verified three Baselines and their standard witnesses, plus definitive Advanced executions across two distinct eligible deployments and two distinct routes. Text Core was qualified on specific AMD HIP and NVIDIA CUDA reference configurations. That evidence does not establish compatibility with other configurations or validate model capability beyond the tested tasks.
 
-Eligible ordinary Core and prospective Text Core results can use the [scientific acceptance and publication process](https://github.com/WumboLabs/welp/blob/v1.7.0/docs/publication.md). It requires verified original evidence, manifest-bound owner scientific acceptance, and separate public-safe publication checks and permissions. Neither source qualification nor Stable promotion publishes individual results, lifts a publication hold or revises historical records.
+Eligible ordinary Core and prospective Text Core results can use the [scientific acceptance and publication process](https://github.com/WumboLabs/welp/blob/v1.7.1/docs/publication.md). It requires verified original evidence, manifest-bound owner scientific acceptance, and separate public-safe publication checks and permissions. Neither source qualification nor Stable promotion publishes individual results, lifts a publication hold or revises historical records.
 
 ## Eight independent sections
 
