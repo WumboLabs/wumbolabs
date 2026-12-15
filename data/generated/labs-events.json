@@ -235,6 +235,9 @@
     },
     "granite-4.0-h-small": {
       "AI PRO R9700": "granite-4-0-h-small-r9700-vulkan-batch13"
+    },
+    "ministral-3-8b-instruct-2512": {
+      "RTX 5070": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13"
     }
   },
   "model_resources": {
@@ -345,6 +348,56 @@
             "url": "#qwen3-4b-rtx5070-cuda-batch12-cont-citation",
             "label": "Cite this event",
             "event": "Qwen3-4B: Model/Core",
+            "date": "2026-12-14",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      }
+    ],
+    "ministral-3-8b-instruct-2512": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/ac532f8df894649766645f98877f90a0bad23ede/models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/REPORT.md",
+            "label": "Original report",
+            "event": "Ministral 3 8B Instruct 2512: Model/Core",
+            "date": "2026-12-14",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/ac532f8df894649766645f98877f90a0bad23ede/models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Ministral 3 8B Instruct 2512: Model/Core",
+            "date": "2026-12-14",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-citation",
+            "label": "Cite this event",
+            "event": "Ministral 3 8B Instruct 2512: Model/Core",
             "date": "2026-12-14",
             "gpu_labels": [
               "RTX 5070"
@@ -6171,9 +6224,49 @@
   "recent_evaluations": [
     "granite-4-0-h-small-r9700-vulkan-batch13",
     "qwen3-4b-rtx5070-cuda-batch12-cont",
-    "gpt-oss-20b-r9700-vulkan-batch13"
+    "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13"
   ],
   "events": [
+    {
+      "event_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+      "slug": "eval-ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+      "model_id": "ministral-3-8b-instruct-2512",
+      "model": "Ministral 3 8B Instruct 2512",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED: partial performance coverage",
+      "event_title": "Ministral 3 8B Instruct 2512: Model/Core",
+      "profile_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14",
+      "profile_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "date": "2026-12-14",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 5070",
+      "catalog_sections": [
+        "Model/Core"
+      ],
+      "event_date": "2026-12-14",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/ac532f8df894649766645f98877f90a0bad23ede/models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/ministral-3-8b-instruct-2512/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070"
+      ],
+      "published_date": "2026-12-15",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/ac532f8df894649766645f98877f90a0bad23ede/models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "granite-4-0-h-small-r9700-vulkan-batch13",
       "slug": "eval-granite-4-0-h-small-r9700-vulkan-batch13",

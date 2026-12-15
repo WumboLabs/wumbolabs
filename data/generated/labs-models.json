@@ -21,6 +21,15 @@
       "latest_evidence_date": "2026-12-14"
     },
     {
+      "model_id": "ministral-3-8b-instruct-2512",
+      "display_name": "Ministral 3 8B Instruct 2512",
+      "page": "/evaluations/ministral-3-8b-instruct-2512/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-14"
+    },
+    {
       "model_id": "qwen3-4b",
       "display_name": "Qwen3-4B",
       "page": "/evaluations/qwen3-4b/",

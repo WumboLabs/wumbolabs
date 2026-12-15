@@ -2,6 +2,16 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-ministral-3-8b-instruct-2512-rtx5070-cuda-batch13": {
+      "file": "data/generated/evaluations-exports/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13.json",
+      "sha256": "8704020c80a544100be3a4aaa64072922f2347ccf110828ba99c5a7178ada53f",
+      "repo": "WumboLabs/evaluations",
+      "ref": "ac532f8df894649766645f98877f90a0bad23ede",
+      "path": "models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/website-publication.json",
+      "resolved_commit": "ac532f8df894649766645f98877f90a0bad23ede",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/ac532f8df894649766645f98877f90a0bad23ede/models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-granite-4-0-h-small-r9700-vulkan-batch13": {
       "file": "data/generated/evaluations-exports/granite-4-0-h-small-r9700-vulkan-batch13.json",
       "sha256": "5898c51ddf9a45b3096079207e0f2d1b4490c4b3e08b9449768a42d83b39bd8d",
@@ -929,6 +939,10 @@
       "campaign": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06"
     },
     {
+      "slug": "eval-ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+      "campaign": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13"
+    },
+    {
       "slug": "eval-muse-glimmer-30b-r9700-hip-high-2026-11-17",
       "campaign": "muse-glimmer-30b-r9700-hip-high-2026-11-17"
     },
@@ -1098,6 +1112,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 67,
-  "model_events": 134
+  "models": 68,
+  "model_events": 135
 }
