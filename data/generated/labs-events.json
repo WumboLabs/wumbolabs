@@ -229,9 +229,65 @@
     },
     "qwen3-4b": {
       "RTX 5070": "qwen3-4b-rtx5070-cuda-batch12-cont"
+    },
+    "gpt-oss-20b": {
+      "AI PRO R9700": "gpt-oss-20b-r9700-vulkan-batch13"
+    },
+    "granite-4.0-h-small": {
+      "AI PRO R9700": "granite-4-0-h-small-r9700-vulkan-batch13"
     }
   },
   "model_resources": {
+    "granite-4.0-h-small": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/REPORT.md",
+            "label": "Original report",
+            "event": "IBM Granite 4.0 H Small: Model/Core and Advanced Long Context",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "IBM Granite 4.0 H Small: Model/Core and Advanced Long Context",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#granite-4-0-h-small-r9700-vulkan-batch13-citation",
+            "label": "Cite this event",
+            "event": "IBM Granite 4.0 H Small: Model/Core and Advanced Long Context",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      }
+    ],
     "qwen3-4b": [
       {
         "key": "reports",
@@ -294,6 +350,56 @@
               "RTX 5070"
             ],
             "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      }
+    ],
+    "gpt-oss-20b": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/gpt-oss-20b/events/gpt-oss-20b-r9700-vulkan-batch13/REPORT.md",
+            "label": "Original report",
+            "event": "GPT-OSS-20B: Model/Core and Advanced Tool Use",
+            "date": "2026-12-14",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "MXFP4: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/gpt-oss-20b/events/gpt-oss-20b-r9700-vulkan-batch13/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "GPT-OSS-20B: Model/Core and Advanced Tool Use",
+            "date": "2026-12-14",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "MXFP4: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#gpt-oss-20b-r9700-vulkan-batch13-citation",
+            "label": "Cite this event",
+            "event": "GPT-OSS-20B: Model/Core and Advanced Tool Use",
+            "date": "2026-12-14",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "MXFP4: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
           }
         ]
       }
@@ -6063,11 +6169,93 @@
     ]
   },
   "recent_evaluations": [
+    "granite-4-0-h-small-r9700-vulkan-batch13",
     "qwen3-4b-rtx5070-cuda-batch12-cont",
-    "sage-evolve-35b-r9700-vulkan-batch12",
-    "flint-r9700-vulkan-batch12-retry"
+    "gpt-oss-20b-r9700-vulkan-batch13"
   ],
   "events": [
+    {
+      "event_id": "granite-4-0-h-small-r9700-vulkan-batch13",
+      "slug": "eval-granite-4-0-h-small-r9700-vulkan-batch13",
+      "model_id": "granite-4.0-h-small",
+      "model": "IBM Granite 4.0 H Small",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+      "event_title": "IBM Granite 4.0 H Small: Model/Core and Advanced Long Context",
+      "profile_id": "granite-4.0-h-small-r9700-vulkan-batch13-not-configurable-2026-12-15",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-15",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Long Context",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-15",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/granite-4-0-h-small/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-15",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "gpt-oss-20b-r9700-vulkan-batch13",
+      "slug": "eval-gpt-oss-20b-r9700-vulkan-batch13",
+      "model_id": "gpt-oss-20b",
+      "model": "GPT-OSS-20B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+      "event_title": "GPT-OSS-20B: Model/Core and Advanced Tool Use",
+      "profile_id": "gpt-oss-20b-r9700-vulkan-batch13-on-2026-12-14",
+      "profile_name": "MXFP4: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-14",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Model/Core",
+        "Tool Use"
+      ],
+      "event_date": "2026-12-14",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/gpt-oss-20b/events/gpt-oss-20b-r9700-vulkan-batch13/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/gpt-oss-20b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-15",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/gpt-oss-20b/events/gpt-oss-20b-r9700-vulkan-batch13/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "qwen3-4b-rtx5070-cuda-batch12-cont",
       "slug": "eval-qwen3-4b-rtx5070-cuda-batch12-cont",

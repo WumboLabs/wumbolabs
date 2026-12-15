@@ -2,6 +2,26 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-granite-4-0-h-small-r9700-vulkan-batch13": {
+      "file": "data/generated/evaluations-exports/granite-4-0-h-small-r9700-vulkan-batch13.json",
+      "sha256": "5898c51ddf9a45b3096079207e0f2d1b4490c4b3e08b9449768a42d83b39bd8d",
+      "repo": "WumboLabs/evaluations",
+      "ref": "375a72fabe2997254d27fa2538aabb5be475e2f6",
+      "path": "models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/website-publication.json",
+      "resolved_commit": "375a72fabe2997254d27fa2538aabb5be475e2f6",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/375a72fabe2997254d27fa2538aabb5be475e2f6/models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-gpt-oss-20b-r9700-vulkan-batch13": {
+      "file": "data/generated/evaluations-exports/gpt-oss-20b-r9700-vulkan-batch13.json",
+      "sha256": "afcd62e6da78f1e61e957186511ac980069a28ae7095eb606f91753209e26e17",
+      "repo": "WumboLabs/evaluations",
+      "ref": "375a72fabe2997254d27fa2538aabb5be475e2f6",
+      "path": "models/gpt-oss-20b/events/gpt-oss-20b-r9700-vulkan-batch13/website-publication.json",
+      "resolved_commit": "375a72fabe2997254d27fa2538aabb5be475e2f6",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/375a72fabe2997254d27fa2538aabb5be475e2f6/models/gpt-oss-20b/events/gpt-oss-20b-r9700-vulkan-batch13/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-qwen3-4b-rtx5070-cuda-batch12-cont": {
       "file": "data/generated/evaluations-exports/qwen3-4b-rtx5070-cuda-batch12-cont.json",
       "sha256": "567c93a7c631d139e73baebeefc6b383a71eec894de439ba2f3e0468fe59cec4",
@@ -821,6 +841,14 @@
       "campaign": "glm-47-flash-r9700-vulkan-batch06-2026-12-03"
     },
     {
+      "slug": "eval-gpt-oss-20b-r9700-vulkan-batch13",
+      "campaign": "gpt-oss-20b-r9700-vulkan-batch13"
+    },
+    {
+      "slug": "eval-granite-4-0-h-small-r9700-vulkan-batch13",
+      "campaign": "granite-4-0-h-small-r9700-vulkan-batch13"
+    },
+    {
       "slug": "eval-granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06",
       "campaign": "granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06"
     },
@@ -1070,6 +1098,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 65,
-  "model_events": 132
+  "models": 67,
+  "model_events": 134
 }

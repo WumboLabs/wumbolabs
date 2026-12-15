@@ -597,6 +597,24 @@
       "http_status": 301
     },
     {
+      "old_url": "/labs/gpt-oss-20b/",
+      "content_type": "model-page",
+      "model_id": "gpt-oss-20b",
+      "event_id": null,
+      "new_url": "/evaluations/gpt-oss-20b/",
+      "mechanism": "cloudflare-redirects",
+      "http_status": 301
+    },
+    {
+      "old_url": "/labs/granite-4-0-h-small/",
+      "content_type": "model-page",
+      "model_id": "granite-4.0-h-small",
+      "event_id": null,
+      "new_url": "/evaluations/granite-4-0-h-small/",
+      "mechanism": "cloudflare-redirects",
+      "http_status": 301
+    },
+    {
       "old_url": "/labs/qwen3.8-27b/",
       "content_type": "event-url",
       "model_id": "qwen38-27b",
