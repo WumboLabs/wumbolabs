@@ -43,7 +43,7 @@ The static site is generated into:
 
 - **Evaluations** is the registry-backed model catalog and historical evidence surface.
 - **Research** keeps long-form reports, benchmarks, experiments, fit tests, and investigations at `/records/`.
-- **Methodology** explains the current WELP Stable release, its eight sections, and the boundaries for comparing current and historical results. Keep the page metadata and workflow figure source aligned with the release; preserve historical version references in evaluation records.
+- **Methodology** explains [WELP v1.7.2 Stable](https://github.com/WumboLabs/welp/releases/tag/v1.7.2), its eight sections, and how section-only and whole-campaign verification differ. Keep the page metadata and workflow figure source aligned with the release; preserve historical version references in evaluation records.
 - **Project URLs** under `/projects/` are unlisted compatibility pages. They are not primary navigation.
 
 See [docs/site-content-ownership.md](docs/site-content-ownership.md) for the operational contract.
