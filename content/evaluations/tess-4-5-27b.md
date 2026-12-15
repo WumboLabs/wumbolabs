@@ -2,7 +2,7 @@
 title = "Tess-4.5-27B"
 description = "Tested configurations, results, and original evidence for Tess-4.5-27B."
 template = "lab_model.html"
-weight = 32
+weight = 35
 
 [extra]
 kind = "model"
@@ -386,7 +386,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/4aaabdfed8fc8a2a15a7857c614615eef9e15e5f/models/tess-4.5-27b/profiles/tess-4.5-27b-r9700-hip-on-2026-11-17/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d9c26b56065882bcc4be9b8bb9e91ce5412a189d/models/tess-4.5-27b/profiles/tess-4.5-27b-r9700-hip-on-2026-11-17/profile.json)
 
 Events on this configuration:
 
@@ -402,7 +402,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/4aaabdfed8fc8a2a15a7857c614615eef9e15e5f/models/tess-4.5-27b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d9c26b56065882bcc4be9b8bb9e91ce5412a189d/models/tess-4.5-27b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-11-17 Advanced Tool Use + Model/Core</summary>

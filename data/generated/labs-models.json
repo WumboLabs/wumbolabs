@@ -3,6 +3,33 @@
   "generated_by": "scripts/sync_labs.py (model-centric) from data/labs-registry.json",
   "models": [
     {
+      "model_id": "qwen3-4b",
+      "display_name": "Qwen3-4B",
+      "page": "/evaluations/qwen3-4b/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-14"
+    },
+    {
+      "model_id": "flint",
+      "display_name": "Recursive Flint",
+      "page": "/evaluations/flint/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-13"
+    },
+    {
+      "model_id": "sage-evolve-35b",
+      "display_name": "Sage-Evolve-35B",
+      "page": "/evaluations/sage-evolve-35b/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-13"
+    },
+    {
       "model_id": "gemma-4-e2b-it",
       "display_name": "Google Gemma 4 E2B IT",
       "page": "/evaluations/gemma-4-e2b-it/",

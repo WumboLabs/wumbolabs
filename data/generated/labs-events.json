@@ -220,9 +220,216 @@
     },
     "qwen3-4b-instruct-2507": {
       "RTX 5070": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06"
+    },
+    "flint": {
+      "AI PRO R9700": "flint-r9700-vulkan-batch12-retry"
+    },
+    "sage-evolve-35b": {
+      "AI PRO R9700": "sage-evolve-35b-r9700-vulkan-batch12"
+    },
+    "qwen3-4b": {
+      "RTX 5070": "qwen3-4b-rtx5070-cuda-batch12-cont"
     }
   },
   "model_resources": {
+    "qwen3-4b": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3-4B: Model/Core",
+            "date": "2026-12-14",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifact",
+        "links": [
+          {
+            "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/tree/bc640142c66e1fdd12af0bd68f40445458f3869b",
+            "label": "Qwen/Qwen3-4B-GGUF, exact release",
+            "event": "Qwen3-4B: Model/Core",
+            "date": "2026-12-14",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3-4B: Model/Core",
+            "date": "2026-12-14",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#qwen3-4b-rtx5070-cuda-batch12-cont-citation",
+            "label": "Cite this event",
+            "event": "Qwen3-4B: Model/Core",
+            "date": "2026-12-14",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      }
+    ],
+    "sage-evolve-35b": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/REPORT.md",
+            "label": "Original report",
+            "event": "Sage-Evolve-35B: Model/Core and Advanced Coding",
+            "date": "2026-12-13",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifact",
+        "links": [
+          {
+            "url": "https://huggingface.co/bartowski/Sage-Evolve-35B-GGUF/tree/440032e9cbe4f65a32bf8d000e265329254ab32b",
+            "label": "bartowski/Sage-Evolve-35B-GGUF, exact release",
+            "event": "Sage-Evolve-35B: Model/Core and Advanced Coding",
+            "date": "2026-12-13",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Sage-Evolve-35B: Model/Core and Advanced Coding",
+            "date": "2026-12-13",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#sage-evolve-35b-r9700-vulkan-batch12-citation",
+            "label": "Cite this event",
+            "event": "Sage-Evolve-35B: Model/Core and Advanced Coding",
+            "date": "2026-12-13",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      }
+    ],
+    "flint": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/flint/events/flint-r9700-vulkan-batch12-retry/REPORT.md",
+            "label": "Original report",
+            "event": "Recursive Flint: Model/Core and Advanced Coding",
+            "date": "2026-12-13",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_1: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifact",
+        "links": [
+          {
+            "url": "https://huggingface.co/RecursiveSI/flint-int4-gguf/tree/9c47151036bc2c34331142dda04488bceab2bc9f",
+            "label": "RecursiveSI/flint-int4-gguf, exact release",
+            "event": "Recursive Flint: Model/Core and Advanced Coding",
+            "date": "2026-12-13",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_1: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/flint/events/flint-r9700-vulkan-batch12-retry/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Recursive Flint: Model/Core and Advanced Coding",
+            "date": "2026-12-13",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_1: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#flint-r9700-vulkan-batch12-retry-citation",
+            "label": "Cite this event",
+            "event": "Recursive Flint: Model/Core and Advanced Coding",
+            "date": "2026-12-13",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_1: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      }
+    ],
     "qwen3-4b-instruct-2507": [
       {
         "key": "reports",
@@ -5856,11 +6063,148 @@
     ]
   },
   "recent_evaluations": [
-    "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
-    "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
-    "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06"
+    "qwen3-4b-rtx5070-cuda-batch12-cont",
+    "sage-evolve-35b-r9700-vulkan-batch12",
+    "flint-r9700-vulkan-batch12-retry"
   ],
   "events": [
+    {
+      "event_id": "qwen3-4b-rtx5070-cuda-batch12-cont",
+      "slug": "eval-qwen3-4b-rtx5070-cuda-batch12-cont",
+      "model_id": "qwen3-4b",
+      "model": "Qwen3-4B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+      "event_title": "Qwen3-4B: Model/Core",
+      "profile_id": "qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14",
+      "profile_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "date": "2026-12-14",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 5070",
+      "catalog_sections": [
+        "Model/Core"
+      ],
+      "event_date": "2026-12-14",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/qwen3-4b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070"
+      ],
+      "published_date": "2026-12-15",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/tree/bc640142c66e1fdd12af0bd68f40445458f3869b",
+          "label": "Qwen/Qwen3-4B-GGUF, exact release"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "sage-evolve-35b-r9700-vulkan-batch12",
+      "slug": "eval-sage-evolve-35b-r9700-vulkan-batch12",
+      "model_id": "sage-evolve-35b",
+      "model": "Sage-Evolve-35B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+      "event_title": "Sage-Evolve-35B: Model/Core and Advanced Coding",
+      "profile_id": "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-13",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-13",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/sage-evolve-35b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-15",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/bartowski/Sage-Evolve-35B-GGUF/tree/440032e9cbe4f65a32bf8d000e265329254ab32b",
+          "label": "bartowski/Sage-Evolve-35B-GGUF, exact release"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "flint-r9700-vulkan-batch12-retry",
+      "slug": "eval-flint-r9700-vulkan-batch12-retry",
+      "model_id": "flint",
+      "model": "Recursive Flint",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+      "event_title": "Recursive Flint: Model/Core and Advanced Coding",
+      "profile_id": "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13",
+      "profile_name": "Q4_1: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-13",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-13",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/flint/events/flint-r9700-vulkan-batch12-retry/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/flint/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-15",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/flint/events/flint-r9700-vulkan-batch12-retry/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/RecursiveSI/flint-int4-gguf/tree/9c47151036bc2c34331142dda04488bceab2bc9f",
+          "label": "RecursiveSI/flint-int4-gguf, exact release"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
       "slug": "eval-granite-42-3b-rtx5070-cuda-batch10-2026-12-06",

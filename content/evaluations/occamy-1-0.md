@@ -2,7 +2,7 @@
 title = "Occamy-1.0"
 description = "Tested configurations, results, and original evidence for Occamy-1.0."
 template = "lab_model.html"
-weight = 31
+weight = 34
 
 [extra]
 kind = "model"
@@ -400,7 +400,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/4aaabdfed8fc8a2a15a7857c614615eef9e15e5f/models/occamy-1.0/profiles/occamy-1.0-r9700-hip-on-2026-11-17/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d9c26b56065882bcc4be9b8bb9e91ce5412a189d/models/occamy-1.0/profiles/occamy-1.0-r9700-hip-on-2026-11-17/profile.json)
 
 Events on this configuration:
 
@@ -416,7 +416,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/4aaabdfed8fc8a2a15a7857c614615eef9e15e5f/models/occamy-1.0)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d9c26b56065882bcc4be9b8bb9e91ce5412a189d/models/occamy-1.0)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-11-17 Advanced Reasoning + Model/Core</summary>

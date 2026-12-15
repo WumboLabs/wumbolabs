@@ -2,6 +2,36 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-qwen3-4b-rtx5070-cuda-batch12-cont": {
+      "file": "data/generated/evaluations-exports/qwen3-4b-rtx5070-cuda-batch12-cont.json",
+      "sha256": "567c93a7c631d139e73baebeefc6b383a71eec894de439ba2f3e0468fe59cec4",
+      "repo": "WumboLabs/evaluations",
+      "ref": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+      "path": "models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/website-publication.json",
+      "resolved_commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-sage-evolve-35b-r9700-vulkan-batch12": {
+      "file": "data/generated/evaluations-exports/sage-evolve-35b-r9700-vulkan-batch12.json",
+      "sha256": "2bb20374413177d301d077b9e443776f56fffb303f8154ef18e20b41e9cf4561",
+      "repo": "WumboLabs/evaluations",
+      "ref": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+      "path": "models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/website-publication.json",
+      "resolved_commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-flint-r9700-vulkan-batch12-retry": {
+      "file": "data/generated/evaluations-exports/flint-r9700-vulkan-batch12-retry.json",
+      "sha256": "15bfb4f7a521af45a7e4a2fd4102fa6ac2ae816c130086cea382534d6ccd05e5",
+      "repo": "WumboLabs/evaluations",
+      "ref": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+      "path": "models/flint/events/flint-r9700-vulkan-batch12-retry/website-publication.json",
+      "resolved_commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/flint/events/flint-r9700-vulkan-batch12-retry/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-granite-42-3b-rtx5070-cuda-batch10-2026-12-06": {
       "file": "data/generated/evaluations-exports/granite-42-3b-rtx5070-cuda-batch10-2026-12-06.json",
       "sha256": "64461fb88f428b4dc54b207e08079335416baf952b87eeb9c6dc51c6ebf29153",
@@ -763,6 +793,10 @@
       "campaign": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05"
     },
     {
+      "slug": "eval-flint-r9700-vulkan-batch12-retry",
+      "campaign": "flint-r9700-vulkan-batch12-retry"
+    },
+    {
       "slug": "eval-flint-v11-r9700-vulkan-batch06-2026-12-03",
       "campaign": "flint-v11-r9700-vulkan-batch06-2026-12-03"
     },
@@ -927,6 +961,10 @@
       "campaign": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06"
     },
     {
+      "slug": "eval-qwen3-4b-rtx5070-cuda-batch12-cont",
+      "campaign": "qwen3-4b-rtx5070-cuda-batch12-cont"
+    },
+    {
       "slug": "eval-qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
       "campaign": "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27"
     },
@@ -983,6 +1021,10 @@
       "campaign": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05"
     },
     {
+      "slug": "eval-sage-evolve-35b-r9700-vulkan-batch12",
+      "campaign": "sage-evolve-35b-r9700-vulkan-batch12"
+    },
+    {
       "slug": "eval-sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
       "campaign": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05"
     },
@@ -1028,6 +1070,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 62,
-  "model_events": 129
+  "models": 65,
+  "model_events": 132
 }
