@@ -2,7 +2,7 @@
 title = "Grug 12B"
 description = "Tested configurations, results, and original evidence for Grug 12B."
 template = "lab_model.html"
-weight = 68
+weight = 69
 
 [extra]
 kind = "model"
@@ -206,7 +206,7 @@ Expand a configuration to see its settings and related events.
 - Status: current.
 - Artifact (as recorded): kai-os/Grug-12B-GGUF Q4_K_M
 - Runtime (as recorded): llama.cpp.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/grug-12b/profiles/grug-12b-llamacpp-q4km/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/grug-12b/profiles/grug-12b-llamacpp-q4km/profile.json)
 
 Events on this configuration:
 
@@ -223,7 +223,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/grug-12b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/grug-12b)
 
 ### Legacy provenance
 

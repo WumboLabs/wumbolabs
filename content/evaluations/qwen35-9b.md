@@ -2,7 +2,7 @@
 title = "Qwen3.5-9B"
 description = "Tested configurations, results, and original evidence for Qwen3.5-9B."
 template = "lab_model.html"
-weight = 44
+weight = 3
 
 [extra]
 kind = "model"
@@ -15,9 +15,9 @@ catalog_artifact = "Q8_0 weights"
 catalog_profile_id = "qwen35-9b-llamacpp-q8"
 catalog_profile_recommended = true
 practical_context = "16,384 default tokens"
-profile_count = 6
-event_count = 9
-latest_evidence_date = 2026-11-08
+profile_count = 7
+event_count = 10
+latest_evidence_date = 2026-12-15
 +++
 
 <nav class="evaluation-jumps" aria-label="On this evaluation page">
@@ -359,6 +359,259 @@ Full inventory: 61 recorded · 49 PASS, 6 FAIL, 6 NOT_EVALUABLE.
 WELP v1.0 reference-family Model/Core baseline
 
 Configuration: Q4_K_M (Unsloth publisher GGUF): Unsloth Q4_K_M GGUF, llama.cpp HIP on AMD Radeon AI PRO R9700, thinking-on, qualified wide16k-C0 sampler · `qwen35-9b-r9700-hip-on-2026-10-22`.
+
+- Evidence maturity: CURRENT_WELP
+- Recorded status: NOT_ASSIGNED
+
+</details>
+
+
+</details>
+
+</article>
+
+<article class="evaluation-event" id="qwen3-5-9b-r9700-vulkan-batch14">
+<div class="evaluation-event-summary">
+<div class="evaluation-event-identity">
+<time datetime="2026-12-15">2026-12-15</time>
+<h3><a href="#qwen3-5-9b-r9700-vulkan-batch14">Model/Core + Advanced Coding</a></h3>
+<p class="evaluation-condition">BF16 · AI PRO R9700 · llama.cpp b13006 (Vulkan) · Reasoning off</p>
+</div>
+<div class="evaluation-event-brief">
+<ul>
+<li><strong>Model/Core:</strong> 52 PASS · 7 FAIL · 59 scored. Performance: 2 of 2 workloads measured (not scored).</li>
+<li class="evaluation-brief-note">Instruction following 1 FAIL · Reasoning 3 FAIL · Reliability 2 FAIL · Structured output 1 FAIL</li>
+<li><strong>Advanced Coding:</strong> 3 PASS · 3 recorded</li>
+</ul>
+</div>
+<div class="evaluation-event-links">
+<a href="https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md">Original report</a>
+<a href="#qwen3-5-9b-r9700-vulkan-batch14-measurements">Measurements</a>
+</div>
+</div>
+
+<details class="publication-citation" id="qwen3-5-9b-r9700-vulkan-batch14-citation">
+<summary>Cite this event</summary>
+<p data-citation-text>Model/Core + Advanced Coding (2026-12-15). Event: qwen3-5-9b-r9700-vulkan-batch14. Configuration: qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15. Original evidence: https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md.</p>
+<p><a href="#qwen3-5-9b-r9700-vulkan-batch14" data-citation-permalink>Permanent event link</a></p>
+<button type="button" data-copy-citation hidden>Copy citation</button>
+<span role="status" data-copy-status></span>
+</details>
+
+<details class="evaluation-event-data">
+<summary>Results and evidence</summary>
+
+<details>
+<summary>Recorded verdict and review scope</summary>
+
+#### WELP outcome
+
+- **Outcome:** Finalized independent section findings
+- **Classification:** NOT_ASSIGNED
+- **Methodology snapshot:** model-baseline/4
+
+Website publication: published.
+
+**Scientific review:** Accepted for the recorded sections on this tested configuration. The original review and its publication decision at the time are preserved under Technical evidence.
+
+
+</details>
+
+#### Section results
+
+##### baseline (model-baseline/4)
+
+<div class="evaluation-outcomes">
+<p class="evaluation-denominator">59 scored capability checks</p>
+<ul class="evaluation-outcome-labels"><li class="is-pass"><strong>52</strong> PASS</li><li class="is-fail"><strong>7</strong> FAIL</li></ul>
+<div class="evaluation-count-bar" aria-hidden="true"><span class="is-pass" style="flex-grow:52"></span><span class="is-fail" style="flex-grow:7"></span></div>
+</div>
+
+Performance: 2 of 2 workloads measured (not scored).
+
+Full inventory: 61 recorded · 54 PASS, 7 FAIL.
+
+**Negative or limited outcomes:** 7 FAIL.
+
+<details>
+<summary>Task identities, reasons and limits</summary>
+
+- `Q06` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `evidence-xid` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `linux-diagnosis-stale-config-bind-failure` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `reasoning-consistency-01` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `reasoning-correctness-01` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `strict-extract-09` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `structured-schema-01` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+
+</details>
+
+**Capability breakdown**
+
+<figure class="lab-chart lab-capability">
+<figcaption><strong>Scored outcomes by category</strong><span>59 scored capability checks · 52 PASS · 7 FAIL</span><span class="lab-chart-source">2026-12-15 · AI PRO R9700</span></figcaption>
+<div class="lab-chart-legend"><span class="lab-key-pass">PASS</span><span class="lab-key-fail">FAIL</span><span class="lab-axis-unit">Scored checks per category</span></div>
+<ul class="lab-cap-list">
+<li><span class="lab-cap-name">Coding</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="5" height="10"/><rect class="lab-bar-fail" x="5" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>5</b> PASS · <b>0</b> FAIL · 5 scored</span></li>
+<li><span class="lab-cap-name">Context</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="8" height="10"/><rect class="lab-bar-fail" x="8" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>8</b> PASS · <b>0</b> FAIL · 8 scored</span></li>
+<li><span class="lab-cap-name">Instruction following</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="14" height="10"/><rect class="lab-bar-fail" x="14" width="1" height="10"/></svg></span><span class="lab-cap-count"><b>14</b> PASS · <b>1</b> FAIL · 15 scored</span></li>
+<li><span class="lab-cap-name">Reasoning</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="3" height="10"/><rect class="lab-bar-fail" x="3" width="3" height="10"/></svg></span><span class="lab-cap-count"><b>3</b> PASS · <b>3</b> FAIL · 6 scored</span></li>
+<li><span class="lab-cap-name">Reliability</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="18" height="10"/><rect class="lab-bar-fail" x="18" width="2" height="10"/></svg></span><span class="lab-cap-count"><b>18</b> PASS · <b>2</b> FAIL · 20 scored</span></li>
+<li><span class="lab-cap-name">Structured output</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="1" height="10"/><rect class="lab-bar-fail" x="1" width="1" height="10"/></svg></span><span class="lab-cap-count"><b>1</b> PASS · <b>1</b> FAIL · 2 scored</span></li>
+<li><span class="lab-cap-name">Tool use</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="3" height="10"/><rect class="lab-bar-fail" x="3" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>3</b> PASS · <b>0</b> FAIL · 3 scored</span></li>
+</ul>
+<div class="lab-cap-axis"><div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span></div></div>
+<p class="lab-chart-note">Performance: 2 of 2 workloads measured (not scored).</p>
+</figure>
+
+- Coverage status: COMPLETE.
+- Coverage rule (as recorded): Every fixed applicable task identity; one result per identity, no duplicated credit.
+- Coverage advancement: NOT_CALIBRATED.
+
+| Category | Pass | Fail | Measured | Scored | Status |
+|---|---|---|---|---|---|
+| coding | 5 | 0 | 5 | 5 | COMPLETE |
+| context | 8 | 0 | 8 | 8 | COMPLETE |
+| instruction_following | 14 | 1 | 15 | 15 | COMPLETE |
+| performance | 0 | 0 | 2 | 0 | COMPLETE |
+| reasoning | 3 | 3 | 6 | 6 | COMPLETE |
+| reliability | 18 | 2 | 20 | 20 | COMPLETE |
+| structured_output | 1 | 1 | 2 | 2 | COMPLETE |
+| tool_use | 3 | 0 | 3 | 3 | COMPLETE |
+
+**Resource boundary samples** (not peak utilization): maximum sampled VRAM used: **15.47 GiB** (16,609,443,840 bytes).
+
+
+<a id="qwen3-5-9b-r9700-vulkan-batch14-measurements"></a>
+
+**Measured performance** (this deployment only).
+
+<p class="lab-chart-note">No prompt reuse recorded · Streaming · 3 recorded repeats. Spans are observed minima and maxima, not uncertainty intervals. Each dot is an observation; vertical offsets only separate repeats.</p>
+<div class="lab-chart-grid">
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Generation throughput</strong><span>Native timing · tok/s</span><span class="lab-chart-source">2026-12-15 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 31 input tokens</span><span class="lab-repeat-value">32.88–33.28 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:82.192231190308%;--plot-width:1.014904653662%"></b><i style="--plot-x:83.207135843970%;--plot-y:25.000000000000%"></i><i style="--plot-x:82.680160068790%;--plot-y:50.000000000000%"></i><i style="--plot-x:82.192231190308%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 3,631 input tokens</span><span class="lab-repeat-value">33.61–33.7 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:84.036438199603%;--plot-width:0.208140661747%"></b><i style="--plot-x:84.036438199603%;--plot-y:25.000000000000%"></i><i style="--plot-x:84.244578861350%;--plot-y:50.000000000000%"></i><i style="--plot-x:84.236063143353%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span></div>
+</figure>
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Time to first token</strong><span>Recorded TTFT · s</span><span class="lab-chart-source">2026-12-15 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 31 input tokens</span><span class="lab-repeat-value">0.08751–0.1149 s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:4.375486000208%;--plot-width:1.369124700432%"></b><i style="--plot-x:5.744610700640%;--plot-y:25.000000000000%"></i><i style="--plot-x:4.375486000208%;--plot-y:50.000000000000%"></i><i style="--plot-x:4.431032648426%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 3,631 input tokens</span><span class="lab-repeat-value">1.871–1.965 s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:93.574680050369%;--plot-width:4.670624100254%"></b><i style="--plot-x:98.245304150623%;--plot-y:25.000000000000%"></i><i style="--plot-x:93.574680050369%;--plot-y:50.000000000000%"></i><i style="--plot-x:93.923334401916%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span><span>1.5</span><span>2</span></div>
+</figure>
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Prompt processing</strong><span>Native prefill · tok/s</span><span class="lab-chart-source">2026-12-15 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 31 input tokens</span><span class="lab-repeat-value">299.1–363.6 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:14.954894109701%;--plot-width:3.223512289098%"></b><i style="--plot-x:14.954894109701%;--plot-y:25.000000000000%"></i><i style="--plot-x:18.178406398799%;--plot-y:50.000000000000%"></i><i style="--plot-x:17.877120745534%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 3,631 input tokens</span><span class="lab-repeat-value">1,852–1,945 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:92.599109865235%;--plot-width:4.670796309890%"></b><i style="--plot-x:92.599109865235%;--plot-y:25.000000000000%"></i><i style="--plot-x:97.269906175125%;--plot-y:50.000000000000%"></i><i style="--plot-x:96.914328907641%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>500</span><span>1,000</span><span>1,500</span><span>2,000</span></div>
+</figure>
+</div>
+<details class="lab-chart-values"><summary>Exact plotted observations</summary><ul>
+<li><strong>Generation throughput · Short workload · 31 input tokens</strong> (Native timing): 33.28285433758799, 33.07206402751596, 32.87689247612316 tok/s</li>
+<li><strong>Generation throughput · Substantial workload · 3,631 input tokens</strong> (Native timing): 33.61457527984134, 33.69783154454011, 33.69442525734117 tok/s</li>
+<li><strong>Time to first token · Short workload · 31 input tokens</strong> (Recorded TTFT): 0.11489221401279792, 0.08750972000416368, 0.08862065296852961 s</li>
+<li><strong>Time to first token · Substantial workload · 3,631 input tokens</strong> (Recorded TTFT): 1.9649060830124654, 1.871493601007387, 1.8784666880383156 s</li>
+<li><strong>Prompt processing · Short workload · 31 input tokens</strong> (Native prefill): 299.0978821940277, 363.56812797598104, 357.54241491067205 tok/s</li>
+<li><strong>Prompt processing · Substantial workload · 3,631 input tokens</strong> (Native prefill): 1,851.9821973047053, 1,945.3981235025096, 1,938.286578152825 tok/s</li>
+</ul></details>
+
+
+##### coding (coding-advanced/2)
+
+<div class="evaluation-outcomes">
+<p class="evaluation-denominator">3 recorded units</p>
+<ul class="evaluation-outcome-labels"><li class="is-pass"><strong>3</strong> PASS</li></ul>
+<div class="evaluation-count-bar" aria-hidden="true"><span class="is-pass" style="flex-grow:3"></span></div>
+</div>
+
+<details>
+<summary>Recorded progression decision</summary>
+
+Advancement: ADVANCE.
+
+</details>
+
+
+<a id="qwen3-5-9b-r9700-vulkan-batch14-context"></a>
+
+#### Context evidence
+
+<div class="evaluation-context-values">
+<div><span>Configured capacity</span><strong>16,384 tokens</strong><small>Configuration only; not measured useful context.</small></div>
+</div>
+
+**Context limit outcome:** NOT_CLAIMED
+
+- **Constrained result:** See configuration-specific section findings; no composite model score.
+- Model and Agentic findings are independent.
+- Performance is deployment-attributed, never model-quality credit.
+- Missing metrics remain unknown; boundary memory samples are not true peaks.
+
+<details>
+<summary>LocalMaxxing record (as recorded)</summary>
+
+- Status as recorded: BLOCKED
+- Submission reference: not recorded
+- verifiedRun: null (not claimed)
+<p><small>No submission or service-state claim is made by this export.</small></p>
+
+</details>
+
+**Context profile:** envelope complete: NO.
+
+<p class="evaluation-export"><a href="https://github.com/WumboLabs/evaluations/blob/3c444ba0679c6ccd82b9fedd24fe5f72b0b0dafd/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication-registry.json">Structured evidence (JSON)</a>: published export with recorded findings and provenance.</p>
+
+<details class="lab-findings-configs">
+<summary>Full tested identity, runtime and context details (exact hashes, versions and configuration)</summary>
+
+#### Identity
+
+| Field | Value |
+|---|---|
+| Profile identity | `qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15` |
+| Model | qwen3.5-9b |
+| Producer (model catalog) | Alibaba (Qwen team) |
+| Tested artifact | qwen3.5-9b |
+| Precision | BF16 |
+| Artifact SHA-256 | `742ca72226b7e9856ddcd3327990b270a61913d86aaddae9a4a0878ed36505fe` |
+| Campaign | `qwen3-5-9b-r9700-vulkan-batch14` |
+| Record date | 2026-12-15 |
+
+#### Runtime and hardware
+
+| Field | Value |
+|---|---|
+| Engine | llama.cpp b13006-0379ee269 |
+| Runtime backend | `Vulkan` |
+| Hardware | AMD Radeon AI PRO R9700 |
+
+#### Context profile
+
+| Field | Value |
+|---|---|
+| Practical default | not recorded |
+| Guarded context | not recorded |
+| Native model-card maximum | not recorded |
+| Model-card envelope complete | NO |
+| Native maximum disposition | NOT_CLAIMED |
+
+</details>
+
+<details>
+<summary>Event identity and recorded status</summary>
+
+#### 2026-12-15: Qwen3.5-9B: BF16 Core and Advanced Coding
+
+HUMAN_ACCEPTED
+
+Configuration: BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan · `qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15`.
 
 - Evidence maturity: CURRENT_WELP
 - Recorded status: NOT_ASSIGNED
@@ -1669,9 +1922,9 @@ Configuration: llama.cpp Q8_0 GGUF · `qwen35-9b-llamacpp-q8`.
 
 ## Limitations and errata
 
-- Model and Agentic findings are independent. (8 events)
-- Performance is deployment-attributed, never model-quality credit. (8 events)
-- Missing metrics remain unknown; boundary memory samples are not true peaks. (8 events)
+- Model and Agentic findings are independent. (9 events)
+- Performance is deployment-attributed, never model-quality credit. (9 events)
+- Missing metrics remain unknown; boundary memory samples are not true peaks. (9 events)
 - At >=99.4% near-full occupancy the absent-information value is returned under the wrong key name (deterministic at both rungs and both seeds); strict useful-context gate FAILED [Context envelope completion (2026-09-11)](#context-envelope-completion-2026-09-11-qwen35-9b).
 - Inherited free-form cautions from the baseline: unsupported provenance/checksum attribution in open-ended answers; human verification required [Context envelope completion (2026-09-11)](#context-envelope-completion-2026-09-11-qwen35-9b).
 - Not agent-qualified; no coding/tool/autonomous testing [Context envelope completion (2026-09-11)](#context-envelope-completion-2026-09-11-qwen35-9b).
@@ -1681,6 +1934,7 @@ Configuration: llama.cpp Q8_0 GGUF · `qwen35-9b-llamacpp-q8`.
 
 **Model and Agentic findings are independent.**
 
+- [Qwen3.5-9B: BF16 Core and Advanced Coding (2026-12-15)](/evaluations/qwen35-9b#qwen3-5-9b-r9700-vulkan-batch14)
 - [Qwen3.5-9B runtime performance (RTX 5070 CUDA, deployment-attributed) (2026-11-08)](/evaluations/qwen35-9b#qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08)
 - [Qwen3.5-9B scored Agentic M3: research and repository (genuine negatives) (2026-11-06)](/evaluations/qwen35-9b#qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06)
 - [Qwen3.5-9B scored Agentic M3: readiness and system (RTX 5070 CUDA, thinking-on) (2026-11-06)](/evaluations/qwen35-9b#qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06)
@@ -1692,6 +1946,7 @@ Configuration: llama.cpp Q8_0 GGUF · `qwen35-9b-llamacpp-q8`.
 
 **Performance is deployment-attributed, never model-quality credit.**
 
+- [Qwen3.5-9B: BF16 Core and Advanced Coding (2026-12-15)](/evaluations/qwen35-9b#qwen3-5-9b-r9700-vulkan-batch14)
 - [Qwen3.5-9B runtime performance (RTX 5070 CUDA, deployment-attributed) (2026-11-08)](/evaluations/qwen35-9b#qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08)
 - [Qwen3.5-9B scored Agentic M3: research and repository (genuine negatives) (2026-11-06)](/evaluations/qwen35-9b#qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06)
 - [Qwen3.5-9B scored Agentic M3: readiness and system (RTX 5070 CUDA, thinking-on) (2026-11-06)](/evaluations/qwen35-9b#qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06)
@@ -1703,6 +1958,7 @@ Configuration: llama.cpp Q8_0 GGUF · `qwen35-9b-llamacpp-q8`.
 
 **Missing metrics remain unknown; boundary memory samples are not true peaks.**
 
+- [Qwen3.5-9B: BF16 Core and Advanced Coding (2026-12-15)](/evaluations/qwen35-9b#qwen3-5-9b-r9700-vulkan-batch14)
 - [Qwen3.5-9B runtime performance (RTX 5070 CUDA, deployment-attributed) (2026-11-08)](/evaluations/qwen35-9b#qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08)
 - [Qwen3.5-9B scored Agentic M3: research and repository (genuine negatives) (2026-11-06)](/evaluations/qwen35-9b#qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06)
 - [Qwen3.5-9B scored Agentic M3: readiness and system (RTX 5070 CUDA, thinking-on) (2026-11-06)](/evaluations/qwen35-9b#qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06)
@@ -1732,7 +1988,7 @@ Expand a configuration to see its settings and related events.
 - Artifact (as recorded): Qwen3.5-9B-Q8_0.gguf (text-only conversion; Unsloth rev 3885219b6810b007914f3a7950a8d1b469d598a5)
 - Runtime (as recorded): llama.cpp 0.1.0-dev build b10449, commit 0d9ceae1e38291035605613ab41a8f5e693d6fcd (CUDA 13.3, SM120).
 - Hardware (as recorded): WumboJetsII (NVIDIA GeForce RTX 5070 12GB).
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/qwen35-9b/profiles/qwen35-9b-llamacpp-q8/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen35-9b/profiles/qwen35-9b-llamacpp-q8/profile.json)
 
 Events on this configuration:
 
@@ -1755,7 +2011,7 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.0, presence_penalty 1.5, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/qwen35-9b/profiles/qwen35-9b-r9700-hip-on-2026-10-22/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen35-9b/profiles/qwen35-9b-r9700-hip-on-2026-10-22/profile.json)
 
 Events on this configuration:
 
@@ -1778,7 +2034,7 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.0, presence_penalty 1.5, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-on-2026-11-06/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-on-2026-11-06/profile.json)
 
 Events on this configuration:
 
@@ -1804,7 +2060,7 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.0, presence_penalty 1.5, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-lc-on-2026-11-06/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-lc-on-2026-11-06/profile.json)
 
 Events on this configuration:
 
@@ -1827,7 +2083,7 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.0, presence_penalty 1.5, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-atu-on-2026-11-06/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-atu-on-2026-11-06/profile.json)
 
 Events on this configuration:
 
@@ -1850,11 +2106,34 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.0, presence_penalty 1.5, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-rtperf-on-2026-11-08/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-rtperf-on-2026-11-08/profile.json)
 
 Events on this configuration:
 
 - [Qwen3.5-9B runtime performance (RTX 5070 CUDA, deployment-attributed) (2026-11-08)](/evaluations/qwen35-9b#qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08); status: NOT_ASSIGNED
+
+</details>
+
+<details class="lab-findings-configs">
+<summary>BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan<small>GGUF · BF16 · llama.cpp b13006 (Vulkan) · AI PRO R9700 · 16,384-token configured capacity · reasoning OFF · 1 event</small></summary>
+
+- Full profile name: BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan.
+- Profile identity: `qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15`.
+- Status: current.
+- Deployment topology (as recorded): One 16,384-token slot; thinking OFF; FA ON; full GPU residency (33/33 layers).
+- Artifact (as recorded): Internal WIRE M55 conversion, Qwen3.5-9B-BF16-llama-b13006.gguf; Qwen source revision c202236235762e1c871ad0ccb60c8ee5ba337b9a; 17920694144 bytes; SHA-256 742ca72226b7e9856ddcd3327990b270a61913d86aaddae9a4a0878ed36505fe
+- Artifact revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a.
+- Artifact format: GGUF.
+- Runtime (as recorded): llama.cpp b13006-0379ee269.
+- Hardware (as recorded): AMD Radeon AI PRO R9700.
+- Sampling (as recorded): min_p 0.0, presence_penalty 1.5, repeat_penalty 1.0, seed 42, temperature 0.7, top_k 20, top_p 0.8.
+- Reasoning arm: OFF.
+- Configured capacity: 16,384 tokens.
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen35-9b/profiles/qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15/profile.json)
+
+Events on this configuration:
+
+- [Qwen3.5-9B: BF16 Core and Advanced Coding (2026-12-15)](/evaluations/qwen35-9b#qwen3-5-9b-r9700-vulkan-batch14); status: NOT_ASSIGNED
 
 </details>
 
@@ -1866,7 +2145,33 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/qwen35-9b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen35-9b)
+
+<details class="lab-findings-provenance">
+<summary>Event provenance: 2026-12-15 Model/Core + Advanced Coding</summary>
+
+- Campaign: `qwen3-5-9b-r9700-vulkan-batch14`
+- Export disposition: WEBSITE_READY; publication date 2026-12-15
+- Canonical citation (immutable commit/path pin): `https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md`
+- Methodology snapshot: model-baseline/4
+- Scientific acceptance: schema welp-scientific-acceptance/1, decision HUMAN_ACCEPTED, reviewed 2026-12-16
+- Historical acceptance basis (including publication scope at the time, not current site status): Accept the verified internal WIRE M55 BF16 deployment: 52 PASS and 7 FAIL in Core with complete performance, and 3 PASS in Advanced Coding. Retain the decomposed-Unicode tokenizer caveat and bounded reasoning and structured-output findings.
+- Review source SHA-256: `3b8e20c89cfcb7001e6f33ecbe258788379b2167267a13957afc992f89b2fd98`
+
+| Section | Manifest SHA-256 |
+|---|---|
+| baseline | `14decea22f2a87031649d026fe140cf7f7189fc7932a37472c701f4cd8a77c16` |
+| coding | `4c0aca1aac33417e4a0d2cd5b04ef72dc429aa2e4711d2340477755bd91cb71b` |
+
+- Artifact revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+- Artifact format: GGUF
+- Runtime backend: Vulkan
+- Export identity: event_date `2026-12-15`, event_id `qwen3-5-9b-r9700-vulkan-batch14`, event_type `welp-recharacterization`, model_id `qwen35-9b`, profile_id `qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15`
+- Export source pin: repository-cache WumboLabs/evaluations @ `3c444ba0679c6ccd82b9fedd24fe5f72b0b0dafd` path models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication-registry.json sha256 `a3a6befe8c572471eb7cda4c0657a4c1cf506ffe8ae68b050cacf8fbd07ba82c`
+
+<p><small>Historical publication provenance note (as recorded): Manifest-bound owner acceptance; Stable v1.7.3 closeout.</small></p>
+
+</details>
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-11-08 Runtime Performance</summary>

@@ -65,8 +65,8 @@
       "RTX 5070": "context-envelope-completion-2026-09-11-qwen35-4b"
     },
     "qwen35-9b": {
-      "RTX 5070": "qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08",
-      "AI PRO R9700": "qwen35-9b-r9700-hip-m2-geometry-2026-10-22"
+      "AI PRO R9700": "qwen3-5-9b-r9700-vulkan-batch14",
+      "RTX 5070": "qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08"
     },
     "minicpm5-2b": {
       "RTX 5070": "initial-evaluation-2026-09-10-minicpm5"
@@ -210,6 +210,7 @@
       "RTX 5070": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05"
     },
     "inkling-2-mini": {
+      "AI PRO R9700": "inkling-2-mini-r9700-vulkan-batch14",
       "RTX 5070": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06"
     },
     "granite-4.0-h-tiny": {
@@ -238,9 +239,576 @@
     },
     "ministral-3-8b-instruct-2512": {
       "RTX 5070": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13"
+    },
+    "qwen3-8b": {
+      "RTX 5070": "qwen3-8b-rtx5070-cuda-batch14"
     }
   },
   "model_resources": {
+    "qwen3-8b": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3-8B: Core and Advanced Tool Use",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifacts",
+        "links": [
+          {
+            "url": "https://huggingface.co/Qwen/Qwen3-8B/tree/b968826d9c46dd6066d109eabc6255188de91218",
+            "label": "b968826d…",
+            "event": "Qwen3-8B: Core and Advanced Tool Use",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/7c41481f57cb95916b40956ab2f0b139b296d974",
+            "label": "official Qwen GGUF `7c41481f57cb95916b40956ab2f0b139b296d974`",
+            "event": "Qwen3-8B: Core and Advanced Tool Use",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3-8B: Core and Advanced Tool Use",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#qwen3-8b-rtx5070-cuda-batch14-citation",
+            "label": "Cite this event",
+            "event": "Qwen3-8B: Core and Advanced Tool Use",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      }
+    ],
+    "qwen35-9b": [
+      {
+        "key": "reports",
+        "label": "Original reports",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3.5-9B: BF16 Core and Advanced Coding",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3.5-9B runtime performance (RTX 5070 CUDA, deployment-attributed)",
+            "date": "2026-11-08",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (runtime-performance measurement surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3.5-9B scored Agentic M3 — research and repository (genuine negatives)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3.5-9B scored Agentic M3 — readiness and system (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-tool-use-2026-11-06/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3.5-9B advanced tool-use specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced tool-use surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-reasoning-2026-11-06/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3.5-9B advanced reasoning specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-long-context-2026-11-06/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3.5-9B advanced long-context specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced long-context surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-coding-2026-11-06/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3.5-9B advanced coding specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-r9700-hip-m2-geometry-2026-10-22/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3.5-9B reference Model/Core baseline (Radeon R9700 HIP, thinking-on)",
+            "date": "2026-10-22",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp HIP on AMD Radeon AI PRO R9700, thinking-on, qualified wide16k-C0 sampler"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen35-9b/events/context-envelope-completion-2026-09-11-qwen35-9b/REPORT.md",
+            "label": "Original report",
+            "event": "Context envelope completion",
+            "date": "2026-09-11",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "llama.cpp Q8_0 GGUF"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifact",
+        "links": [
+          {
+            "url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+            "label": "Qwen/Qwen3.5-9B",
+            "event": "Qwen3.5-9B: BF16 Core and Advanced Coding",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/3c444ba0679c6ccd82b9fedd24fe5f72b0b0dafd/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication-registry.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3.5-9B: BF16 Core and Advanced Coding",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3.5-9B runtime performance (RTX 5070 CUDA, deployment-attributed)",
+            "date": "2026-11-08",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (runtime-performance measurement surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3.5-9B scored Agentic M3 — research and repository (genuine negatives)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3.5-9B scored Agentic M3 — readiness and system (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-tool-use-2026-11-06/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3.5-9B advanced tool-use specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced tool-use surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-reasoning-2026-11-06/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3.5-9B advanced reasoning specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-long-context-2026-11-06/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3.5-9B advanced long-context specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced long-context surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-coding-2026-11-06/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3.5-9B advanced coding specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-r9700-hip-m2-geometry-2026-10-22/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3.5-9B reference Model/Core baseline (Radeon R9700 HIP, thinking-on)",
+            "date": "2026-10-22",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp HIP on AMD Radeon AI PRO R9700, thinking-on, qualified wide16k-C0 sampler"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen35-9b/events/context-envelope-completion-2026-09-11-qwen35-9b/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Context envelope completion",
+            "date": "2026-09-11",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "llama.cpp Q8_0 GGUF"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citations",
+        "links": [
+          {
+            "url": "#qwen3-5-9b-r9700-vulkan-batch14-citation",
+            "label": "Cite this event",
+            "event": "Qwen3.5-9B: BF16 Core and Advanced Coding",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "#qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08-citation",
+            "label": "Cite this event",
+            "event": "Qwen3.5-9B runtime performance (RTX 5070 CUDA, deployment-attributed)",
+            "date": "2026-11-08",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (runtime-performance measurement surface)"
+          },
+          {
+            "url": "#qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06-citation",
+            "label": "Cite this event",
+            "event": "Qwen3.5-9B scored Agentic M3 — research and repository (genuine negatives)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "#qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06-citation",
+            "label": "Cite this event",
+            "event": "Qwen3.5-9B scored Agentic M3 — readiness and system (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "#qwen35-9b-rtx5070-cuda-advanced-tool-use-2026-11-06-citation",
+            "label": "Cite this event",
+            "event": "Qwen3.5-9B advanced tool-use specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced tool-use surface)"
+          },
+          {
+            "url": "#qwen35-9b-rtx5070-cuda-advanced-reasoning-2026-11-06-citation",
+            "label": "Cite this event",
+            "event": "Qwen3.5-9B advanced reasoning specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "#qwen35-9b-rtx5070-cuda-advanced-long-context-2026-11-06-citation",
+            "label": "Cite this event",
+            "event": "Qwen3.5-9B advanced long-context specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced long-context surface)"
+          },
+          {
+            "url": "#qwen35-9b-rtx5070-cuda-advanced-coding-2026-11-06-citation",
+            "label": "Cite this event",
+            "event": "Qwen3.5-9B advanced coding specialist (RTX 5070 CUDA, thinking-on)",
+            "date": "2026-11-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
+          },
+          {
+            "url": "#qwen35-9b-r9700-hip-m2-geometry-2026-10-22-citation",
+            "label": "Cite this event",
+            "event": "Qwen3.5-9B reference Model/Core baseline (Radeon R9700 HIP, thinking-on)",
+            "date": "2026-10-22",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp HIP on AMD Radeon AI PRO R9700, thinking-on, qualified wide16k-C0 sampler"
+          },
+          {
+            "url": "#context-envelope-completion-2026-09-11-qwen35-9b-citation",
+            "label": "Cite this event",
+            "event": "Context envelope completion",
+            "date": "2026-09-11",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "llama.cpp Q8_0 GGUF"
+          }
+        ]
+      }
+    ],
+    "inkling-2-mini": [
+      {
+        "key": "reports",
+        "label": "Original reports",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md",
+            "label": "Original report",
+            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md",
+            "label": "Original report",
+            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md",
+            "label": "Original report",
+            "event": "LocalMaxxing speed benchmark",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifacts",
+        "links": [
+          {
+            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+            "label": "reviewed source `fcd43a4241eb71e9f56f5f4d4bb125438cc613d9`",
+            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af",
+            "label": "ggml-org GGUF `0bdc580634ceac4c4d921f452777bf44228de9af`",
+            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF/blob/f0da1097633dd7c2f5733e4077cff861be122245/Inkling-2-Mini-GSQ-RCO-Q2_K_XL.gguf",
+            "label": "ISTA-DASLab GSQ-RCO Q2_K_XL evaluated file",
+            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
+          }
+        ]
+      },
+      {
+        "key": "localmaxxing",
+        "label": "LocalMaxxing",
+        "links": [
+          {
+            "url": "https://www.localmaxxing.com/en/models/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF?run=cmxcbo0zu00nbqm01wxj0k75s",
+            "label": "Verified run",
+            "event": "LocalMaxxing speed benchmark",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citations",
+        "links": [
+          {
+            "url": "#inkling-2-mini-r9700-vulkan-batch14-citation",
+            "label": "Cite this event",
+            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "#inkling-2-mini-q2-rtx5070-cuda-2026-12-06-citation",
+            "label": "Cite this event",
+            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
+          },
+          {
+            "url": "#inkling-2-mini-localmaxxing-2026-12-06-citation",
+            "label": "Cite this event",
+            "event": "LocalMaxxing speed benchmark",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
+          }
+        ]
+      }
+    ],
     "granite-4.0-h-small": [
       {
         "key": "reports",
@@ -1023,118 +1591,6 @@
               "RTX 5070"
             ],
             "configuration": "BF16: llama.cpp / RTX 5070 CUDA, reasoning not configurable (publisher template default)"
-          }
-        ]
-      }
-    ],
-    "inkling-2-mini": [
-      {
-        "key": "reports",
-        "label": "Original reports",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md",
-            "label": "Original report",
-            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md",
-            "label": "Original report",
-            "event": "LocalMaxxing speed benchmark",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
-          }
-        ]
-      },
-      {
-        "key": "artifacts",
-        "label": "Model artifacts",
-        "links": [
-          {
-            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
-            "label": "Thinking Machines Lab source revision",
-            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
-          },
-          {
-            "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF/blob/f0da1097633dd7c2f5733e4077cff861be122245/Inkling-2-Mini-GSQ-RCO-Q2_K_XL.gguf",
-            "label": "ISTA-DASLab GSQ-RCO Q2_K_XL evaluated file",
-            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
-          }
-        ]
-      },
-      {
-        "key": "data",
-        "label": "Source data",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
-          }
-        ]
-      },
-      {
-        "key": "localmaxxing",
-        "label": "LocalMaxxing",
-        "links": [
-          {
-            "url": "https://www.localmaxxing.com/en/models/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF?run=cmxcbo0zu00nbqm01wxj0k75s",
-            "label": "Verified run",
-            "event": "LocalMaxxing speed benchmark",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
-          }
-        ]
-      },
-      {
-        "key": "citations",
-        "label": "Citations",
-        "links": [
-          {
-            "url": "#inkling-2-mini-q2-rtx5070-cuda-2026-12-06-citation",
-            "label": "Cite this event",
-            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
-          },
-          {
-            "url": "#inkling-2-mini-localmaxxing-2026-12-06-citation",
-            "label": "Cite this event",
-            "event": "LocalMaxxing speed benchmark",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
           }
         ]
       }
@@ -4291,296 +4747,6 @@
         ]
       }
     ],
-    "qwen35-9b": [
-      {
-        "key": "reports",
-        "label": "Original reports",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08/REPORT.md",
-            "label": "Original report",
-            "event": "Qwen3.5-9B runtime performance (RTX 5070 CUDA, deployment-attributed)",
-            "date": "2026-11-08",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (runtime-performance measurement surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06/REPORT.md",
-            "label": "Original report",
-            "event": "Qwen3.5-9B scored Agentic M3 — research and repository (genuine negatives)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06/REPORT.md",
-            "label": "Original report",
-            "event": "Qwen3.5-9B scored Agentic M3 — readiness and system (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-tool-use-2026-11-06/REPORT.md",
-            "label": "Original report",
-            "event": "Qwen3.5-9B advanced tool-use specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced tool-use surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-reasoning-2026-11-06/REPORT.md",
-            "label": "Original report",
-            "event": "Qwen3.5-9B advanced reasoning specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-long-context-2026-11-06/REPORT.md",
-            "label": "Original report",
-            "event": "Qwen3.5-9B advanced long-context specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced long-context surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-coding-2026-11-06/REPORT.md",
-            "label": "Original report",
-            "event": "Qwen3.5-9B advanced coding specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-r9700-hip-m2-geometry-2026-10-22/REPORT.md",
-            "label": "Original report",
-            "event": "Qwen3.5-9B reference Model/Core baseline (Radeon R9700 HIP, thinking-on)",
-            "date": "2026-10-22",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp HIP on AMD Radeon AI PRO R9700, thinking-on, qualified wide16k-C0 sampler"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen35-9b/events/context-envelope-completion-2026-09-11-qwen35-9b/REPORT.md",
-            "label": "Original report",
-            "event": "Context envelope completion",
-            "date": "2026-09-11",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "llama.cpp Q8_0 GGUF"
-          }
-        ]
-      },
-      {
-        "key": "data",
-        "label": "Source data",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Qwen3.5-9B runtime performance (RTX 5070 CUDA, deployment-attributed)",
-            "date": "2026-11-08",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (runtime-performance measurement surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Qwen3.5-9B scored Agentic M3 — research and repository (genuine negatives)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Qwen3.5-9B scored Agentic M3 — readiness and system (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-tool-use-2026-11-06/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Qwen3.5-9B advanced tool-use specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced tool-use surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-reasoning-2026-11-06/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Qwen3.5-9B advanced reasoning specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-long-context-2026-11-06/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Qwen3.5-9B advanced long-context specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced long-context surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-rtx5070-cuda-advanced-coding-2026-11-06/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Qwen3.5-9B advanced coding specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/a8e5cc762eb9b0c52c9de870264d943841c2c8be/models/qwen35-9b/events/qwen35-9b-r9700-hip-m2-geometry-2026-10-22/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Qwen3.5-9B reference Model/Core baseline (Radeon R9700 HIP, thinking-on)",
-            "date": "2026-10-22",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp HIP on AMD Radeon AI PRO R9700, thinking-on, qualified wide16k-C0 sampler"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen35-9b/events/context-envelope-completion-2026-09-11-qwen35-9b/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Context envelope completion",
-            "date": "2026-09-11",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "llama.cpp Q8_0 GGUF"
-          }
-        ]
-      },
-      {
-        "key": "citations",
-        "label": "Citations",
-        "links": [
-          {
-            "url": "#qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08-citation",
-            "label": "Cite this event",
-            "event": "Qwen3.5-9B runtime performance (RTX 5070 CUDA, deployment-attributed)",
-            "date": "2026-11-08",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (runtime-performance measurement surface)"
-          },
-          {
-            "url": "#qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06-citation",
-            "label": "Cite this event",
-            "event": "Qwen3.5-9B scored Agentic M3 — research and repository (genuine negatives)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "#qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06-citation",
-            "label": "Cite this event",
-            "event": "Qwen3.5-9B scored Agentic M3 — readiness and system (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "#qwen35-9b-rtx5070-cuda-advanced-tool-use-2026-11-06-citation",
-            "label": "Cite this event",
-            "event": "Qwen3.5-9B advanced tool-use specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced tool-use surface)"
-          },
-          {
-            "url": "#qwen35-9b-rtx5070-cuda-advanced-reasoning-2026-11-06-citation",
-            "label": "Cite this event",
-            "event": "Qwen3.5-9B advanced reasoning specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "#qwen35-9b-rtx5070-cuda-advanced-long-context-2026-11-06-citation",
-            "label": "Cite this event",
-            "event": "Qwen3.5-9B advanced long-context specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (advanced long-context surface)"
-          },
-          {
-            "url": "#qwen35-9b-rtx5070-cuda-advanced-coding-2026-11-06-citation",
-            "label": "Cite this event",
-            "event": "Qwen3.5-9B advanced coding specialist (RTX 5070 CUDA, thinking-on)",
-            "date": "2026-11-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp CUDA on RTX 5070, thinking-on (specialist and scored-M3 surface)"
-          },
-          {
-            "url": "#qwen35-9b-r9700-hip-m2-geometry-2026-10-22-citation",
-            "label": "Cite this event",
-            "event": "Qwen3.5-9B reference Model/Core baseline (Radeon R9700 HIP, thinking-on)",
-            "date": "2026-10-22",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp HIP on AMD Radeon AI PRO R9700, thinking-on, qualified wide16k-C0 sampler"
-          },
-          {
-            "url": "#context-envelope-completion-2026-09-11-qwen35-9b-citation",
-            "label": "Cite this event",
-            "event": "Context envelope completion",
-            "date": "2026-09-11",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "llama.cpp Q8_0 GGUF"
-          }
-        ]
-      }
-    ],
     "neohorse-1-9b": [
       {
         "key": "reports",
@@ -6222,11 +6388,156 @@
     ]
   },
   "recent_evaluations": [
-    "granite-4-0-h-small-r9700-vulkan-batch13",
-    "qwen3-4b-rtx5070-cuda-batch12-cont",
-    "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13"
+    "qwen3-8b-rtx5070-cuda-batch14",
+    "qwen3-5-9b-r9700-vulkan-batch14",
+    "inkling-2-mini-r9700-vulkan-batch14"
   ],
   "events": [
+    {
+      "event_id": "qwen3-5-9b-r9700-vulkan-batch14",
+      "slug": "eval-qwen3-5-9b-r9700-vulkan-batch14",
+      "model_id": "qwen35-9b",
+      "model": "Qwen3.5-9B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Qwen3.5-9B: BF16 Core and Advanced Coding",
+      "profile_id": "qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15",
+      "profile_name": "BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-15",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-15",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/qwen35-9b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-16",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/3c444ba0679c6ccd82b9fedd24fe5f72b0b0dafd/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication-registry.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+          "label": "Qwen/Qwen3.5-9B"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "qwen3-8b-rtx5070-cuda-batch14",
+      "slug": "eval-qwen3-8b-rtx5070-cuda-batch14",
+      "model_id": "qwen3-8b",
+      "model": "Qwen3-8B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Qwen3-8B: Core and Advanced Tool Use",
+      "profile_id": "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15",
+      "profile_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "date": "2026-12-15",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 5070",
+      "catalog_sections": [
+        "Model/Core",
+        "Tool Use"
+      ],
+      "event_date": "2026-12-15",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/qwen3-8b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070"
+      ],
+      "published_date": "2026-12-16",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-8B/tree/b968826d9c46dd6066d109eabc6255188de91218",
+          "label": "b968826d…"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/7c41481f57cb95916b40956ab2f0b139b296d974",
+          "label": "official Qwen GGUF `7c41481f57cb95916b40956ab2f0b139b296d974`"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "inkling-2-mini-r9700-vulkan-batch14",
+      "slug": "eval-inkling-2-mini-r9700-vulkan-batch14",
+      "model_id": "inkling-2-mini",
+      "model": "Thinking Machines Lab Inkling 2 Mini",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+      "profile_id": "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15",
+      "profile_name": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-15",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Model/Core"
+      ],
+      "event_date": "2026-12-15",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/inkling-2-mini/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-16",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+          "label": "reviewed source `fcd43a4241eb71e9f56f5f4d4bb125438cc613d9`"
+        },
+        {
+          "url": "https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af",
+          "label": "ggml-org GGUF `0bdc580634ceac4c4d921f452777bf44228de9af`"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
       "slug": "eval-ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",

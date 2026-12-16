@@ -12,6 +12,33 @@
       "latest_evidence_date": "2026-12-15"
     },
     {
+      "model_id": "qwen3-8b",
+      "display_name": "Qwen3-8B",
+      "page": "/evaluations/qwen3-8b/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-15"
+    },
+    {
+      "model_id": "qwen35-9b",
+      "display_name": "Qwen3.5-9B",
+      "page": "/evaluations/qwen35-9b/",
+      "classification": null,
+      "profile_count": 7,
+      "event_count": 10,
+      "latest_evidence_date": "2026-12-15"
+    },
+    {
+      "model_id": "inkling-2-mini",
+      "display_name": "Thinking Machines Lab Inkling 2 Mini",
+      "page": "/evaluations/inkling-2-mini/",
+      "classification": null,
+      "profile_count": 3,
+      "event_count": 3,
+      "latest_evidence_date": "2026-12-15"
+    },
+    {
       "model_id": "gpt-oss-20b",
       "display_name": "GPT-OSS-20B",
       "page": "/evaluations/gpt-oss-20b/",
@@ -105,15 +132,6 @@
       "model_id": "qwen3-4b-instruct-2507",
       "display_name": "Qwen3-4B-Instruct-2507",
       "page": "/evaluations/qwen3-4b-instruct-2507/",
-      "classification": null,
-      "profile_count": 2,
-      "event_count": 2,
-      "latest_evidence_date": "2026-12-06"
-    },
-    {
-      "model_id": "inkling-2-mini",
-      "display_name": "Thinking Machines Lab Inkling 2 Mini",
-      "page": "/evaluations/inkling-2-mini/",
       "classification": null,
       "profile_count": 2,
       "event_count": 2,
@@ -388,15 +406,6 @@
       "profile_count": 5,
       "event_count": 7,
       "latest_evidence_date": "2026-11-09"
-    },
-    {
-      "model_id": "qwen35-9b",
-      "display_name": "Qwen3.5-9B",
-      "page": "/evaluations/qwen35-9b/",
-      "classification": null,
-      "profile_count": 6,
-      "event_count": 9,
-      "latest_evidence_date": "2026-11-08"
     },
     {
       "model_id": "ling-3.0-tiny",

@@ -2,7 +2,7 @@
 title = "LFM3-1.7B"
 description = "Tested configurations, results, and original evidence for LFM3-1.7B."
 template = "lab_model.html"
-weight = 24
+weight = 26
 
 [extra]
 kind = "model"
@@ -472,7 +472,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.1, seed 42, temperature 0.1, top_k 50, top_p 1.0.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28/profile.json)
 
 Events on this configuration:
 
@@ -489,7 +489,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/lfm3-1.7b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/lfm3-1.7b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-11-28 Model/Core + Advanced Coding</summary>

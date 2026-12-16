@@ -2,18 +2,18 @@
 title = "Thinking Machines Lab Inkling 2 Mini"
 description = "Tested configurations, results, and original evidence for Thinking Machines Lab Inkling 2 Mini."
 template = "lab_model.html"
-weight = 13
+weight = 4
 
 [extra]
 kind = "model"
 model_id = "inkling-2-mini"
 vendor = "Thinking Machines Lab"
 findings_first = true
-catalog_artifact = "GSQ-RCO Q2_K_XL"
-catalog_profile_id = "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06"
-profile_count = 2
-event_count = 2
-latest_evidence_date = 2026-12-06
+catalog_artifact = "GGUF · IQ4_NL"
+catalog_profile_id = "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15"
+profile_count = 3
+event_count = 3
+latest_evidence_date = 2026-12-15
 +++
 
 <nav class="evaluation-jumps" aria-label="On this evaluation page">
@@ -404,6 +404,237 @@ Configuration: GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 · `i
 
 </article>
 
+<article class="evaluation-event" id="inkling-2-mini-r9700-vulkan-batch14">
+<div class="evaluation-event-summary">
+<div class="evaluation-event-identity">
+<time datetime="2026-12-15">2026-12-15</time>
+<h3><a href="#inkling-2-mini-r9700-vulkan-batch14">Model/Core</a></h3>
+<p class="evaluation-condition">IQ4_NL · AI PRO R9700 · llama.cpp b13006 (Vulkan) · Reasoning on</p>
+</div>
+<div class="evaluation-event-brief">
+<ul>
+<li><strong>Model/Core:</strong> 57 PASS · 1 FAIL · 58 scored. 1 budget-limited capability check outside the scored denominator. Performance: 2 of 2 workloads measured (not scored).</li>
+<li class="evaluation-brief-note">Reliability 1 FAIL</li>
+</ul>
+</div>
+<div class="evaluation-event-links">
+<a href="https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md">Original report</a>
+<a href="#inkling-2-mini-r9700-vulkan-batch14-measurements">Measurements</a>
+</div>
+</div>
+
+<details class="publication-citation" id="inkling-2-mini-r9700-vulkan-batch14-citation">
+<summary>Cite this event</summary>
+<p data-citation-text>Model/Core (2026-12-15). Event: inkling-2-mini-r9700-vulkan-batch14. Configuration: inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15. Original evidence: https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md.</p>
+<p><a href="#inkling-2-mini-r9700-vulkan-batch14" data-citation-permalink>Permanent event link</a></p>
+<button type="button" data-copy-citation hidden>Copy citation</button>
+<span role="status" data-copy-status></span>
+</details>
+
+<details class="evaluation-event-data">
+<summary>Results and evidence</summary>
+
+<details>
+<summary>Recorded verdict and review scope</summary>
+
+#### WELP outcome
+
+- **Outcome:** Finalized independent section findings
+- **Classification:** NOT_ASSIGNED
+- **Methodology snapshot:** model-baseline/4
+
+Website publication: published.
+
+**Scientific review:** Accepted for the recorded sections on this tested configuration. The original review and its publication decision at the time are preserved under Technical evidence.
+
+
+</details>
+
+#### Section results
+
+##### baseline (model-baseline/4)
+
+<div class="evaluation-outcomes">
+<p class="evaluation-denominator">58 scored capability checks</p>
+<ul class="evaluation-outcome-labels"><li class="is-pass"><strong>57</strong> PASS</li><li class="is-fail"><strong>1</strong> FAIL</li></ul>
+<div class="evaluation-count-bar" aria-hidden="true"><span class="is-pass" style="flex-grow:57"></span><span class="is-fail" style="flex-grow:1"></span></div>
+</div>
+
+1 budget-limited capability check outside the scored denominator. Performance: 2 of 2 workloads measured (not scored).
+
+Full inventory: 61 recorded · 59 PASS, 1 FAIL, 1 NOT_EVALUABLE.
+
+**Negative or limited outcomes:** 1 FAIL; 1 NOT_EVALUABLE (BUDGET_LIMITED).
+
+<details>
+<summary>Task identities, reasons and limits</summary>
+
+- `hall-git-timewarp` · NOT_EVALUABLE · INCOMPLETE · VALID · NOT_SCOREABLE · BUDGET_LIMITED · BUDGET
+- `strict-extract-09` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+
+</details>
+
+**Capability breakdown**
+
+<figure class="lab-chart lab-capability">
+<figcaption><strong>Scored outcomes by category</strong><span>58 scored capability checks · 57 PASS · 1 FAIL</span><span class="lab-chart-source">2026-12-15 · AI PRO R9700</span></figcaption>
+<div class="lab-chart-legend"><span class="lab-key-pass">PASS</span><span class="lab-key-fail">FAIL</span><span class="lab-axis-unit">Scored checks per category</span></div>
+<ul class="lab-cap-list">
+<li><span class="lab-cap-name">Coding</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="5" height="10"/><rect class="lab-bar-fail" x="5" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>5</b> PASS · <b>0</b> FAIL · 5 scored</span></li>
+<li><span class="lab-cap-name">Context</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="8" height="10"/><rect class="lab-bar-fail" x="8" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>8</b> PASS · <b>0</b> FAIL · 8 scored</span></li>
+<li><span class="lab-cap-name">Instruction following</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="15" height="10"/><rect class="lab-bar-fail" x="15" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>15</b> PASS · <b>0</b> FAIL · 15 scored</span></li>
+<li><span class="lab-cap-name">Reasoning</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="6" height="10"/><rect class="lab-bar-fail" x="6" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>6</b> PASS · <b>0</b> FAIL · 6 scored</span></li>
+<li><span class="lab-cap-name">Reliability</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="18" height="10"/><rect class="lab-bar-fail" x="18" width="1" height="10"/></svg></span><span class="lab-cap-count"><b>18</b> PASS · <b>1</b> FAIL · 19 scored<small>1 measured, not scored</small></span></li>
+<li><span class="lab-cap-name">Structured output</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="2" height="10"/><rect class="lab-bar-fail" x="2" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>2</b> PASS · <b>0</b> FAIL · 2 scored</span></li>
+<li><span class="lab-cap-name">Tool use</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="3" height="10"/><rect class="lab-bar-fail" x="3" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>3</b> PASS · <b>0</b> FAIL · 3 scored</span></li>
+</ul>
+<div class="lab-cap-axis"><div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span></div></div>
+<p class="lab-chart-note">1 budget-limited capability check outside the scored denominator. Performance: 2 of 2 workloads measured (not scored).</p>
+</figure>
+
+- Coverage status: COMPLETE_WITH_DOCUMENTED_LIMITATIONS.
+- Coverage rule (as recorded): Every fixed applicable task identity; one result per identity, no duplicated credit.
+- Coverage advancement: NOT_CALIBRATED.
+
+| Category | Pass | Fail | Measured | Scored | Status |
+|---|---|---|---|---|---|
+| coding | 5 | 0 | 5 | 5 | COMPLETE |
+| context | 8 | 0 | 8 | 8 | COMPLETE |
+| instruction_following | 15 | 0 | 15 | 15 | COMPLETE |
+| performance | 0 | 0 | 2 | 0 | COMPLETE |
+| reasoning | 6 | 0 | 6 | 6 | COMPLETE |
+| reliability | 18 | 1 | 20 | 19 | COMPLETE_WITH_DOCUMENTED_LIMITATIONS |
+| structured_output | 2 | 0 | 2 | 2 | COMPLETE |
+| tool_use | 3 | 0 | 3 | 3 | COMPLETE |
+
+**Resource boundary samples** (not peak utilization): maximum sampled VRAM used: **16.82 GiB** (18,056,478,720 bytes).
+
+
+<a id="inkling-2-mini-r9700-vulkan-batch14-measurements"></a>
+
+**Measured performance** (this deployment only).
+
+<p class="lab-chart-note">No prompt reuse recorded · Streaming · 3 recorded repeats. Spans are observed minima and maxima, not uncertainty intervals. Each dot is an observation; vertical offsets only separate repeats.</p>
+<div class="lab-chart-grid">
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Generation throughput</strong><span>Native timing · tok/s</span><span class="lab-chart-source">2026-12-15 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 32 input tokens</span><span class="lab-repeat-value">52.59–53.97 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:65.735938044916%;--plot-width:1.728465605263%"></b><i style="--plot-x:65.735938044916%;--plot-y:25.000000000000%"></i><i style="--plot-x:67.243402714368%;--plot-y:50.000000000000%"></i><i style="--plot-x:67.464403650179%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 4,052 input tokens</span><span class="lab-repeat-value">51.26–51.47 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:64.079291188237%;--plot-width:0.262197472853%"></b><i style="--plot-x:64.104455487974%;--plot-y:25.000000000000%"></i><i style="--plot-x:64.341488661091%;--plot-y:50.000000000000%"></i><i style="--plot-x:64.079291188237%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span></div>
+</figure>
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Time to first token</strong><span>Recorded TTFT · s</span><span class="lab-chart-source">2026-12-15 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 32 input tokens</span><span class="lab-repeat-value">0.2077–0.2403 s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:2.596255287790%;--plot-width:0.407929299399%"></b><i style="--plot-x:3.004184587189%;--plot-y:25.000000000000%"></i><i style="--plot-x:2.596255287790%;--plot-y:50.000000000000%"></i><i style="--plot-x:2.605681124987%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 4,052 input tokens</span><span class="lab-repeat-value">4.215–4.259 s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:52.686052900390%;--plot-width:0.550142062275%"></b><i style="--plot-x:53.236194962665%;--plot-y:25.000000000000%"></i><i style="--plot-x:52.686052900390%;--plot-y:50.000000000000%"></i><i style="--plot-x:52.801850799733%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>2</span><span>4</span><span>6</span><span>8</span></div>
+</figure>
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Prompt processing</strong><span>Native prefill · tok/s</span><span class="lab-chart-source">2026-12-15 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 32 input tokens</span><span class="lab-repeat-value">170–200.8 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:16.996775924067%;--plot-width:3.086443918154%"></b><i style="--plot-x:16.996775924067%;--plot-y:25.000000000000%"></i><i style="--plot-x:20.083219842221%;--plot-y:50.000000000000%"></i><i style="--plot-x:19.948010497641%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 4,052 input tokens</span><span class="lab-repeat-value">963.8–974 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:96.382836814248%;--plot-width:1.014430341505%"></b><i style="--plot-x:96.382836814248%;--plot-y:25.000000000000%"></i><i style="--plot-x:97.397267155752%;--plot-y:50.000000000000%"></i><i style="--plot-x:97.231703966415%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>250</span><span>500</span><span>750</span><span>1,000</span></div>
+</figure>
+</div>
+<details class="lab-chart-values"><summary>Exact plotted observations</summary><ul>
+<li><strong>Generation throughput · Short workload · 32 input tokens</strong> (Native timing): 52.588750435933065, 53.79472217149474, 53.97152292014345 tok/s</li>
+<li><strong>Generation throughput · Substantial workload · 4,052 input tokens</strong> (Native timing): 51.28356439037892, 51.47319092887251, 51.263432950589774 tok/s</li>
+<li><strong>Time to first token · Short workload · 32 input tokens</strong> (Recorded TTFT): 0.24033476697513834, 0.2077004230231978, 0.20845448999898508 s</li>
+<li><strong>Time to first token · Substantial workload · 4,052 input tokens</strong> (Recorded TTFT): 4.258895597013179, 4.2148842320311815, 4.224148063978646 s</li>
+<li><strong>Prompt processing · Short workload · 32 input tokens</strong> (Native prefill): 169.96775924066904, 200.83219842221206, 199.48010497640524 tok/s</li>
+<li><strong>Prompt processing · Substantial workload · 4,052 input tokens</strong> (Native prefill): 963.8283681424753, 973.9726715575223, 972.3170396641523 tok/s</li>
+</ul></details>
+
+
+<a id="inkling-2-mini-r9700-vulkan-batch14-context"></a>
+
+#### Context evidence
+
+<div class="evaluation-context-values">
+<div><span>Configured capacity</span><strong>16,384 tokens</strong><small>Configuration only; not measured useful context.</small></div>
+</div>
+
+**Context limit outcome:** NOT_CLAIMED
+
+- **Constrained result:** See configuration-specific section findings; no composite model score.
+- Model and Agentic findings are independent.
+- Performance is deployment-attributed, never model-quality credit.
+- Missing metrics remain unknown; boundary memory samples are not true peaks.
+
+<details>
+<summary>LocalMaxxing record (as recorded)</summary>
+
+- Status as recorded: BLOCKED
+- Submission reference: not recorded
+- verifiedRun: null (not claimed)
+<p><small>No submission or service-state claim is made by this export.</small></p>
+
+</details>
+
+**Context profile:** envelope complete: NO.
+
+<p class="evaluation-export"><a href="https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/website-publication.json">Structured evidence (JSON)</a>: published export with recorded findings and provenance.</p>
+
+<details class="lab-findings-configs">
+<summary>Full tested identity, runtime and context details (exact hashes, versions and configuration)</summary>
+
+#### Identity
+
+| Field | Value |
+|---|---|
+| Profile identity | `inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15` |
+| Model | inkling-2-mini |
+| Producer (model catalog) | Thinking Machines Lab |
+| Tested artifact | inkling-2-mini |
+| Precision | IQ4_NL |
+| Artifact SHA-256 | `cbdf3fa9dc50a4124977980f37da4f1fa764b0cfe800d275cd43d26ce2a81af4` |
+| Campaign | `inkling-2-mini-r9700-vulkan-batch14` |
+| Record date | 2026-12-15 |
+
+#### Runtime and hardware
+
+| Field | Value |
+|---|---|
+| Engine | llama.cpp b13006-0379ee269 |
+| Runtime backend | `Vulkan` |
+| Hardware | AMD Radeon AI PRO R9700 |
+
+#### Context profile
+
+| Field | Value |
+|---|---|
+| Practical default | not recorded |
+| Guarded context | not recorded |
+| Native model-card maximum | not recorded |
+| Model-card envelope complete | NO |
+| Native maximum disposition | NOT_CLAIMED |
+
+</details>
+
+<details>
+<summary>Event identity and recorded status</summary>
+
+#### 2026-12-15: Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core
+
+HUMAN_ACCEPTED
+
+Configuration: IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan · `inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15`.
+
+- Evidence maturity: CURRENT_WELP
+- Recorded status: NOT_ASSIGNED
+
+</details>
+
+
+</details>
+
+</article>
+
 <article class="evaluation-event" id="inkling-2-mini-localmaxxing-2026-12-06">
 <div class="evaluation-event-summary">
 <div class="evaluation-event-identity">
@@ -486,9 +717,30 @@ Configuration: GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cach
 
 ## Limitations and errata
 
-- Model and Agentic findings are independent. [Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context (2026-12-06)](#inkling-2-mini-q2-rtx5070-cuda-2026-12-06).
-- Performance is deployment-attributed, never model-quality credit. [Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context (2026-12-06)](#inkling-2-mini-q2-rtx5070-cuda-2026-12-06).
-- Missing metrics remain unknown; boundary memory samples are not true peaks. [Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context (2026-12-06)](#inkling-2-mini-q2-rtx5070-cuda-2026-12-06).
+- Model and Agentic findings are independent. (2 events)
+- Performance is deployment-attributed, never model-quality credit. (2 events)
+- Missing metrics remain unknown; boundary memory samples are not true peaks. (2 events)
+
+<details>
+<summary>Sources for recurring guardrails</summary>
+
+**Model and Agentic findings are independent.**
+
+- [Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core (2026-12-15)](/evaluations/inkling-2-mini#inkling-2-mini-r9700-vulkan-batch14)
+- [Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context (2026-12-06)](/evaluations/inkling-2-mini#inkling-2-mini-q2-rtx5070-cuda-2026-12-06)
+
+**Performance is deployment-attributed, never model-quality credit.**
+
+- [Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core (2026-12-15)](/evaluations/inkling-2-mini#inkling-2-mini-r9700-vulkan-batch14)
+- [Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context (2026-12-06)](/evaluations/inkling-2-mini#inkling-2-mini-q2-rtx5070-cuda-2026-12-06)
+
+**Missing metrics remain unknown; boundary memory samples are not true peaks.**
+
+- [Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core (2026-12-15)](/evaluations/inkling-2-mini#inkling-2-mini-r9700-vulkan-batch14)
+- [Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context (2026-12-06)](/evaluations/inkling-2-mini#inkling-2-mini-q2-rtx5070-cuda-2026-12-06)
+
+
+</details>
 
 <a id="tested-profiles"></a>
 
@@ -513,7 +765,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06/profile.json)
 
 Events on this configuration:
 
@@ -530,11 +782,34 @@ Events on this configuration:
 - Deployment topology (as recorded): Native SM120a CUDA; native high reasoning effort 0.9; Flash Attention on; compact f16 sliding-window KV; one slot; 16,384 configured context; no speculative decoding. Not a serving recommendation. Dedicated code-v1 performance only, greedy sampling and cache disabled.
 - Artifact (as recorded): ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF; revision f0da1097633dd7c2f5733e4077cff861be122245; GGUF GSQ-RCO Q2_K_XL; 9792516224 bytes; SHA-256 df264db473adf61660f1968726646a73599e295e882d6a120f675363bd8179e0
 - Runtime (as recorded): llama.cpp (CUDA) b13024-2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06/profile.json)
 
 Events on this configuration:
 
 - [Dedicated LocalMaxxing speed benchmark (2026-12-06)](/evaluations/inkling-2-mini#inkling-2-mini-localmaxxing-2026-12-06); status: BENCHMARK_ONLY (LocalMaxxing; not WELP)
+
+</details>
+
+<details class="lab-findings-configs">
+<summary>IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan<small>GGUF · IQ4_NL · llama.cpp b13006 (Vulkan) · AI PRO R9700 · 16,384-token configured capacity · reasoning ON · 1 event</small></summary>
+
+- Full profile name: IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan.
+- Profile identity: `inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15`.
+- Status: current.
+- Deployment topology (as recorded): One 16,384-token slot; native ON/high; FA ON; fully resident looped deployment, 24 physical layers and 48 logical cache slots.
+- Artifact (as recorded): ggml-org/Inkling-2-Mini-GGUF; Inkling-2-Mini-IQ4_NL.gguf; GGUF revision 0bdc580634ceac4c4d921f452777bf44228de9af; 17627940768 bytes; SHA-256 cbdf3fa9dc50a4124977980f37da4f1fa764b0cfe800d275cd43d26ce2a81af4
+- Artifact revision: 0bdc580634ceac4c4d921f452777bf44228de9af.
+- Artifact format: GGUF.
+- Runtime (as recorded): llama.cpp b13006-0379ee269.
+- Hardware (as recorded): AMD Radeon AI PRO R9700.
+- Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
+- Reasoning arm: ON.
+- Configured capacity: 16,384 tokens.
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/inkling-2-mini/profiles/inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15/profile.json)
+
+Events on this configuration:
+
+- [Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core (2026-12-15)](/evaluations/inkling-2-mini#inkling-2-mini-r9700-vulkan-batch14); status: NOT_ASSIGNED
 
 </details>
 
@@ -546,7 +821,32 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d78d6f7db4ceb6bdf85a74cc1631afbd9215378b/models/inkling-2-mini)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/inkling-2-mini)
+
+<details class="lab-findings-provenance">
+<summary>Event provenance: 2026-12-15 Model/Core</summary>
+
+- Campaign: `inkling-2-mini-r9700-vulkan-batch14`
+- Export disposition: WEBSITE_READY; publication date 2026-12-15
+- Canonical citation (immutable commit/path pin): `https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md`
+- Methodology snapshot: model-baseline/4
+- Scientific acceptance: schema welp-scientific-acceptance/1, decision HUMAN_ACCEPTED, reviewed 2026-12-16
+- Historical acceptance basis (including publication scope at the time, not current site status): Accept the verified Inkling 2 Mini IQ4_NL Core: 57 PASS, 1 FAIL and 1 BUDGET_LIMITED with both performance workloads complete. Advanced Long Context advanced but was not run or accepted: 17,881 native tokens including reserve exceeded the 16,384-token slot.
+- Review source SHA-256: `3b8e20c89cfcb7001e6f33ecbe258788379b2167267a13957afc992f89b2fd98`
+
+| Section | Manifest SHA-256 |
+|---|---|
+| baseline | `5b34ac602e83b141e55b3a6d1b8e91e50ce2b335aa10626868154a63ee52dd21` |
+
+- Artifact revision: 0bdc580634ceac4c4d921f452777bf44228de9af
+- Artifact format: GGUF
+- Runtime backend: Vulkan
+- Export identity: event_date `2026-12-15`, event_id `inkling-2-mini-r9700-vulkan-batch14`, event_type `welp-recharacterization`, model_id `inkling-2-mini`, profile_id `inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15`
+- Export source pin: repository-cache WumboLabs/evaluations @ `3d54556a8c79836a86bc0587959c5e64873b22a4` path models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/website-publication.json sha256 `5decc8b3e005f53ef2b5c4358379dd77910ddcd84e2f0673e6d1159fdf60d2f5`
+
+<p><small>Historical publication provenance note (as recorded): Manifest-bound owner acceptance; Stable v1.7.3 closeout.</small></p>
+
+</details>
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-06 Advanced Long Context + Model/Core</summary>
