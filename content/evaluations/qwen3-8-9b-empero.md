@@ -2,7 +2,7 @@
 title = "Qwen3.8-9B (Empero)"
 description = "Tested configurations, results, and original evidence for Qwen3.8-9B (Empero)."
 template = "lab_model.html"
-weight = 61
+weight = 62
 
 [extra]
 kind = "model"
@@ -205,7 +205,7 @@ Expand a configuration to see its settings and related events.
 - Status: current.
 - Artifact (as recorded): empero-ai/Qwen3.8-9B-GGUF@760121cd70bb4c36b2b5ec58eb765e0df5987efe (Q8_0) + base Q4 lane
 - Runtime (as recorded): llama.cpp/vLLM.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen3.8-9b-empero/profiles/qwen3.8-9b-empero-vendor-battery/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0dfb943d2f15d8f884a258302450d2ce465ace52/models/qwen3.8-9b-empero/profiles/qwen3.8-9b-empero-vendor-battery/profile.json)
 
 Events on this configuration:
 
@@ -221,7 +221,7 @@ Events on this configuration:
 - Status: specialized.
 - Artifact (as recorded): empero-ai/Qwen3.8-9B-Distill-GGUF Q4_K_M / Q5_K_M / Q6_K
 - Runtime (as recorded): llama.cpp.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen3.8-9b-empero/profiles/qwen3.8-9b-empero-distill-llamacpp-q4q5q6-wumboserver/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0dfb943d2f15d8f884a258302450d2ce465ace52/models/qwen3.8-9b-empero/profiles/qwen3.8-9b-empero-distill-llamacpp-q4q5q6-wumboserver/profile.json)
 
 Events on this configuration:
 
@@ -237,7 +237,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/qwen3.8-9b-empero)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0dfb943d2f15d8f884a258302450d2ce465ace52/models/qwen3.8-9b-empero)
 
 ### Legacy provenance
 

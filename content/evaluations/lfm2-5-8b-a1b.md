@@ -2,7 +2,7 @@
 title = "LFM2.5-8B-A1B"
 description = "Tested configurations, results, and original evidence for LFM2.5-8B-A1B."
 template = "lab_model.html"
-weight = 43
+weight = 44
 
 [extra]
 kind = "model"
@@ -964,7 +964,7 @@ Expand a configuration to see its settings and related events.
 - Artifact (as recorded): LiquidAI/LFM2.5-8B-A1B-GGUF@49c14831 :: LFM2.5-8B-A1B-Q6_K.gguf (sha256 7ccf57a2d410d8822d1560a1ca10c8318f3e15d6a8f6d42d1903d58e80ea20a6)
 - Runtime (as recorded): llama.cpp (upstream) b04d4e567cd2fb8d2ded6e17d38dbbcfafe29063 (tag b10999, 0.4.1-dev build 1), CUDA SM120.
 - Hardware (as recorded): WumboJetsII (NVIDIA GeForce RTX 5070 12GB).
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/lfm2.5-8b-a1b/profiles/lfm25-8b-a1b-q6-k-llamacpp-b10999-rtx5070-deployment/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0dfb943d2f15d8f884a258302450d2ce465ace52/models/lfm2.5-8b-a1b/profiles/lfm25-8b-a1b-q6-k-llamacpp-b10999-rtx5070-deployment/profile.json)
 
 Events on this configuration:
 
@@ -988,7 +988,7 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.05, seed 42, temperature 0.2, top_k 80, top_p 1.0.
 - Reasoning arm: NOT_CONFIGURABLE.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/lfm2.5-8b-a1b/profiles/lfm2.5-8b-a1b-rtx5070-cuda-not-configurable-2026-11-10/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0dfb943d2f15d8f884a258302450d2ce465ace52/models/lfm2.5-8b-a1b/profiles/lfm2.5-8b-a1b-rtx5070-cuda-not-configurable-2026-11-10/profile.json)
 
 Events on this configuration:
 
@@ -1011,7 +1011,7 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.05, seed 42, temperature 0.2, top_k 80, top_p 1.0.
 - Reasoning arm: NOT_CONFIGURABLE.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/lfm2.5-8b-a1b/profiles/lfm2.5-8b-a1b-rtx5070-cuda-heli-not-configurable-2026-11-11/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0dfb943d2f15d8f884a258302450d2ce465ace52/models/lfm2.5-8b-a1b/profiles/lfm2.5-8b-a1b-rtx5070-cuda-heli-not-configurable-2026-11-11/profile.json)
 
 Events on this configuration:
 
@@ -1027,7 +1027,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/d4b28cf9f1804a4d8fef9af93dd0dbcb706ea9db/models/lfm2.5-8b-a1b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0dfb943d2f15d8f884a258302450d2ce465ace52/models/lfm2.5-8b-a1b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-11-11 HelicopterBench</summary>

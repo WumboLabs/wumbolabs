@@ -2,6 +2,16 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16": {
+      "file": "data/generated/evaluations-exports/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16.json",
+      "sha256": "b153aa398bd2fd06132d9673319cc8925d1f81b82cd87beee6892cf57bb69f54",
+      "repo": "WumboLabs/evaluations",
+      "ref": "5841d22c0ba0fbed218afe67a4ae7fcfd839fca9",
+      "path": "models/nanbeige4.3-3b/events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16/website-publication.json",
+      "resolved_commit": "5841d22c0ba0fbed218afe67a4ae7fcfd839fca9",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/5841d22c0ba0fbed218afe67a4ae7fcfd839fca9/models/nanbeige4.3-3b/events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-qwen3-5-9b-r9700-vulkan-batch14": {
       "file": "data/generated/evaluations-exports/qwen3-5-9b-r9700-vulkan-batch14.json",
       "sha256": "a3a6befe8c572471eb7cda4c0657a4c1cf506ffe8ae68b050cacf8fbd07ba82c",
@@ -981,6 +991,10 @@
       "campaign": "muse-glimmer-30b-r9700-hip-high-2026-11-17"
     },
     {
+      "slug": "eval-nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
+      "campaign": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16"
+    },
+    {
       "slug": "eval-nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
       "campaign": "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27"
     },
@@ -1154,6 +1168,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 69,
-  "model_events": 138
+  "models": 70,
+  "model_events": 139
 }

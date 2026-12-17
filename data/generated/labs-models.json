@@ -3,6 +3,15 @@
   "generated_by": "scripts/sync_labs.py (model-centric) from data/labs-registry.json",
   "models": [
     {
+      "model_id": "nanbeige4.3-3b",
+      "display_name": "Nanbeige4.3-3B",
+      "page": "/evaluations/nanbeige4-3-3b/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-16"
+    },
+    {
       "model_id": "granite-4.0-h-small",
       "display_name": "IBM Granite 4.0 H Small",
       "page": "/evaluations/granite-4-0-h-small/",

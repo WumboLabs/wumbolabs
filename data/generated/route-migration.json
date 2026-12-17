@@ -633,6 +633,15 @@
       "http_status": 301
     },
     {
+      "old_url": "/labs/nanbeige4-3-3b/",
+      "content_type": "model-page",
+      "model_id": "nanbeige4.3-3b",
+      "event_id": null,
+      "new_url": "/evaluations/nanbeige4-3-3b/",
+      "mechanism": "cloudflare-redirects",
+      "http_status": 301
+    },
+    {
       "old_url": "/labs/qwen3.8-27b/",
       "content_type": "event-url",
       "model_id": "qwen38-27b",
