@@ -2,6 +2,16 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-qwen3-5-4b-rtx5070-cuda-batch15": {
+      "file": "data/generated/evaluations-exports/qwen3-5-4b-rtx5070-cuda-batch15.json",
+      "sha256": "c55272daec19fb894731d20eea0d7a8fa2b1d5281b3c26cde588430c4a48bc7f",
+      "repo": "WumboLabs/evaluations",
+      "ref": "3c896886bb11b1ecb570ec0a74c7cb33e7822027",
+      "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication-registry.json",
+      "resolved_commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/3c896886bb11b1ecb570ec0a74c7cb33e7822027/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication-registry.json",
+      "kind": "repository-cache"
+    },
     "eval-nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16": {
       "file": "data/generated/evaluations-exports/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16.json",
       "sha256": "b153aa398bd2fd06132d9673319cc8925d1f81b82cd87beee6892cf57bb69f54",
@@ -1055,6 +1065,10 @@
       "campaign": "qwen3-4b-rtx5070-cuda-batch12-cont"
     },
     {
+      "slug": "eval-qwen3-5-4b-rtx5070-cuda-batch15",
+      "campaign": "qwen3-5-4b-rtx5070-cuda-batch15"
+    },
+    {
       "slug": "eval-qwen3-5-9b-r9700-vulkan-batch14",
       "campaign": "qwen3-5-9b-r9700-vulkan-batch14"
     },
@@ -1169,5 +1183,5 @@
   ],
   "pending_public_evidence": [],
   "models": 70,
-  "model_events": 139
+  "model_events": 140
 }

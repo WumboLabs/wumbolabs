@@ -2,7 +2,7 @@
 title = "NeoHorse-1-9B"
 description = "Tested configurations, results, and original evidence for NeoHorse-1-9B."
 template = "lab_model.html"
-weight = 48
+weight = 49
 
 [extra]
 kind = "model"
@@ -405,7 +405,7 @@ Expand a configuration to see its settings and related events.
 - Artifact (as recorded): TokenRhythm/NeoHorse-1-9B-GGUF@ddcb4c93 :: NeoHorse-1-9B-Q8_0.gguf (sha256 519869730bda973ec50bb3ac42cd874569e5f3a57c3e0d5d23a2b5040e93310f)
 - Runtime (as recorded): llama.cpp b10999.
 - Hardware (as recorded): NVIDIA GeForce RTX 5070 12 GB.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0dfb943d2f15d8f884a258302450d2ce465ace52/models/neohorse-1-9b/profiles/neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-on/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/89b0cd6e31f44f1d5d73d2eadf266524b1a5e495/models/neohorse-1-9b/profiles/neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-on/profile.json)
 
 Events on this configuration:
 
@@ -423,7 +423,7 @@ Events on this configuration:
 - Artifact (as recorded): TokenRhythm/NeoHorse-1-9B-GGUF@ddcb4c93 :: NeoHorse-1-9B-Q8_0.gguf (sha256 519869730bda973ec50bb3ac42cd874569e5f3a57c3e0d5d23a2b5040e93310f)
 - Runtime (as recorded): llama.cpp b10999.
 - Hardware (as recorded): NVIDIA GeForce RTX 5070 12 GB.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0dfb943d2f15d8f884a258302450d2ce465ace52/models/neohorse-1-9b/profiles/neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/89b0cd6e31f44f1d5d73d2eadf266524b1a5e495/models/neohorse-1-9b/profiles/neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off/profile.json)
 
 Events on this configuration:
 
@@ -439,7 +439,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0dfb943d2f15d8f884a258302450d2ce465ace52/models/neohorse-1-9b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/89b0cd6e31f44f1d5d73d2eadf266524b1a5e495/models/neohorse-1-9b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-09-25 First fresh-model WELP campaign under the model-agentic snapshot: full Model science of the publisher-default Reasoning On profile; case C measured (Reasoning Off sibling required)</summary>

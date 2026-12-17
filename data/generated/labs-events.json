@@ -65,7 +65,7 @@
       "RTX 5070": "initial-evaluation-2026-08-27"
     },
     "qwen35-4b": {
-      "RTX 5070": "context-envelope-completion-2026-09-11-qwen35-4b"
+      "RTX 5070": "qwen3-5-4b-rtx5070-cuda-batch15"
     },
     "qwen35-9b": {
       "AI PRO R9700": "qwen3-5-9b-r9700-vulkan-batch14",
@@ -248,6 +248,112 @@
     }
   },
   "model_resources": {
+    "qwen35-4b": [
+      {
+        "key": "reports",
+        "label": "Original reports",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/ed31b676318b95e69e05a225f136a056fc4e0bbe/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen3.5-4B: Q4_K_M Core and Advanced Coding",
+            "date": "2026-12-16",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen35-4b/events/context-envelope-completion-2026-09-11-qwen35-4b/REPORT.md",
+            "label": "Original report",
+            "event": "Context envelope completion",
+            "date": "2026-09-11",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "llama.cpp BF16 GGUF"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifacts",
+        "links": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/tree/e87f176479d0855a907a41277aca2f8ee7a09523",
+            "label": "Qwen3.5-4B GGUF",
+            "event": "Qwen3.5-4B: Q4_K_M Core and Advanced Coding",
+            "date": "2026-12-16",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+            "label": "Qwen's pinned source reference",
+            "event": "Qwen3.5-4B: Q4_K_M Core and Advanced Coding",
+            "date": "2026-12-16",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/3c896886bb11b1ecb570ec0a74c7cb33e7822027/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication-registry.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen3.5-4B: Q4_K_M Core and Advanced Coding",
+            "date": "2026-12-16",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen35-4b/events/context-envelope-completion-2026-09-11-qwen35-4b/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Context envelope completion",
+            "date": "2026-09-11",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "llama.cpp BF16 GGUF"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citations",
+        "links": [
+          {
+            "url": "#qwen3-5-4b-rtx5070-cuda-batch15-citation",
+            "label": "Cite this event",
+            "event": "Qwen3.5-4B: Q4_K_M Core and Advanced Coding",
+            "date": "2026-12-16",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "#context-envelope-completion-2026-09-11-qwen35-4b-citation",
+            "label": "Cite this event",
+            "event": "Context envelope completion",
+            "date": "2026-09-11",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "llama.cpp BF16 GGUF"
+          }
+        ]
+      }
+    ],
     "nanbeige4.3-3b": [
       {
         "key": "reports",
@@ -5821,56 +5927,6 @@
         ]
       }
     ],
-    "qwen35-4b": [
-      {
-        "key": "reports",
-        "label": "Original report",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen35-4b/events/context-envelope-completion-2026-09-11-qwen35-4b/REPORT.md",
-            "label": "Original report",
-            "event": "Context envelope completion",
-            "date": "2026-09-11",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "llama.cpp BF16 GGUF"
-          }
-        ]
-      },
-      {
-        "key": "data",
-        "label": "Source data",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen35-4b/events/context-envelope-completion-2026-09-11-qwen35-4b/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Context envelope completion",
-            "date": "2026-09-11",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "llama.cpp BF16 GGUF"
-          }
-        ]
-      },
-      {
-        "key": "citations",
-        "label": "Citation",
-        "links": [
-          {
-            "url": "#context-envelope-completion-2026-09-11-qwen35-4b-citation",
-            "label": "Cite this event",
-            "event": "Context envelope completion",
-            "date": "2026-09-11",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "llama.cpp BF16 GGUF"
-          }
-        ]
-      }
-    ],
     "minicpm5-2b": [
       {
         "key": "reports",
@@ -6467,11 +6523,61 @@
     ]
   },
   "recent_evaluations": [
+    "qwen3-5-4b-rtx5070-cuda-batch15",
     "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
-    "qwen3-8b-rtx5070-cuda-batch14",
-    "qwen3-5-9b-r9700-vulkan-batch14"
+    "qwen3-8b-rtx5070-cuda-batch14"
   ],
   "events": [
+    {
+      "event_id": "qwen3-5-4b-rtx5070-cuda-batch15",
+      "slug": "eval-qwen3-5-4b-rtx5070-cuda-batch15",
+      "model_id": "qwen35-4b",
+      "model": "Qwen3.5-4B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Qwen3.5-4B: Q4_K_M Core and Advanced Coding",
+      "profile_id": "qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16",
+      "profile_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "date": "2026-12-16",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 5070",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-16",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/ed31b676318b95e69e05a225f136a056fc4e0bbe/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/qwen35-4b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070"
+      ],
+      "published_date": "2026-12-17",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/3c896886bb11b1ecb570ec0a74c7cb33e7822027/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication-registry.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/tree/e87f176479d0855a907a41277aca2f8ee7a09523",
+          "label": "Qwen3.5-4B GGUF"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+          "label": "Qwen's pinned source reference"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
       "slug": "eval-nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",

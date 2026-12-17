@@ -12,6 +12,15 @@
       "latest_evidence_date": "2026-12-16"
     },
     {
+      "model_id": "qwen35-4b",
+      "display_name": "Qwen3.5-4B",
+      "page": "/evaluations/qwen35-4b/",
+      "classification": null,
+      "profile_count": 2,
+      "event_count": 2,
+      "latest_evidence_date": "2026-12-16"
+    },
+    {
       "model_id": "granite-4.0-h-small",
       "display_name": "IBM Granite 4.0 H Small",
       "page": "/evaluations/granite-4-0-h-small/",
@@ -504,15 +513,6 @@
       "classification": "READY_WITH_GUARDRAILS",
       "profile_count": 1,
       "event_count": 2,
-      "latest_evidence_date": "2026-09-11"
-    },
-    {
-      "model_id": "qwen35-4b",
-      "display_name": "Qwen3.5-4B",
-      "page": "/evaluations/qwen35-4b/",
-      "classification": null,
-      "profile_count": 1,
-      "event_count": 1,
       "latest_evidence_date": "2026-09-11"
     },
     {

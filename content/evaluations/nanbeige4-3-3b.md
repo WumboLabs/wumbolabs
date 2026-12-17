@@ -390,7 +390,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.6, top_k 20, top_p 0.95.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0dfb943d2f15d8f884a258302450d2ce465ace52/models/nanbeige4.3-3b/profiles/nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/89b0cd6e31f44f1d5d73d2eadf266524b1a5e495/models/nanbeige4.3-3b/profiles/nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16/profile.json)
 
 Events on this configuration:
 
@@ -406,7 +406,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0dfb943d2f15d8f884a258302450d2ce465ace52/models/nanbeige4.3-3b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/89b0cd6e31f44f1d5d73d2eadf266524b1a5e495/models/nanbeige4.3-3b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-16 Model/Core</summary>

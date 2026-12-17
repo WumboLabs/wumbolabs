@@ -2,7 +2,7 @@
 title = "MiniCPM5-15B-A2.5B"
 description = "Tested configurations, results, and original evidence for MiniCPM5-15B-A2.5B."
 template = "lab_model.html"
-weight = 20
+weight = 21
 
 [extra]
 kind = "model"
@@ -513,7 +513,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0dfb943d2f15d8f884a258302450d2ce465ace52/models/minicpm5-15b-a2.5b/profiles/minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/89b0cd6e31f44f1d5d73d2eadf266524b1a5e495/models/minicpm5-15b-a2.5b/profiles/minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05/profile.json)
 
 Events on this configuration:
 
@@ -530,7 +530,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0dfb943d2f15d8f884a258302450d2ce465ace52/models/minicpm5-15b-a2.5b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/89b0cd6e31f44f1d5d73d2eadf266524b1a5e495/models/minicpm5-15b-a2.5b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-05 Advanced Long Context + Model/Core</summary>
