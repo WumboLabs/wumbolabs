@@ -2,7 +2,7 @@
 title = "IBM Granite 4.2 3B"
 description = "Tested configurations, results, and original evidence for IBM Granite 4.2 3B."
 template = "lab_model.html"
-weight = 14
+weight = 15
 
 [extra]
 kind = "model"
@@ -534,7 +534,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/89b0cd6e31f44f1d5d73d2eadf266524b1a5e495/models/granite-4.2-3b/profiles/granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/4b8fea04d412be3796d9b4aecfb2fde217140037/models/granite-4.2-3b/profiles/granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06/profile.json)
 
 Events on this configuration:
 
@@ -551,7 +551,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/89b0cd6e31f44f1d5d73d2eadf266524b1a5e495/models/granite-4.2-3b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/4b8fea04d412be3796d9b4aecfb2fde217140037/models/granite-4.2-3b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-06 Advanced Long Context + Model/Core</summary>

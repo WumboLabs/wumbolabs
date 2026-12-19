@@ -2,6 +2,16 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-muse-glimmer-1-5-30b-r9700-vulkan-ordinary": {
+      "file": "data/generated/evaluations-exports/muse-glimmer-1-5-30b-r9700-vulkan-ordinary.json",
+      "sha256": "51354c217b6848832b8fda3169fa932dc50e444401c30087f200479171d247b8",
+      "repo": "WumboLabs/evaluations",
+      "ref": "bc110302c25369ba2882ffed40390ed921e6d535",
+      "path": "models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/website-publication.json",
+      "resolved_commit": "bc110302c25369ba2882ffed40390ed921e6d535",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/bc110302c25369ba2882ffed40390ed921e6d535/models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-qwen3-5-4b-rtx5070-cuda-batch15": {
       "file": "data/generated/evaluations-exports/qwen3-5-4b-rtx5070-cuda-batch15.json",
       "sha256": "c55272daec19fb894731d20eea0d7a8fa2b1d5281b3c26cde588430c4a48bc7f",
@@ -997,6 +1007,10 @@
       "campaign": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13"
     },
     {
+      "slug": "eval-muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+      "campaign": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary"
+    },
+    {
       "slug": "eval-muse-glimmer-30b-r9700-hip-high-2026-11-17",
       "campaign": "muse-glimmer-30b-r9700-hip-high-2026-11-17"
     },
@@ -1182,6 +1196,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 70,
-  "model_events": 140
+  "models": 71,
+  "model_events": 141
 }
