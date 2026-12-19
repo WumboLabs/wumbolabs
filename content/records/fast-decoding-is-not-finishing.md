@@ -8,32 +8,42 @@ back_label = "Back to Research"
 back_url = "/records/"
 +++
 
-A model can generate hundreds of tokens per second and still get the task wrong. It can also pass difficult reasoning checks and leave a different request unanswered. Both happened on the same RTX 5070. This note uses two published WELP evaluations to show why we report those outcomes separately.
+A model can generate hundreds of tokens per second and still get the task wrong. It can also pass difficult reasoning checks and leave a different request unanswered. Both happened on the same RTX 5070.
 
-Our [August Qwen3.8-27B investigation](/records/qwen38-27b-rtx5070-evaluation/) asked how far a 12 GB card could stretch on one model and configuration. The newer [WELP methodology](/methodology/) gives a more consistent way to ask what happens once a deployment is running: which requests finish, what they return, and how fast the runtime generates tokens when we can measure it. The August results retain their original methodology; they are not retroactively scored as WELP results.
+<figure class="decoding-checks" aria-labelledby="request-questions" aria-describedby="request-sequence">
+  <figcaption><strong id="request-questions">Three questions about a request</strong> <span id="request-sequence">Conceptual sequence, not a measured timeline.</span></figcaption>
+  <ol role="list">
+    <li><strong>First token</strong>How quickly does output begin?<span>Time to first token (TTFT)</span></li>
+    <li><strong>Request completion</strong>Does the request finish?<span>Completion outcome and, if completed, total request latency</span></li>
+    <li><strong>Correctness check</strong>Did the result satisfy the task?<span>Independent assessment of the answer or tool outcome</span></li>
+  </ol>
+  <p>If a request times out, there may be no result to assess.</p>
+  <p><strong>Separate measurement: generation throughput.</strong> How many tokens per second does the runtime generate while decoding?</p>
+</figure>
+
+Our [August Qwen3.8-27B investigation](/records/qwen38-27b-rtx5070-evaluation/) asked how far a 12 GB card could stretch on one configuration. The two cases below use [WELP](/methodology/) to examine what happens once a deployment is running. The August results retain their original methodology and were not rescored under WELP.
 
 ## Two cases on the same card
 
-Both evaluations used an NVIDIA RTX 5070 (12 GB) and llama.cpp b12556 with CUDA. The weights, reasoning configurations and measured prompts differed. The comparison is about what each measurement can establish, not which model wins.
+Both evaluations used an NVIDIA RTX 5070 (12 GB) and llama.cpp b12556 with CUDA. The weights, reasoning configurations and measured prompts differed. These are not controlled head-to-head results.
 
-| Published deployment | What the timing showed | What it did not show |
-| --- | --- | --- |
-| Spark-X2.6-4B, Q4_K_M, native thinking on (high), Nov. 28 | 104.8–107.1 generated tokens/s across three repeats of the 3,867-input-token workload. | The shorter workload reached the 180-second client deadline on all three attempts without usable response bytes. Decode rate was unavailable for those attempts. Spark passed all three separately scored Advanced Reasoning tasks. |
-| Liquid AI LFM2.5-230M, BF16, reasoning not configurable, Dec. 6 | The separate, verified LocalMaxxing speed run measured 789.19 generated tokens/s. In WELP itself, the short workload measured 624.2–633.3 and the longer workload measured 677.9–707.7 tokens/s, with three repeats each. | All 68 generation exchanges completed in the replacement WELP run, but the model passed only 16 of 59 scored Core checks. The 68 exchanges include repeat and multi-call exchanges, not 68 distinct scored tasks. |
+**Spark-X2.6-4B (Nov. 28).** With Q4_K_M weights and native reasoning on (high), Spark generated **104.8–107.1 tokens/s** across three repeats of the longer workload (3,867 input tokens). On the short workload, all three attempts reached the 180-second client deadline without usable response bytes. Spark passed **3/3** separately scored Advanced Reasoning tasks.
+
+**Liquid AI LFM2.5-230M (Dec. 6).** With BF16 weights and no configurable reasoning mode, Liquid completed **68/68 generation exchanges** in the accepted replacement run but passed **16/59 scored Core capability checks**. The exchange count includes repeats and multiple calls within a task. It does not count distinct scored tasks.
+
+Liquid’s WELP decode rates were **624.2–633.3 tokens/s** on the short workload and **677.9–707.7 tokens/s** on the longer one, with three repeats each. The separate, verified LocalMaxxing speed run measured **789.19 tokens/s**.
 
 ## A timeout tells us where to look, not what failed
 
-Spark's short-workload result does not mean it decoded at zero tokens per second. The client did not receive usable output before its deadline; there is no valid decode-rate measurement for those attempts. The cause remains undetermined. A clean response on a different prompt does not resolve it.
+For Spark’s short requests, 180 seconds marked the client deadline, not a completed request’s latency. Neither TTFT nor decode throughput was available. Missing measurements are not zeros. The cause remains unknown, even though Spark answered a different prompt.
 
-Liquid's accepted evaluation is a separate replacement run after a correction to the evaluation watchdog's log capture. The earlier strict UTF-8 log reader failure was confirmed. Backpressure from the output pipe is a plausible explanation for the historical stall, not a demonstrated root cause. The replacement's 68 completed exchanges establish what happened in that run after the correction. They do not establish indefinite reliability or explain Spark's timeouts.
+Liquid’s replacement run followed a correction to the evaluation watchdog’s log capture. The earlier strict UTF-8 log reader failure was confirmed. Backpressure from the output pipe might explain the historical stall, but that cause was not demonstrated. Completion in the replacement run neither establishes indefinite reliability nor explains Spark’s timeouts.
 
 ## What to check before choosing a local model
 
-1. **Did the request complete?** Count completed exchanges and retain client deadlines and technical interruptions as distinct outcomes. Do not turn unavailable timing into a zero.
-2. **Was the result usable?** Check the answer or tool outcome against the task. Successful delivery does not imply correctness.
-3. **What did the runtime measure?** Report generation throughput for the workload that produced it. Keep it separate from time to first token and total request time. A dedicated speed run does not fill a missing measurement in a scientific evaluation.
+Try a short prompt you actually use and a representative longer request. Check whether both finish correctly before optimizing speed. Record client deadlines separately from technical interruptions. A dedicated speed run cannot fill a gap in another workload’s measurements.
 
-For an interactive workload, start with a short prompt you actually use and one representative longer request. Check whether both finish correctly before optimizing the speed number. Save the model artifact, runtime build, reasoning mode, input lengths and deadline so another run can answer the same question.
+Save the model artifact, runtime build, reasoning mode, input lengths and deadline so another run can answer the same question.
 
 ## Public evidence
 

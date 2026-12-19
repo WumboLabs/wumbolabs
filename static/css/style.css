@@ -158,6 +158,35 @@ hr { border: 0; border-block-start: 1px solid var(--wl-border); }
 .publication-meta span:first-child, .archive-record-meta { text-transform: capitalize; }
 .research-report .page-record-header h1 { max-inline-size: 25ch; font: 400 clamp(2.45rem, 5.1vw, 4.85rem)/1.1 var(--font-editorial); }
 .research-report .page-record-content { font-size: 1.125rem; }
+.decoding-checks { container-type: inline-size; max-inline-size: 54rem; margin: 1.75rem 0; font-size: 1rem; line-height: 1.45; }
+.decoding-checks figcaption { color: var(--wl-text-muted); font-size: var(--text-meta); }
+.decoding-checks figcaption strong { display: block; font-size: 1.2rem; }
+.decoding-checks ol { display: grid; gap: 1.25rem; margin: 1rem 0 0; padding: 1.25rem 1rem; background: var(--wl-bg-panel); counter-reset: question; }
+.decoding-checks ol li { position: relative; margin: 0; padding-inline-start: 2.5rem; list-style: none; counter-increment: question; }
+.decoding-checks li::before {
+  content: counter(question, decimal-leading-zero);
+  position: absolute;
+  inset-inline-start: 0;
+  color: var(--wl-interactive);
+  font: 600 1rem/1.45 var(--font-mono);
+}
+.decoding-checks li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0.6rem;
+  inset-block: 1.75rem -1rem;
+  border-inline-start: 1px solid var(--wl-control-border);
+}
+.decoding-checks li strong, .decoding-checks li span { display: block; }
+.decoding-checks li span { margin-block-start: 0.5rem; color: var(--wl-text-muted); font-size: var(--text-meta); }
+.decoding-checks p { margin: 0; padding: 0.85rem 1rem; border-block-start: 1px solid var(--wl-border); }
+.decoding-checks p:last-child { background: var(--wl-bg-deep); border-inline-start: 3px solid var(--wl-oxide); }
+@container (min-width: 41rem) {
+  .decoding-checks ol { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 0.35rem; }
+  .decoding-checks ol li { display: grid; grid-row: span 3; grid-template-rows: subgrid; padding: 2rem 0 0; }
+  .decoding-checks li::before { inset-block-start: 0; }
+  .decoding-checks li:not(:last-child)::after { inset-inline: 2rem -0.5rem; inset-block: 0.7rem auto; border-block-start: 1px solid var(--wl-control-border); }
+}
 .publication-citation { overflow-wrap: anywhere; }
 .research-report > .publication-citation { margin-block-start: 2rem; border-block-start: 1px solid var(--wl-border); }
 .publication-citation button:not([hidden]) { padding: 0.45rem 0.7rem; border: 1px solid var(--wl-control-border); color: var(--wl-text); background: var(--wl-bg-deep); cursor: pointer; }
