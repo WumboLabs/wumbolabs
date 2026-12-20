@@ -2,7 +2,7 @@
 title = "Gemma 4 31B IT"
 description = "Tested configurations, results, and original evidence for Gemma 4 31B IT."
 template = "lab_model.html"
-weight = 37
+weight = 38
 
 [extra]
 kind = "model"
@@ -376,7 +376,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 64, top_p 0.95.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/4b8fea04d412be3796d9b4aecfb2fde217140037/models/gemma-4-31b-it/profiles/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/ca506316496e053d8acf8af08182243eb3665883/models/gemma-4-31b-it/profiles/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/profile.json)
 
 Events on this configuration:
 
@@ -392,7 +392,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/4b8fea04d412be3796d9b4aecfb2fde217140037/models/gemma-4-31b-it)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/ca506316496e053d8acf8af08182243eb3665883/models/gemma-4-31b-it)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-11-27 Model/Core + Corrective Advanced Coding</summary>

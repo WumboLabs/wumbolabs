@@ -248,9 +248,98 @@
     },
     "muse-glimmer-1.5-30b": {
       "AI PRO R9700": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary"
+    },
+    "nemotron-labs-cascade-3-30b-a3b": {
+      "AI PRO R9700": "cascade-3-30b-a3b-r9700-vulkan-ordinary"
     }
   },
   "model_resources": {
+    "nemotron-labs-cascade-3-30b-a3b": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/dc30d5c379bf606b7fd4cb479fee4a32f7951d4d/models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/REPORT.md",
+            "label": "Original report",
+            "event": "NVIDIA Nemotron Cascade-3-30B-A3B: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifacts",
+        "links": [
+          {
+            "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/tree/69f8b672dd1512d2c3025183798d2276ef400c52",
+            "label": "NVIDIA source",
+            "event": "NVIDIA Nemotron Cascade-3-30B-A3B: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://huggingface.co/Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF/tree/9f05e941b64ea074ffef4bc4db71739ec5228a4d",
+            "label": "Community conversion by Jpluethe",
+            "event": "NVIDIA Nemotron Cascade-3-30B-A3B: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://huggingface.co/Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF/blob/9f05e941b64ea074ffef4bc4db71739ec5228a4d/NOTICE",
+            "label": "converter notice",
+            "event": "NVIDIA Nemotron Cascade-3-30B-A3B: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/dc30d5c379bf606b7fd4cb479fee4a32f7951d4d/models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "NVIDIA Nemotron Cascade-3-30B-A3B: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#cascade-3-30b-a3b-r9700-vulkan-ordinary-citation",
+            "label": "Cite this event",
+            "event": "NVIDIA Nemotron Cascade-3-30B-A3B: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      }
+    ],
     "muse-glimmer-1.5-30b": [
       {
         "key": "reports",
@@ -6602,11 +6691,65 @@
     ]
   },
   "recent_evaluations": [
+    "cascade-3-30b-a3b-r9700-vulkan-ordinary",
     "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
-    "qwen3-5-4b-rtx5070-cuda-batch15",
-    "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16"
+    "qwen3-5-4b-rtx5070-cuda-batch15"
   ],
   "events": [
+    {
+      "event_id": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+      "slug": "eval-cascade-3-30b-a3b-r9700-vulkan-ordinary",
+      "model_id": "nemotron-labs-cascade-3-30b-a3b",
+      "model": "NVIDIA Nemotron Cascade-3-30B-A3B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "NVIDIA Nemotron Cascade-3-30B-A3B: R9700 Vulkan Core and Advanced Coding",
+      "profile_id": "nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-20",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-20",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/dc30d5c379bf606b7fd4cb479fee4a32f7951d4d/models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/nemotron-labs-cascade-3-30b-a3b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-20",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/dc30d5c379bf606b7fd4cb479fee4a32f7951d4d/models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/tree/69f8b672dd1512d2c3025183798d2276ef400c52",
+          "label": "NVIDIA source"
+        },
+        {
+          "url": "https://huggingface.co/Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF/tree/9f05e941b64ea074ffef4bc4db71739ec5228a4d",
+          "label": "Community conversion by Jpluethe"
+        },
+        {
+          "url": "https://huggingface.co/Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF/blob/9f05e941b64ea074ffef4bc4db71739ec5228a4d/NOTICE",
+          "label": "converter notice"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
       "slug": "eval-muse-glimmer-1-5-30b-r9700-vulkan-ordinary",

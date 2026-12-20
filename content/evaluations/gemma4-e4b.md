@@ -2,7 +2,7 @@
 title = "Gemma 4 E4B"
 description = "Tested configurations, results, and original evidence for Gemma 4 E4B."
 template = "lab_model.html"
-weight = 59
+weight = 60
 
 [extra]
 kind = "model"
@@ -286,7 +286,7 @@ Expand a configuration to see its settings and related events.
 - Artifact (as recorded): gemma-4-E4B_q4_0-it.gguf + official gemma-4-E4B-it-mmproj.gguf (Google official QAT release)
 - Runtime (as recorded): llama.cpp 0.1.0-dev build b10449, commit 0d9ceae1e38291035605613ab41a8f5e693d6fcd (campaign-local CUDA 13.3 build, SM120).
 - Hardware (as recorded): WumboJetsII (NVIDIA GeForce RTX 5070 12GB).
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/4b8fea04d412be3796d9b4aecfb2fde217140037/models/gemma4-e4b/profiles/gemma4-e4b-llamacpp-qat-q4-0/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/ca506316496e053d8acf8af08182243eb3665883/models/gemma4-e4b/profiles/gemma4-e4b-llamacpp-qat-q4-0/profile.json)
 
 Events on this configuration:
 
@@ -302,7 +302,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/4b8fea04d412be3796d9b4aecfb2fde217140037/models/gemma4-e4b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/ca506316496e053d8acf8af08182243eb3665883/models/gemma4-e4b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-09-10 Initial evaluation (full characterization)</summary>

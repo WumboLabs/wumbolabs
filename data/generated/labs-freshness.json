@@ -2,6 +2,16 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-cascade-3-30b-a3b-r9700-vulkan-ordinary": {
+      "file": "data/generated/evaluations-exports/cascade-3-30b-a3b-r9700-vulkan-ordinary.json",
+      "sha256": "715c035bfa3303df8e7a219851ecf6c3a524dc0603b0e35f43a5e6ea9aee0d7e",
+      "repo": "WumboLabs/evaluations",
+      "ref": "dc30d5c379bf606b7fd4cb479fee4a32f7951d4d",
+      "path": "models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/website-publication.json",
+      "resolved_commit": "dc30d5c379bf606b7fd4cb479fee4a32f7951d4d",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/dc30d5c379bf606b7fd4cb479fee4a32f7951d4d/models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-muse-glimmer-1-5-30b-r9700-vulkan-ordinary": {
       "file": "data/generated/evaluations-exports/muse-glimmer-1-5-30b-r9700-vulkan-ordinary.json",
       "sha256": "51354c217b6848832b8fda3169fa932dc50e444401c30087f200479171d247b8",
@@ -871,6 +881,10 @@
       "campaign": "bonsai-2-27b-welp-methodology-supplement-2026-09-20"
     },
     {
+      "slug": "eval-cascade-3-30b-a3b-r9700-vulkan-ordinary",
+      "campaign": "cascade-3-30b-a3b-r9700-vulkan-ordinary"
+    },
+    {
       "slug": "eval-daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
       "campaign": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03"
     },
@@ -1196,6 +1210,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 71,
-  "model_events": 141
+  "models": 72,
+  "model_events": 142
 }
