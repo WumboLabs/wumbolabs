@@ -10,6 +10,10 @@
 /benchmarks/gemma-12b-practical-use-v1/ /records/gemma-12b-practical-use/ 301
 # 2026-09-12 Evaluations consolidation (/labs/ -> /evaluations/):
 /labs/ /evaluations/ 301
+# Previously published registry browse URLs:
+/evaluations/lfm3-1.7b/ /evaluations/lfm3-1-7b/ 301
+/evaluations/mellum2.1-12b-a2.5b-thinking/ /evaluations/mellum2-1-12b-a2-5b-thinking/ 301
+/evaluations/nemotron-35-bolt-e4b/ /evaluations/nemotron-3-5-bolt-e4b/ 301
 /labs/qwen38-27b/ /evaluations/qwen38-27b/ 301
 /labs/nemotron-3-nano-4b/ /evaluations/nemotron-3-nano-4b/ 301
 /labs/apodex-1-1-mini/ /evaluations/apodex-1-1-mini/ 301

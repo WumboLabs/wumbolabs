@@ -903,6 +903,10 @@ def build_redirects(models: list[dict[str, Any]], registry: dict[str, Any]) -> s
         *HISTORICAL_REDIRECT_LINES,
         "# 2026-09-12 Evaluations consolidation (/labs/ -> /evaluations/):",
         "/labs/ /evaluations/ 301",
+        "# Previously published registry browse URLs:",
+        "/evaluations/lfm3-1.7b/ /evaluations/lfm3-1-7b/ 301",
+        "/evaluations/mellum2.1-12b-a2.5b-thinking/ /evaluations/mellum2-1-12b-a2-5b-thinking/ 301",
+        "/evaluations/nemotron-35-bolt-e4b/ /evaluations/nemotron-3-5-bolt-e4b/ 301",
     ]
     for model in sorted(models, key=lambda m: (m.get("weight") or 0, m["model_id"])):
         slug = url_slug(model["model_id"])

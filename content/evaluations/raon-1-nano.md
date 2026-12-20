@@ -533,7 +533,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/ca506316496e053d8acf8af08182243eb3665883/models/raon-1-nano/profiles/raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/ab2e50e00d57c0265c4b75899766bd9c2d8d0d5f/models/raon-1-nano/profiles/raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05/profile.json)
 
 Events on this configuration:
 
@@ -550,7 +550,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/ca506316496e053d8acf8af08182243eb3665883/models/raon-1-nano)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/ab2e50e00d57c0265c4b75899766bd9c2d8d0d5f/models/raon-1-nano)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-05 Advanced Long Context + Model/Core</summary>

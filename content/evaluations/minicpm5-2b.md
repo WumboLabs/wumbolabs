@@ -286,7 +286,7 @@ Expand a configuration to see its settings and related events.
 - Artifact (as recorded): model-00000-of-00001.safetensors (official BF16; no quantization or conversion)
 - Runtime (as recorded): vLLM 0.27.1 (g6e448d0ea), Torch 2.13.0+cu130, Transformers 5.15.0, FlashInfer 0.6.16.post3.
 - Hardware (as recorded): WumboJetsII (NVIDIA GeForce RTX 5070 12GB).
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/ca506316496e053d8acf8af08182243eb3665883/models/minicpm5-2b/profiles/minicpm5-2b-vllm-bf16/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/ab2e50e00d57c0265c4b75899766bd9c2d8d0d5f/models/minicpm5-2b/profiles/minicpm5-2b-vllm-bf16/profile.json)
 
 Events on this configuration:
 
@@ -302,7 +302,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/ca506316496e053d8acf8af08182243eb3665883/models/minicpm5-2b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/ab2e50e00d57c0265c4b75899766bd9c2d8d0d5f/models/minicpm5-2b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-09-10 Initial evaluation (full characterization)</summary>
