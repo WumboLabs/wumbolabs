@@ -228,6 +228,15 @@
       "latest_evidence_date": "2026-12-05"
     },
     {
+      "model_id": "qwen4-35b-a3b",
+      "display_name": "Qwen4-35B-A3B",
+      "page": "/evaluations/qwen4-35b-a3b/",
+      "classification": null,
+      "profile_count": 3,
+      "event_count": 4,
+      "latest_evidence_date": "2026-12-05"
+    },
+    {
       "model_id": "raon-1-nano",
       "display_name": "Raon-1 Nano",
       "page": "/evaluations/raon-1-nano/",
@@ -294,15 +303,6 @@
       "model_id": "nemotron-3.5-lightning-30b-a3b",
       "display_name": "NVIDIA Nemotron 3.5 Lightning 30B-A3B",
       "page": "/evaluations/nemotron-3-5-lightning-30b-a3b/",
-      "classification": null,
-      "profile_count": 1,
-      "event_count": 2,
-      "latest_evidence_date": "2026-12-04"
-    },
-    {
-      "model_id": "qwen4-35b-a3b",
-      "display_name": "Qwen4-35B-A3B",
-      "page": "/evaluations/qwen4-35b-a3b/",
       "classification": null,
       "profile_count": 1,
       "event_count": 2,

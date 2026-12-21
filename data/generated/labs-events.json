@@ -186,7 +186,7 @@
       "RTX 5070": "spark-x2-6-4b-localmaxxing-2026-12-04"
     },
     "qwen4-35b-a3b": {
-      "AI PRO R9700": "qwen4-35b-a3b-localmaxxing-2026-12-04"
+      "AI PRO R9700": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05"
     },
     "daisyrose-27b": {
       "AI PRO R9700": "daisyrose-27b-localmaxxing-2026-12-04"
@@ -2561,6 +2561,188 @@
         ]
       }
     ],
+    "qwen4-35b-a3b": [
+      {
+        "key": "reports",
+        "label": "Original reports",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding",
+            "date": "2026-12-05",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen4-35B-A3B: stock Vulkan 32K Core",
+            "date": "2026-12-04",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: R9700 stock Vulkan b12969 / configured 32K"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/e3978d741f0e05b1e159cb7d832573a2d1ef39a8/models/qwen4-35b-a3b/events/qwen4-35b-a3b-localmaxxing-2026-12-04/REPORT.md",
+            "label": "Original report",
+            "event": "LocalMaxxing speed benchmark",
+            "date": "2026-12-04",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/REPORT.md",
+            "label": "Original report",
+            "event": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
+            "date": "2026-12-03",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifacts",
+        "links": [
+          {
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/849378c8db0d4537b7c6731738147378729d8920/LICENSE",
+            "label": "Apache-2.0 license",
+            "event": "Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding",
+            "date": "2026-12-05",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K"
+          },
+          {
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/c06f0c19d9411aba77f8d5948f69ae825c7161cb",
+            "label": "Original publisher revision",
+            "event": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
+            "date": "2026-12-03",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
+          },
+          {
+            "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/0813a7b787906bca5b033be7a99fc952497374c5",
+            "label": "verified UD-IQ4_XS GGUF package",
+            "event": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
+            "date": "2026-12-03",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding",
+            "date": "2026-12-05",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen4-35B-A3B: stock Vulkan 32K Core",
+            "date": "2026-12-04",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: R9700 stock Vulkan b12969 / configured 32K"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
+            "date": "2026-12-03",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
+          }
+        ]
+      },
+      {
+        "key": "localmaxxing",
+        "label": "LocalMaxxing",
+        "links": [
+          {
+            "url": "https://www.localmaxxing.com/en/models/unsloth/Qwen4-35B-A3B-GGUF?run=cmx992mqz01ebmf01vwpb92kh",
+            "label": "Verified run",
+            "event": "LocalMaxxing speed benchmark",
+            "date": "2026-12-04",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citations",
+        "links": [
+          {
+            "url": "#qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05-citation",
+            "label": "Cite this event",
+            "event": "Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding",
+            "date": "2026-12-05",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K"
+          },
+          {
+            "url": "#qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04-citation",
+            "label": "Cite this event",
+            "event": "Qwen4-35B-A3B: stock Vulkan 32K Core",
+            "date": "2026-12-04",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: R9700 stock Vulkan b12969 / configured 32K"
+          },
+          {
+            "url": "#qwen4-35b-a3b-localmaxxing-2026-12-04-citation",
+            "label": "Cite this event",
+            "event": "LocalMaxxing speed benchmark",
+            "date": "2026-12-04",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
+          },
+          {
+            "url": "#qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03-citation",
+            "label": "Cite this event",
+            "event": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
+            "date": "2026-12-03",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
+          }
+        ]
+      }
+    ],
     "nvidia-nemotron-3.5-bolt-e2b": [
       {
         "key": "reports",
@@ -3209,118 +3391,6 @@
               "RTX 5070"
             ],
             "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA, native reasoning ON"
-          }
-        ]
-      }
-    ],
-    "qwen4-35b-a3b": [
-      {
-        "key": "reports",
-        "label": "Original reports",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/e3978d741f0e05b1e159cb7d832573a2d1ef39a8/models/qwen4-35b-a3b/events/qwen4-35b-a3b-localmaxxing-2026-12-04/REPORT.md",
-            "label": "Original report",
-            "event": "LocalMaxxing speed benchmark",
-            "date": "2026-12-04",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/REPORT.md",
-            "label": "Original report",
-            "event": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
-            "date": "2026-12-03",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
-          }
-        ]
-      },
-      {
-        "key": "artifacts",
-        "label": "Model artifacts",
-        "links": [
-          {
-            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/c06f0c19d9411aba77f8d5948f69ae825c7161cb",
-            "label": "Original publisher revision",
-            "event": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
-            "date": "2026-12-03",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
-          },
-          {
-            "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/0813a7b787906bca5b033be7a99fc952497374c5",
-            "label": "verified UD-IQ4_XS GGUF package",
-            "event": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
-            "date": "2026-12-03",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
-          }
-        ]
-      },
-      {
-        "key": "data",
-        "label": "Source data",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
-            "date": "2026-12-03",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
-          }
-        ]
-      },
-      {
-        "key": "localmaxxing",
-        "label": "LocalMaxxing",
-        "links": [
-          {
-            "url": "https://www.localmaxxing.com/en/models/unsloth/Qwen4-35B-A3B-GGUF?run=cmx992mqz01ebmf01vwpb92kh",
-            "label": "Verified run",
-            "event": "LocalMaxxing speed benchmark",
-            "date": "2026-12-04",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
-          }
-        ]
-      },
-      {
-        "key": "citations",
-        "label": "Citations",
-        "links": [
-          {
-            "url": "#qwen4-35b-a3b-localmaxxing-2026-12-04-citation",
-            "label": "Cite this event",
-            "event": "LocalMaxxing speed benchmark",
-            "date": "2026-12-04",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
-          },
-          {
-            "url": "#qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03-citation",
-            "label": "Cite this event",
-            "event": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
-            "date": "2026-12-03",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default"
           }
         ]
       }
@@ -6785,6 +6855,97 @@
     "muse-glimmer-1-5-30b-r9700-vulkan-ordinary"
   ],
   "events": [
+    {
+      "event_id": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+      "slug": "eval-qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+      "model_id": "qwen4-35b-a3b",
+      "model": "Qwen4-35B-A3B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding",
+      "profile_id": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05",
+      "profile_name": "UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K",
+      "date": "2026-12-05",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-05",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/qwen4-35b-a3b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-20",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/849378c8db0d4537b7c6731738147378729d8920/LICENSE",
+          "label": "Apache-2.0 license"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+      "slug": "eval-qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+      "model_id": "qwen4-35b-a3b",
+      "model": "Qwen4-35B-A3B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Qwen4-35B-A3B: stock Vulkan 32K Core",
+      "profile_id": "qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04",
+      "profile_name": "UD-IQ4_XS: R9700 stock Vulkan b12969 / configured 32K",
+      "date": "2026-12-04",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Model/Core"
+      ],
+      "event_date": "2026-12-04",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/qwen4-35b-a3b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-20",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/849378c8db0d4537b7c6731738147378729d8920/LICENSE",
+          "label": "Apache-2.0 license"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "nemochonk-nano-r9700-vulkan-ordinary",
       "slug": "eval-nemochonk-nano-r9700-vulkan-ordinary",

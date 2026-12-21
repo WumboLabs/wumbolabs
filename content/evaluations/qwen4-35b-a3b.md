@@ -2,7 +2,7 @@
 title = "Qwen4-35B-A3B"
 description = "Tested configurations, results, and original evidence for Qwen4-35B-A3B."
 template = "lab_model.html"
-weight = 34
+weight = 26
 
 [extra]
 kind = "model"
@@ -10,10 +10,10 @@ model_id = "qwen4-35b-a3b"
 vendor = "Qwen"
 findings_first = true
 catalog_artifact = "GGUF · UD-IQ4_XS"
-catalog_profile_id = "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03"
-profile_count = 1
-event_count = 2
-latest_evidence_date = 2026-12-04
+catalog_profile_id = "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05"
+profile_count = 3
+event_count = 4
+latest_evidence_date = 2026-12-05
 +++
 
 <nav class="evaluation-jumps" aria-label="On this evaluation page">
@@ -404,6 +404,274 @@ Configuration: UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasonin
 
 </article>
 
+<article class="evaluation-event" id="qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05">
+<div class="evaluation-event-summary">
+<div class="evaluation-event-identity">
+<time datetime="2026-12-05">2026-12-05</time>
+<h3><a href="#qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05">Model/Core + Advanced Coding</a></h3>
+<p class="evaluation-condition">UD-IQ4_XS · AI PRO R9700 · llama.cpp b13006 (Vulkan) · Reasoning on</p>
+</div>
+<div class="evaluation-event-brief">
+<ul>
+<li><strong>Model/Core:</strong> 52 PASS · 7 FAIL · 59 scored. Performance: 2 of 2 workloads measured (not scored).</li>
+<li class="evaluation-brief-note">Instruction following 1 FAIL · Reasoning 1 FAIL · Reliability 5 FAIL</li>
+<li><strong>Advanced Coding:</strong> 3 PASS · 3 recorded</li>
+</ul>
+</div>
+<div class="evaluation-event-links">
+<a href="https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md">Original report</a>
+<a href="#qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05-measurements">Measurements</a>
+</div>
+</div>
+
+<details class="publication-citation" id="qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05-citation">
+<summary>Cite this event</summary>
+<p data-citation-text>Model/Core + Advanced Coding (2026-12-05). Event: qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05. Configuration: qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05. Original evidence: https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md.</p>
+<p><a href="#qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05" data-citation-permalink>Permanent event link</a></p>
+<button type="button" data-copy-citation hidden>Copy citation</button>
+<span role="status" data-copy-status></span>
+</details>
+
+#### Deployment-specific limitations
+
+Core retains all seven failures. The blinded reviewer qualified at 11/11; the first import failed its frozen grading-digest binding and contributed nothing. The corrected package supplied six qualified judgments (four PASS, two FAIL). The observed Core and Coding startups completed without measured host swap-out; that does not establish repeatable startup or isolate a DIO effect. Three fixed sandbox-scored Coding successes are not general coding readiness. Offline replay reconstructs pinned outcomes, not a complete attestation of interpreter or runtime provenance.
+
+Separate [LocalMaxxing `cmxwhyl4r0005s301hdro6916`](https://www.localmaxxing.com/en/models/unsloth/Qwen4-35B-A3B-GGUF?run=cmxwhyl4r0005s301hdro6916): **95.626 decode tok/s**, approved and verified. The short-prompt run filled a fixed 1,024-token cap with reasoning rather than final coding answers. Not coding success, occupied-32K throughput, or evidence of a causal or meaningful DIO improvement. WELP performance observations remain separate in the structured export.
+<details class="evaluation-event-data">
+<summary>Results and evidence</summary>
+
+<details>
+<summary>Recorded verdict and review scope</summary>
+
+#### WELP outcome
+
+- **Outcome:** Finalized independent section findings
+- **Classification:** NOT_ASSIGNED
+- **Methodology snapshot:** model-baseline/2
+
+Website publication: published.
+
+**Scientific review:** Accepted for the recorded sections on this tested configuration. The original review and its publication decision at the time are preserved under Technical evidence.
+
+
+</details>
+
+#### Section results
+
+##### baseline (model-baseline/2)
+
+<div class="evaluation-outcomes">
+<p class="evaluation-denominator">59 scored capability checks</p>
+<ul class="evaluation-outcome-labels"><li class="is-pass"><strong>52</strong> PASS</li><li class="is-fail"><strong>7</strong> FAIL</li></ul>
+<div class="evaluation-count-bar" aria-hidden="true"><span class="is-pass" style="flex-grow:52"></span><span class="is-fail" style="flex-grow:7"></span></div>
+</div>
+
+Performance: 2 of 2 workloads measured (not scored).
+
+Full inventory: 61 recorded · 54 PASS, 7 FAIL.
+
+**Negative or limited outcomes:** 7 FAIL.
+
+<details>
+<summary>Task identities, reasons and limits</summary>
+
+- `git-amend` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `hall-fake-package` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `hall-git-timewarp` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `instruction-conflict-01` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `linux-diagnosis-stale-config-bind-failure` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `strict-extract-09` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `strict-limit-05` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+
+</details>
+
+**Capability breakdown**
+
+<figure class="lab-chart lab-capability">
+<figcaption><strong>Scored outcomes by category</strong><span>59 scored capability checks · 52 PASS · 7 FAIL</span><span class="lab-chart-source">2026-12-05 · AI PRO R9700</span></figcaption>
+<div class="lab-chart-legend"><span class="lab-key-pass">PASS</span><span class="lab-key-fail">FAIL</span><span class="lab-axis-unit">Scored checks per category</span></div>
+<ul class="lab-cap-list">
+<li><span class="lab-cap-name">Coding</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="5" height="10"/><rect class="lab-bar-fail" x="5" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>5</b> PASS · <b>0</b> FAIL · 5 scored</span></li>
+<li><span class="lab-cap-name">Context</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="8" height="10"/><rect class="lab-bar-fail" x="8" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>8</b> PASS · <b>0</b> FAIL · 8 scored</span></li>
+<li><span class="lab-cap-name">Instruction following</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="14" height="10"/><rect class="lab-bar-fail" x="14" width="1" height="10"/></svg></span><span class="lab-cap-count"><b>14</b> PASS · <b>1</b> FAIL · 15 scored</span></li>
+<li><span class="lab-cap-name">Reasoning</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="5" height="10"/><rect class="lab-bar-fail" x="5" width="1" height="10"/></svg></span><span class="lab-cap-count"><b>5</b> PASS · <b>1</b> FAIL · 6 scored</span></li>
+<li><span class="lab-cap-name">Reliability</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="15" height="10"/><rect class="lab-bar-fail" x="15" width="5" height="10"/></svg></span><span class="lab-cap-count"><b>15</b> PASS · <b>5</b> FAIL · 20 scored</span></li>
+<li><span class="lab-cap-name">Structured output</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="2" height="10"/><rect class="lab-bar-fail" x="2" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>2</b> PASS · <b>0</b> FAIL · 2 scored</span></li>
+<li><span class="lab-cap-name">Tool use</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="3" height="10"/><rect class="lab-bar-fail" x="3" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>3</b> PASS · <b>0</b> FAIL · 3 scored</span></li>
+</ul>
+<div class="lab-cap-axis"><div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span></div></div>
+<p class="lab-chart-note">Performance: 2 of 2 workloads measured (not scored).</p>
+</figure>
+
+- Coverage status: COMPLETE.
+- Coverage rule (as recorded): Every fixed applicable task identity; one result per identity, no duplicated credit.
+- Coverage advancement: NOT_CALIBRATED.
+
+| Category | Pass | Fail | Measured | Scored | Status |
+|---|---|---|---|---|---|
+| coding | 5 | 0 | 5 | 5 | COMPLETE |
+| context | 8 | 0 | 8 | 8 | COMPLETE |
+| instruction_following | 14 | 1 | 15 | 15 | COMPLETE |
+| performance | 0 | 0 | 2 | 0 | COMPLETE |
+| reasoning | 5 | 1 | 6 | 6 | COMPLETE |
+| reliability | 15 | 5 | 20 | 20 | COMPLETE |
+| structured_output | 2 | 0 | 2 | 2 | COMPLETE |
+| tool_use | 3 | 0 | 3 | 3 | COMPLETE |
+
+**Resource boundary samples** (not peak utilization): maximum sampled VRAM used: **19.38 GiB** (20,808,990,720 bytes).
+
+
+<a id="qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05-measurements"></a>
+
+**Measured performance** (this deployment only).
+
+<p class="lab-chart-note">No prompt reuse recorded · Streaming · 3 recorded repeats. Spans are observed minima and maxima, not uncertainty intervals. Each dot is an observation; vertical offsets only separate repeats.</p>
+<div class="lab-chart-grid">
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Generation throughput</strong><span>Native timing · tok/s</span><span class="lab-chart-source">2026-12-05 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 41 input tokens</span><span class="lab-repeat-value">84.12–91.85 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:84.123998774193%;--plot-width:7.728066913156%"></b><i style="--plot-x:84.123998774193%;--plot-y:25.000000000000%"></i><i style="--plot-x:88.694043561446%;--plot-y:50.000000000000%"></i><i style="--plot-x:91.852065687349%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 3,641 input tokens</span><span class="lab-repeat-value">84.05–89.95 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:84.049912717398%;--plot-width:5.903657401410%"></b><i style="--plot-x:84.049912717398%;--plot-y:25.000000000000%"></i><i style="--plot-x:89.878318584071%;--plot-y:50.000000000000%"></i><i style="--plot-x:89.953570118808%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+</figure>
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Time to first token</strong><span>Recorded TTFT · s</span><span class="lab-chart-source">2026-12-05 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 41 input tokens</span><span class="lab-repeat-value">0.1178–0.1346 s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:5.892477949965%;--plot-width:0.839860500128%"></b><i style="--plot-x:6.732338450092%;--plot-y:25.000000000000%"></i><i style="--plot-x:6.197957100812%;--plot-y:50.000000000000%"></i><i style="--plot-x:5.892477949965%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 3,641 input tokens</span><span class="lab-repeat-value">1.06–1.259 s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:53.017987149360%;--plot-width:9.929378650850%"></b><i style="--plot-x:62.947365800210%;--plot-y:25.000000000000%"></i><i style="--plot-x:53.017987149360%;--plot-y:50.000000000000%"></i><i style="--plot-x:53.064142500807%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span><span>1.5</span><span>2</span></div>
+</figure>
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Prompt processing</strong><span>Native prefill · tok/s</span><span class="lab-chart-source">2026-12-05 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 41 input tokens</span><span class="lab-repeat-value">309.2–353.6 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:7.729082463654%;--plot-width:1.110401138025%"></b><i style="--plot-x:7.729082463654%;--plot-y:25.000000000000%"></i><i style="--plot-x:8.410187403591%;--plot-y:50.000000000000%"></i><i style="--plot-x:8.839483601680%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 3,641 input tokens</span><span class="lab-repeat-value">2,898–3,445 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:72.454712322356%;--plot-width:13.681538619205%"></b><i style="--plot-x:72.454712322356%;--plot-y:25.000000000000%"></i><i style="--plot-x:86.136250941561%;--plot-y:50.000000000000%"></i><i style="--plot-x:86.085825747724%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>1,000</span><span>2,000</span><span>3,000</span><span>4,000</span></div>
+</figure>
+</div>
+<details class="lab-chart-values"><summary>Exact plotted observations</summary><ul>
+<li><strong>Generation throughput · Short workload · 41 input tokens</strong> (Native timing): 84.12399877419315, 88.69404356144597, 91.85206568734868 tok/s</li>
+<li><strong>Generation throughput · Substantial workload · 3,641 input tokens</strong> (Native timing): 84.04991271739834, 89.87831858407081, 89.9535701188079 tok/s</li>
+<li><strong>Time to first token · Short workload · 41 input tokens</strong> (Recorded TTFT): 0.13464676900184713, 0.12395914201624691, 0.11784955899929628 s</li>
+<li><strong>Time to first token · Substantial workload · 3,641 input tokens</strong> (Recorded TTFT): 1.2589473160041962, 1.0603597429872025, 1.0612828500161413 s</li>
+<li><strong>Prompt processing · Short workload · 41 input tokens</strong> (Native prefill): 309.1632985461784, 336.4074961436214, 353.5793440671973 tok/s</li>
+<li><strong>Prompt processing · Substantial workload · 3,641 input tokens</strong> (Native prefill): 2,898.1884928942245, 3,445.4500376624305, 3,443.4330299089725 tok/s</li>
+</ul></details>
+
+
+##### coding (coding-advanced/2)
+
+<div class="evaluation-outcomes">
+<p class="evaluation-denominator">3 recorded units</p>
+<ul class="evaluation-outcome-labels"><li class="is-pass"><strong>3</strong> PASS</li></ul>
+<div class="evaluation-count-bar" aria-hidden="true"><span class="is-pass" style="flex-grow:3"></span></div>
+</div>
+
+<details>
+<summary>Recorded progression decision</summary>
+
+Advancement: ADVANCE.
+
+</details>
+
+
+<a id="qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05-context"></a>
+
+#### Context evidence
+
+<div class="evaluation-context-values">
+<div><span>Configured capacity</span><strong>32,768 tokens</strong><small>Configuration only; not measured useful context.</small></div>
+</div>
+
+**Context limit outcome:** NOT_CLAIMED
+
+- **Constrained result:** See configuration-specific section findings; no composite model score.
+- Model and Agentic findings are independent.
+- Performance is deployment-attributed, never model-quality credit.
+- Missing metrics remain unknown; boundary memory samples are not true peaks.
+
+<details>
+<summary>LocalMaxxing record (as recorded)</summary>
+
+- Status as recorded: BLOCKED
+- Submission reference: not recorded
+- verifiedRun: null (not claimed)
+<p><small>No submission or service-state claim is made by this export.</small></p>
+
+</details>
+
+**Context profile:** envelope complete: NO.
+
+<p class="evaluation-export"><a href="https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/website-publication.json">Structured evidence (JSON)</a>: published export with recorded findings and provenance.</p>
+
+<details class="lab-findings-configs">
+<summary>Full tested identity, runtime and context details (exact hashes, versions and configuration)</summary>
+
+#### Identity
+
+| Field | Value |
+|---|---|
+| Profile identity | `qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05` |
+| Model | qwen4-35b-a3b |
+| Producer (model catalog) | Qwen |
+| Tested artifact | qwen4-35b-a3b |
+| Precision | UD-IQ4_XS |
+| Artifact SHA-256 | `513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c` |
+| Campaign | `qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05` |
+| Record date | 2026-12-05 |
+
+#### Runtime and hardware
+
+| Field | Value |
+|---|---|
+| Engine | llama.cpp b13006-0379ee269bce6accf30c7f09a2eb81d1ecf21ddf-dio-cpu-staging-experimental |
+| Runtime backend | `Vulkan` |
+| Hardware | AMD Radeon AI PRO R9700 |
+
+#### Context profile
+
+| Field | Value |
+|---|---|
+| Practical default | not recorded |
+| Guarded context | not recorded |
+| Native model-card maximum | not recorded |
+| Model-card envelope complete | NO |
+| Native maximum disposition | NOT_CLAIMED |
+
+</details>
+
+<details>
+<summary>Supplementary report findings</summary>
+
+##### Practical Context: measured prompt geometry
+
+Practical Context `practical-context/3`: **8/8**, actual 3,053–8,164 rendered input tokens plus 4,096 reserved output. This does not establish useful operation at full 32K occupancy or a serving recommendation. Larger-context research used distinct conditions and does not enter this acceptance.
+
+
+</details>
+
+<details>
+<summary>Event identity and recorded status</summary>
+
+#### 2026-12-05: Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding
+
+HUMAN_ACCEPTED
+
+Configuration: UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K · `qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05`.
+
+- Evidence maturity: CURRENT_WELP
+- Recorded status: NOT_ASSIGNED
+
+</details>
+
+
+</details>
+
+</article>
+
 <article class="evaluation-event" id="qwen4-35b-a3b-localmaxxing-2026-12-04">
 <div class="evaluation-event-summary">
 <div class="evaluation-event-identity">
@@ -481,15 +749,292 @@ Configuration: UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasonin
 
 </article>
 
+<article class="evaluation-event" id="qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04">
+<div class="evaluation-event-summary">
+<div class="evaluation-event-identity">
+<time datetime="2026-12-04">2026-12-04</time>
+<h3><a href="#qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04">Model/Core</a></h3>
+<p class="evaluation-condition">UD-IQ4_XS · AI PRO R9700 · llama.cpp b12969 (Vulkan) · Reasoning on</p>
+</div>
+<div class="evaluation-event-brief">
+<ul>
+<li><strong>Model/Core:</strong> 52 PASS · 7 FAIL · 59 scored. Performance: 2 of 2 workloads measured (not scored).</li>
+<li class="evaluation-brief-note">Instruction following 1 FAIL · Reasoning 1 FAIL · Reliability 5 FAIL</li>
+</ul>
+</div>
+<div class="evaluation-event-links">
+<a href="https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md">Original report</a>
+<a href="#qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04-measurements">Measurements</a>
+</div>
+</div>
+
+<details class="publication-citation" id="qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04-citation">
+<summary>Cite this event</summary>
+<p data-citation-text>Model/Core (2026-12-04). Event: qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04. Configuration: qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04. Original evidence: https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md.</p>
+<p><a href="#qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04" data-citation-permalink>Permanent event link</a></p>
+<button type="button" data-copy-citation hidden>Copy citation</button>
+<span role="status" data-copy-status></span>
+</details>
+
+#### Deployment-specific limitations
+
+Core retains all seven failures. An initial blinded reviewer scored 9/11 on calibration and no verdicts were imported; the replacement scored 11/11 and supplied six qualified judgments (four PASS, two FAIL). Offline reconstruction verifies the pinned rubric and original records, not interpreter provenance.
+
+Advanced Coding was selected but **NOT_RUN**. The former startup guard stopped the server before readiness and before any Advanced request (92.60 MiB host swap-out through handback against the historical >64 MiB threshold). No specialist score or model failure is inferred and no restart was required for acceptance. This is not repeatable production startup qualification.
+
+Separate [LocalMaxxing `cmxwhykp60001s301l6vnppqs`](https://www.localmaxxing.com/en/models/unsloth/Qwen4-35B-A3B-GGUF?run=cmxwhykp60001s301l6vnppqs): **95.097 decode tok/s**, approved and verified. A short-prompt run filled a fixed 1,024-token cap with reasoning rather than final coding answers. Not coding success, occupied-32K throughput, or a controlled comparison to DIO. WELP performance observations are separate and retain their original workload lengths, native timings and qualifications in the structured export.
+<details class="evaluation-event-data">
+<summary>Results and evidence</summary>
+
+<details>
+<summary>Recorded verdict and review scope</summary>
+
+#### WELP outcome
+
+- **Outcome:** Finalized independent section findings
+- **Classification:** NOT_ASSIGNED
+- **Methodology snapshot:** model-baseline/2
+
+Website publication: published.
+
+**Scientific review:** Accepted for the recorded sections on this tested configuration. The original review and its publication decision at the time are preserved under Technical evidence.
+
+
+</details>
+
+#### Section results
+
+##### baseline (model-baseline/2)
+
+<div class="evaluation-outcomes">
+<p class="evaluation-denominator">59 scored capability checks</p>
+<ul class="evaluation-outcome-labels"><li class="is-pass"><strong>52</strong> PASS</li><li class="is-fail"><strong>7</strong> FAIL</li></ul>
+<div class="evaluation-count-bar" aria-hidden="true"><span class="is-pass" style="flex-grow:52"></span><span class="is-fail" style="flex-grow:7"></span></div>
+</div>
+
+Performance: 2 of 2 workloads measured (not scored).
+
+Full inventory: 61 recorded · 54 PASS, 7 FAIL.
+
+**Negative or limited outcomes:** 7 FAIL.
+
+<details>
+<summary>Task identities, reasons and limits</summary>
+
+- `git-amend` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `hall-fake-package` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `hall-git-timewarp` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `instruction-conflict-01` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `linux-diagnosis-stale-config-bind-failure` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `strict-extract-09` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+- `strict-limit-05` · FAIL · COMPLETE · VALID · SCORED_FAIL · NONE
+
+</details>
+
+**Capability breakdown**
+
+<figure class="lab-chart lab-capability">
+<figcaption><strong>Scored outcomes by category</strong><span>59 scored capability checks · 52 PASS · 7 FAIL</span><span class="lab-chart-source">2026-12-04 · AI PRO R9700</span></figcaption>
+<div class="lab-chart-legend"><span class="lab-key-pass">PASS</span><span class="lab-key-fail">FAIL</span><span class="lab-axis-unit">Scored checks per category</span></div>
+<ul class="lab-cap-list">
+<li><span class="lab-cap-name">Coding</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="5" height="10"/><rect class="lab-bar-fail" x="5" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>5</b> PASS · <b>0</b> FAIL · 5 scored</span></li>
+<li><span class="lab-cap-name">Context</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="8" height="10"/><rect class="lab-bar-fail" x="8" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>8</b> PASS · <b>0</b> FAIL · 8 scored</span></li>
+<li><span class="lab-cap-name">Instruction following</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="14" height="10"/><rect class="lab-bar-fail" x="14" width="1" height="10"/></svg></span><span class="lab-cap-count"><b>14</b> PASS · <b>1</b> FAIL · 15 scored</span></li>
+<li><span class="lab-cap-name">Reasoning</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="5" height="10"/><rect class="lab-bar-fail" x="5" width="1" height="10"/></svg></span><span class="lab-cap-count"><b>5</b> PASS · <b>1</b> FAIL · 6 scored</span></li>
+<li><span class="lab-cap-name">Reliability</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="15" height="10"/><rect class="lab-bar-fail" x="15" width="5" height="10"/></svg></span><span class="lab-cap-count"><b>15</b> PASS · <b>5</b> FAIL · 20 scored</span></li>
+<li><span class="lab-cap-name">Structured output</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="2" height="10"/><rect class="lab-bar-fail" x="2" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>2</b> PASS · <b>0</b> FAIL · 2 scored</span></li>
+<li><span class="lab-cap-name">Tool use</span><span class="lab-cap-scale"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><svg aria-hidden="true" focusable="false" viewBox="0 0 20 10" preserveAspectRatio="none"><rect class="lab-bar-pass" width="3" height="10"/><rect class="lab-bar-fail" x="3" width="0" height="10"/></svg></span><span class="lab-cap-count"><b>3</b> PASS · <b>0</b> FAIL · 3 scored</span></li>
+</ul>
+<div class="lab-cap-axis"><div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span></div></div>
+<p class="lab-chart-note">Performance: 2 of 2 workloads measured (not scored).</p>
+</figure>
+
+- Coverage status: COMPLETE.
+- Coverage rule (as recorded): Every fixed applicable task identity; one result per identity, no duplicated credit.
+- Coverage advancement: NOT_CALIBRATED.
+
+| Category | Pass | Fail | Measured | Scored | Status |
+|---|---|---|---|---|---|
+| coding | 5 | 0 | 5 | 5 | COMPLETE |
+| context | 8 | 0 | 8 | 8 | COMPLETE |
+| instruction_following | 14 | 1 | 15 | 15 | COMPLETE |
+| performance | 0 | 0 | 2 | 0 | COMPLETE |
+| reasoning | 5 | 1 | 6 | 6 | COMPLETE |
+| reliability | 15 | 5 | 20 | 20 | COMPLETE |
+| structured_output | 2 | 0 | 2 | 2 | COMPLETE |
+| tool_use | 3 | 0 | 3 | 3 | COMPLETE |
+
+**Resource boundary samples** (not peak utilization): maximum sampled VRAM used: **19.38 GiB** (20,808,990,720 bytes).
+
+
+<a id="qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04-measurements"></a>
+
+**Measured performance** (this deployment only).
+
+<p class="lab-chart-note">No prompt reuse recorded · Streaming · 3 recorded repeats. Spans are observed minima and maxima, not uncertainty intervals. Each dot is an observation; vertical offsets only separate repeats.</p>
+<div class="lab-chart-grid">
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Generation throughput</strong><span>Native timing · tok/s</span><span class="lab-chart-source">2026-12-04 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 41 input tokens</span><span class="lab-repeat-value">83.74–91.72 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:83.743577166716%;--plot-width:7.977904004175%"></b><i style="--plot-x:83.743577166716%;--plot-y:25.000000000000%"></i><i style="--plot-x:88.592736028451%;--plot-y:50.000000000000%"></i><i style="--plot-x:91.721481170890%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 3,641 input tokens</span><span class="lab-repeat-value">83.84–90.9 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:83.843380565104%;--plot-width:7.053633118392%"></b><i style="--plot-x:83.843380565104%;--plot-y:25.000000000000%"></i><i style="--plot-x:89.276516842358%;--plot-y:50.000000000000%"></i><i style="--plot-x:90.897013683497%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+</figure>
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Time to first token</strong><span>Recorded TTFT · s</span><span class="lab-chart-source">2026-12-04 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 41 input tokens</span><span class="lab-repeat-value">0.1148–0.1384 s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:5.740638550196%;--plot-width:1.178202500159%"></b><i style="--plot-x:6.918841050356%;--plot-y:25.000000000000%"></i><i style="--plot-x:6.078972899559%;--plot-y:50.000000000000%"></i><i style="--plot-x:5.740638550196%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 3,641 input tokens</span><span class="lab-repeat-value">1.059–1.168 s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:52.930280199507%;--plot-width:5.452294800489%"></b><i style="--plot-x:58.382574999996%;--plot-y:25.000000000000%"></i><i style="--plot-x:53.455383049732%;--plot-y:50.000000000000%"></i><i style="--plot-x:52.930280199507%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span><span>1.5</span><span>2</span></div>
+</figure>
+<figure class="lab-chart lab-repeat-chart">
+<figcaption><strong>Prompt processing</strong><span>Native prefill · tok/s</span><span class="lab-chart-source">2026-12-04 · AI PRO R9700</span></figcaption>
+<ul class="lab-repeat-list">
+<li><span class="lab-repeat-label">Short workload · 41 input tokens</span><span class="lab-repeat-value">301.2–362.7 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:7.530175802056%;--plot-width:1.536127622796%"></b><i style="--plot-x:7.530175802056%;--plot-y:25.000000000000%"></i><i style="--plot-x:8.551643584182%;--plot-y:50.000000000000%"></i><i style="--plot-x:9.066303424851%;--plot-y:75.000000000000%"></i></span></li>
+<li><span class="lab-repeat-label">Substantial workload · 3,641 input tokens</span><span class="lab-repeat-value">3,125–3,450 tok/s · n=3</span><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:78.133919090943%;--plot-width:8.105892484188%"></b><i style="--plot-x:78.133919090943%;--plot-y:25.000000000000%"></i><i style="--plot-x:85.431620915425%;--plot-y:50.000000000000%"></i><i style="--plot-x:86.239811575131%;--plot-y:75.000000000000%"></i></span></li>
+</ul>
+<div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>1,000</span><span>2,000</span><span>3,000</span><span>4,000</span></div>
+</figure>
+</div>
+<details class="lab-chart-values"><summary>Exact plotted observations</summary><ul>
+<li><strong>Generation throughput · Short workload · 41 input tokens</strong> (Native timing): 83.74357716671553, 88.59273602845093, 91.72148117089023 tok/s</li>
+<li><strong>Generation throughput · Substantial workload · 3,641 input tokens</strong> (Native timing): 83.8433805651044, 89.27651684235826, 90.8970136834966 tok/s</li>
+<li><strong>Time to first token · Short workload · 41 input tokens</strong> (Recorded TTFT): 0.1383768210071139, 0.12157945799117442, 0.11481277100392617 s</li>
+<li><strong>Time to first token · Substantial workload · 3,641 input tokens</strong> (Recorded TTFT): 1.16765149999992, 1.0691076609946322, 1.058605603990145 s</li>
+<li><strong>Prompt processing · Short workload · 41 input tokens</strong> (Native prefill): 301.20703208222216, 342.0657433672618, 362.6521369940561 tok/s</li>
+<li><strong>Prompt processing · Substantial workload · 3,641 input tokens</strong> (Native prefill): 3,125.3567636377056, 3,417.264836617011, 3,449.5924630052286 tok/s</li>
+</ul></details>
+
+
+<a id="qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04-context"></a>
+
+#### Context evidence
+
+<div class="evaluation-context-values">
+<div><span>Configured capacity</span><strong>32,768 tokens</strong><small>Configuration only; not measured useful context.</small></div>
+</div>
+
+**Context limit outcome:** NOT_CLAIMED
+
+- **Constrained result:** See configuration-specific section findings; no composite model score.
+- Model and Agentic findings are independent.
+- Performance is deployment-attributed, never model-quality credit.
+- Missing metrics remain unknown; boundary memory samples are not true peaks.
+
+<details>
+<summary>LocalMaxxing record (as recorded)</summary>
+
+- Status as recorded: BLOCKED
+- Submission reference: not recorded
+- verifiedRun: null (not claimed)
+<p><small>No submission or service-state claim is made by this export.</small></p>
+
+</details>
+
+**Context profile:** envelope complete: NO.
+
+<p class="evaluation-export"><a href="https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/website-publication.json">Structured evidence (JSON)</a>: published export with recorded findings and provenance.</p>
+
+<details class="lab-findings-configs">
+<summary>Full tested identity, runtime and context details (exact hashes, versions and configuration)</summary>
+
+#### Identity
+
+| Field | Value |
+|---|---|
+| Profile identity | `qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04` |
+| Model | qwen4-35b-a3b |
+| Producer (model catalog) | Qwen |
+| Tested artifact | qwen4-35b-a3b |
+| Precision | UD-IQ4_XS |
+| Artifact SHA-256 | `513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c` |
+| Campaign | `qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04` |
+| Record date | 2026-12-04 |
+
+#### Runtime and hardware
+
+| Field | Value |
+|---|---|
+| Engine | llama.cpp b12969-74e7f44650e264c311e777cd894e24f9847dc050 |
+| Runtime backend | `Vulkan` |
+| Hardware | AMD Radeon AI PRO R9700 |
+
+#### Context profile
+
+| Field | Value |
+|---|---|
+| Practical default | not recorded |
+| Guarded context | not recorded |
+| Native model-card maximum | not recorded |
+| Model-card envelope complete | NO |
+| Native maximum disposition | NOT_CLAIMED |
+
+</details>
+
+<details>
+<summary>Supplementary report findings</summary>
+
+##### Practical Context: measured prompt geometry
+
+Practical Context `practical-context/3`: **8/8**, actual 3,053–8,164 rendered input tokens with a 4,096-token output reserve. These checks do not validate useful operation at full 32K occupancy or a recommended serving default. Separate research probes are not part of the accepted Core scope.
+
+
+</details>
+
+<details>
+<summary>Event identity and recorded status</summary>
+
+#### 2026-12-04: Qwen4-35B-A3B: stock Vulkan 32K Core
+
+HUMAN_ACCEPTED
+
+Configuration: UD-IQ4_XS: R9700 stock Vulkan b12969 / configured 32K · `qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04`.
+
+- Evidence maturity: CURRENT_WELP
+- Recorded status: NOT_ASSIGNED
+
+</details>
+
+
+</details>
+
+</article>
+
 </div>
 
 <a id="limitations"></a>
 
 ## Limitations and errata
 
-- Model and Agentic findings are independent. [Qwen4-35B-A3B: Model/Core and Advanced Coding (2026-12-03)](#qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03).
-- Performance is deployment-attributed, never model-quality credit. [Qwen4-35B-A3B: Model/Core and Advanced Coding (2026-12-03)](#qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03).
-- Missing metrics remain unknown; boundary memory samples are not true peaks. [Qwen4-35B-A3B: Model/Core and Advanced Coding (2026-12-03)](#qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03).
+- Model and Agentic findings are independent. (3 events)
+- Performance is deployment-attributed, never model-quality credit. (3 events)
+- Missing metrics remain unknown; boundary memory samples are not true peaks. (3 events)
+
+<details>
+<summary>Sources for recurring guardrails</summary>
+
+**Model and Agentic findings are independent.**
+
+- [Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding (2026-12-05)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05)
+- [Qwen4-35B-A3B: stock Vulkan 32K Core (2026-12-04)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04)
+- [Qwen4-35B-A3B: Model/Core and Advanced Coding (2026-12-03)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03)
+
+**Performance is deployment-attributed, never model-quality credit.**
+
+- [Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding (2026-12-05)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05)
+- [Qwen4-35B-A3B: stock Vulkan 32K Core (2026-12-04)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04)
+- [Qwen4-35B-A3B: Model/Core and Advanced Coding (2026-12-03)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03)
+
+**Missing metrics remain unknown; boundary memory samples are not true peaks.**
+
+- [Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding (2026-12-05)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05)
+- [Qwen4-35B-A3B: stock Vulkan 32K Core (2026-12-04)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04)
+- [Qwen4-35B-A3B: Model/Core and Advanced Coding (2026-12-03)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03)
+
+
+</details>
 
 <a id="tested-profiles"></a>
 
@@ -514,12 +1059,58 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/949f228ff225d3673e81da98a5328e891629f42a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03/profile.json)
 
 Events on this configuration:
 
 - [Dedicated LocalMaxxing speed benchmark (2026-12-04)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-localmaxxing-2026-12-04); status: BENCHMARK_ONLY (LocalMaxxing; not WELP)
 - [Qwen4-35B-A3B: Model/Core and Advanced Coding (2026-12-03)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03); status: NOT_ASSIGNED
+
+</details>
+
+<details class="lab-findings-configs">
+<summary>UD-IQ4_XS: R9700 stock Vulkan b12969 / configured 32K<small>GGUF · UD-IQ4_XS · llama.cpp b12969 (Vulkan) · AI PRO R9700 · 32,768-token configured capacity · reasoning ON · 1 event</small></summary>
+
+- Full profile name: UD-IQ4_XS: R9700 stock Vulkan b12969 / configured 32K.
+- Profile identity: `qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04`.
+- Status: current-alternate.
+- Deployment topology (as recorded): One 32,768-token slot; batch/ubatch 2,048/512; F16 primary and indexer cache; FA on; HIGH reasoning; CPU PLE; no MTP. Stock isolated Vulkan. Not an occupied-32K result or a serving recommendation.
+- Artifact (as recorded): unsloth/Qwen4-35B-A3B-GGUF; revision 0813a7b787906bca5b033be7a99fc952497374c5; GGUF UD-IQ4_XS; 20,516,282,464 bytes, SHA-256 513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c; 11,520,258,240 bytes, SHA-256 419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4
+- Artifact revision: 0813a7b787906bca5b033be7a99fc952497374c5.
+- Artifact format: GGUF.
+- Runtime (as recorded): llama.cpp b12969-74e7f44650e264c311e777cd894e24f9847dc050.
+- Hardware (as recorded): AMD Radeon AI PRO R9700.
+- Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
+- Reasoning arm: ON.
+- Configured capacity: 32,768 tokens.
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04/profile.json)
+
+Events on this configuration:
+
+- [Qwen4-35B-A3B: stock Vulkan 32K Core (2026-12-04)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04); status: NOT_ASSIGNED
+
+</details>
+
+<details class="lab-findings-configs">
+<summary>UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K<small>GGUF · UD-IQ4_XS · llama.cpp b13006 (Vulkan) · AI PRO R9700 · 32,768-token configured capacity · reasoning ON · 1 event</small></summary>
+
+- Full profile name: UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K.
+- Profile identity: `qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05`.
+- Status: current-alternate.
+- Deployment topology (as recorded): One 32,768-token slot; batch/ubatch 2,048/512; F16 primary and indexer cache; FA on; HIGH reasoning; CPU PLE; no MTP. Experimental CPU-staged aligned DIO, not stock b13006. Not an occupied-32K result or a serving recommendation.
+- Artifact (as recorded): unsloth/Qwen4-35B-A3B-GGUF; revision 0813a7b787906bca5b033be7a99fc952497374c5; GGUF UD-IQ4_XS; 20,516,282,464 bytes, SHA-256 513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c; 11,520,258,240 bytes, SHA-256 419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4
+- Artifact revision: 0813a7b787906bca5b033be7a99fc952497374c5.
+- Artifact format: GGUF.
+- Runtime (as recorded): llama.cpp b13006-0379ee269bce6accf30c7f09a2eb81d1ecf21ddf-dio-cpu-staging-experimental.
+- Hardware (as recorded): AMD Radeon AI PRO R9700.
+- Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
+- Reasoning arm: ON.
+- Configured capacity: 32,768 tokens.
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05/profile.json)
+
+Events on this configuration:
+
+- [Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding (2026-12-05)](/evaluations/qwen4-35b-a3b#qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05); status: NOT_ASSIGNED
 
 </details>
 
@@ -531,7 +1122,58 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/949f228ff225d3673e81da98a5328e891629f42a/models/qwen4-35b-a3b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/qwen4-35b-a3b)
+
+<details class="lab-findings-provenance">
+<summary>Event provenance: 2026-12-05 Model/Core + Advanced Coding</summary>
+
+- Campaign: `qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05`
+- Export disposition: WEBSITE_READY; publication date 2026-12-05
+- Canonical citation (immutable commit/path pin): `https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md`
+- Methodology snapshot: model-baseline/2
+- Scientific acceptance: schema welp-scientific-acceptance/1, decision HUMAN_ACCEPTED, reviewed 2026-12-20
+- Historical acceptance basis (including publication scope at the time, not current site status): The owner accepted Core and Advanced Coding on the exact experimental CPU-staged aligned DIO b13006 32K R9700 Vulkan deployment: Core 52 PASS and 7 FAIL, both performance workloads complete, Practical Context 8/8, Coding 3 PASS and 0 FAIL and 64/64 independent replay. The result does not establish general coding readiness, useful full-slot context or a causal DIO performance advantage.
+- Review source SHA-256: `02d7ea7f79996e52eec0af418500d67a1dd3bb64218d96d54db3609564fdaad3`
+
+| Section | Manifest SHA-256 |
+|---|---|
+| baseline | `c4c3338b77148b3b1c984a5b628d1a18dafac6a3a6b485c41286f009a952fb7e` |
+| coding | `38109a07d46973fceff0ed65189534e1d16ea8439a44490b244ce05fcb68be02` |
+
+- Artifact revision: 0813a7b787906bca5b033be7a99fc952497374c5
+- Artifact format: GGUF
+- Runtime backend: Vulkan
+- Export identity: event_date `2026-12-05`, event_id `qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05`, event_type `welp-recharacterization`, model_id `qwen4-35b-a3b`, profile_id `qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05`
+- Export source pin: repository-cache WumboLabs/evaluations @ `6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d` path models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/website-publication.json sha256 `9d710af0228ddc3ac211be17e7ab6185d0d26e63a8593acdfd2a19fcd7cca87d`
+
+<p><small>Historical publication provenance note (as recorded): Manifest-bound owner acceptance of Core and Advanced Coding.</small></p>
+
+</details>
+
+<details class="lab-findings-provenance">
+<summary>Event provenance: 2026-12-04 Model/Core</summary>
+
+- Campaign: `qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04`
+- Export disposition: WEBSITE_READY; publication date 2026-12-04
+- Canonical citation (immutable commit/path pin): `https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md`
+- Methodology snapshot: model-baseline/2
+- Scientific acceptance: schema welp-scientific-acceptance/1, decision HUMAN_ACCEPTED, reviewed 2026-12-20
+- Historical acceptance basis (including publication scope at the time, not current site status): The owner accepted Core only on the stock isolated b12969 32K R9700 Vulkan profile: 52 PASS and 7 FAIL, two completed performance workloads, Practical Context 8/8 and 61/61 independent replay. Advanced Coding did not dispatch after a historical startup interruption and carries no score. Configured capacity is not demonstrated full-slot utility.
+- Review source SHA-256: `02d7ea7f79996e52eec0af418500d67a1dd3bb64218d96d54db3609564fdaad3`
+
+| Section | Manifest SHA-256 |
+|---|---|
+| baseline | `7e41c1712e9d5a0467490bcce68fc64d17ec418efb0919a4500a190c9e78a5b3` |
+
+- Artifact revision: 0813a7b787906bca5b033be7a99fc952497374c5
+- Artifact format: GGUF
+- Runtime backend: Vulkan
+- Export identity: event_date `2026-12-04`, event_id `qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04`, event_type `welp-recharacterization`, model_id `qwen4-35b-a3b`, profile_id `qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04`
+- Export source pin: repository-cache WumboLabs/evaluations @ `6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d` path models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/website-publication.json sha256 `b0eaa9137b8897be99eaa73d15e0eb47d709c6d3601de94e31283b1333b78246`
+
+<p><small>Historical publication provenance note (as recorded): Manifest-bound owner acceptance of Core only.</small></p>
+
+</details>
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-03 Model/Core + Advanced Coding</summary>

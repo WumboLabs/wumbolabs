@@ -2,6 +2,26 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05": {
+      "file": "data/generated/evaluations-exports/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05.json",
+      "sha256": "9d710af0228ddc3ac211be17e7ab6185d0d26e63a8593acdfd2a19fcd7cca87d",
+      "repo": "WumboLabs/evaluations",
+      "ref": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d",
+      "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/website-publication.json",
+      "resolved_commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04": {
+      "file": "data/generated/evaluations-exports/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04.json",
+      "sha256": "b0eaa9137b8897be99eaa73d15e0eb47d709c6d3601de94e31283b1333b78246",
+      "repo": "WumboLabs/evaluations",
+      "ref": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d",
+      "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/website-publication.json",
+      "resolved_commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-nemochonk-nano-r9700-vulkan-ordinary": {
       "file": "data/generated/evaluations-exports/nemochonk-nano-r9700-vulkan-ordinary.json",
       "sha256": "3587997447ed3350d4e9673abee65f907a308fb98235b44760cd5e720cd20b0b",
@@ -1171,6 +1191,14 @@
       "campaign": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03"
     },
     {
+      "slug": "eval-qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+      "campaign": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05"
+    },
+    {
+      "slug": "eval-qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+      "campaign": "qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04"
+    },
+    {
       "slug": "eval-raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
       "campaign": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05"
     },
@@ -1225,5 +1253,5 @@
   ],
   "pending_public_evidence": [],
   "models": 73,
-  "model_events": 143
+  "model_events": 145
 }
