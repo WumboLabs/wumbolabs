@@ -2,6 +2,16 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-nemochonk-nano-r9700-vulkan-ordinary": {
+      "file": "data/generated/evaluations-exports/nemochonk-nano-r9700-vulkan-ordinary.json",
+      "sha256": "3587997447ed3350d4e9673abee65f907a308fb98235b44760cd5e720cd20b0b",
+      "repo": "WumboLabs/evaluations",
+      "ref": "e6bf68a4e863add99dcce782c21d0a95fa66101b",
+      "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/website-publication.json",
+      "resolved_commit": "e6bf68a4e863add99dcce782c21d0a95fa66101b",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/e6bf68a4e863add99dcce782c21d0a95fa66101b/models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-cascade-3-30b-a3b-r9700-vulkan-ordinary": {
       "file": "data/generated/evaluations-exports/cascade-3-30b-a3b-r9700-vulkan-ordinary.json",
       "sha256": "715c035bfa3303df8e7a219851ecf6c3a524dc0603b0e35f43a5e6ea9aee0d7e",
@@ -1045,6 +1055,10 @@
       "campaign": "nanbeige43-33b-r9700-hip-on-recovery-2026-11-16"
     },
     {
+      "slug": "eval-nemochonk-nano-r9700-vulkan-ordinary",
+      "campaign": "nemochonk-nano-r9700-vulkan-ordinary"
+    },
+    {
       "slug": "eval-nemotron-3-nano-4b-recharacterization-2026-09-11",
       "campaign": "nemotron3-nano-4b-rtx5070-welp-recharacterization-2026-09-11"
     },
@@ -1210,6 +1224,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 72,
-  "model_events": 142
+  "models": 73,
+  "model_events": 143
 }

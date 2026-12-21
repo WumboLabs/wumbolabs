@@ -2,7 +2,7 @@
 title = "Qwen3-4B"
 description = "Tested configurations, results, and original evidence for Qwen3-4B."
 template = "lab_model.html"
-weight = 11
+weight = 12
 
 [extra]
 kind = "model"
@@ -382,7 +382,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/ab2e50e00d57c0265c4b75899766bd9c2d8d0d5f/models/qwen3-4b/profiles/qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/949f228ff225d3673e81da98a5328e891629f42a/models/qwen3-4b/profiles/qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14/profile.json)
 
 Events on this configuration:
 
@@ -398,7 +398,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/ab2e50e00d57c0265c4b75899766bd9c2d8d0d5f/models/qwen3-4b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/949f228ff225d3673e81da98a5328e891629f42a/models/qwen3-4b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-14 Model/Core</summary>

@@ -2,7 +2,7 @@
 title = "Sage-Evolve-35B"
 description = "Tested configurations, results, and original evidence for Sage-Evolve-35B."
 template = "lab_model.html"
-weight = 13
+weight = 14
 
 [extra]
 kind = "model"
@@ -404,7 +404,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/ab2e50e00d57c0265c4b75899766bd9c2d8d0d5f/models/sage-evolve-35b/profiles/sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/949f228ff225d3673e81da98a5328e891629f42a/models/sage-evolve-35b/profiles/sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13/profile.json)
 
 Events on this configuration:
 
@@ -420,7 +420,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/ab2e50e00d57c0265c4b75899766bd9c2d8d0d5f/models/sage-evolve-35b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/949f228ff225d3673e81da98a5328e891629f42a/models/sage-evolve-35b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-13 Model/Core + Advanced Coding</summary>

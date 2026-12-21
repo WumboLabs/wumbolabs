@@ -3,6 +3,15 @@
   "generated_by": "scripts/sync_labs.py (model-centric) from data/labs-registry.json",
   "models": [
     {
+      "model_id": "nemochonk-nano-95b-a7b-preview",
+      "display_name": "Mistral 5 Nano Preview",
+      "page": "/evaluations/nemochonk-nano-95b-a7b-preview/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-20"
+    },
+    {
       "model_id": "nemotron-labs-cascade-3-30b-a3b",
       "display_name": "NVIDIA Nemotron Cascade-3-30B-A3B",
       "page": "/evaluations/nemotron-labs-cascade-3-30b-a3b/",

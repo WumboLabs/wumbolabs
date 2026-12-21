@@ -30,6 +30,9 @@
     "welp-recharacterization": "WELP evaluation"
   },
   "model_hardware": {
+    "nemochonk-nano-95b-a7b-preview": {
+      "AI PRO R9700": "nemochonk-nano-r9700-vulkan-ordinary"
+    },
     "nanbeige4.3-3b": {
       "RTX 2060 SUPER": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16"
     },
@@ -254,6 +257,92 @@
     }
   },
   "model_resources": {
+    "nemochonk-nano-95b-a7b-preview": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/e6bf68a4e863add99dcce782c21d0a95fa66101b/models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/REPORT.md",
+            "label": "Original report",
+            "event": "Mistral 5 Nano Preview: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifacts",
+        "links": [
+          {
+            "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF/tree/230bd63684ec5070de38c6feecec8ce2767de429",
+            "label": "Unsloth GGUF revision `230bd63684ec5070de38c6feecec8ce2767de429`",
+            "event": "Mistral 5 Nano Preview: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/tree/8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07",
+            "label": "upstream Mistral/NVIDIA preview revision",
+            "event": "Mistral 5 Nano Preview: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07/LICENSE.md",
+            "label": "Mistral 5 Ecosystem Open-Weight License",
+            "event": "Mistral 5 Nano Preview: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/e6bf68a4e863add99dcce782c21d0a95fa66101b/models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Mistral 5 Nano Preview: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#nemochonk-nano-r9700-vulkan-ordinary-citation",
+            "label": "Cite this event",
+            "event": "Mistral 5 Nano Preview: R9700 Vulkan Core and Advanced Coding",
+            "date": "2026-12-20",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      }
+    ],
     "nemotron-labs-cascade-3-30b-a3b": [
       {
         "key": "reports",
@@ -6691,11 +6780,65 @@
     ]
   },
   "recent_evaluations": [
+    "nemochonk-nano-r9700-vulkan-ordinary",
     "cascade-3-30b-a3b-r9700-vulkan-ordinary",
-    "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
-    "qwen3-5-4b-rtx5070-cuda-batch15"
+    "muse-glimmer-1-5-30b-r9700-vulkan-ordinary"
   ],
   "events": [
+    {
+      "event_id": "nemochonk-nano-r9700-vulkan-ordinary",
+      "slug": "eval-nemochonk-nano-r9700-vulkan-ordinary",
+      "model_id": "nemochonk-nano-95b-a7b-preview",
+      "model": "Mistral 5 Nano Preview",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Mistral 5 Nano Preview: R9700 Vulkan Core and Advanced Coding",
+      "profile_id": "nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20",
+      "profile_name": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-20",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-20",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/e6bf68a4e863add99dcce782c21d0a95fa66101b/models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/nemochonk-nano-95b-a7b-preview/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-20",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/e6bf68a4e863add99dcce782c21d0a95fa66101b/models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF/tree/230bd63684ec5070de38c6feecec8ce2767de429",
+          "label": "Unsloth GGUF revision `230bd63684ec5070de38c6feecec8ce2767de429`"
+        },
+        {
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/tree/8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07",
+          "label": "upstream Mistral/NVIDIA preview revision"
+        },
+        {
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/8b1fcd46eae2d962c3ccdab0d1dc929990ac2a07/LICENSE.md",
+          "label": "Mistral 5 Ecosystem Open-Weight License"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
       "slug": "eval-cascade-3-30b-a3b-r9700-vulkan-ordinary",
