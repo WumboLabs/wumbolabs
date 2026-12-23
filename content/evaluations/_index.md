@@ -1,6 +1,6 @@
 +++
 title = "Evaluations"
-description = "See what was tested, which GPU it ran on, and how it was configured. Each model links to the original evidence."
+description = "Browse tested models, hardware and quantization. Compare results only when the methods and test conditions support it."
 template = "labs_index.html"
 sort_by = "weight"
 
@@ -11,13 +11,8 @@ back_url = "/"
 
 ## Historical evaluation notice
 
-The catalog includes results from WELP and other testing methods. Historical results keep their original scores and verdicts; a new version of WELP does not imply a retest.
+The catalog includes results from WELP and other testing methods. Historical scores and verdicts stay under their original methods; new WELP versions do not imply retesting. Results on different GPUs are distinct deployment findings. See [Methodology](/methodology/) for comparison limits.
 
-Compare results only when the methods and test conditions support the comparison.
+Each row represents one model. The artifact is from its recommended configuration, when available, or its newest published configuration with a recorded artifact. Open the model for all configurations and events.
 
-Each model page lists tested hardware and source links before the results. A model tested on several GPUs can have distinct results for each deployment.
-
-The catalog lists the artifact from the recommended configuration when available. Otherwise, it lists the newest published configuration with a recorded artifact. Open a model to see all tested configurations.
-
-Model pages link to the original reports at their exact commits in [WumboLabs/evaluations](https://github.com/WumboLabs/evaluations).
-When a public structured export is available, the event also links directly to the pinned JSON.
+Model pages link to original reports and available structured exports at exact commits in the [public scientific registry](https://github.com/WumboLabs/evaluations).

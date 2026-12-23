@@ -11,6 +11,14 @@ For questions about a result, include the report or event link so the tested con
 ## Research
 
 <div class="contact-grid">
+  <a class="contact-card" href="https://github.com/WumboLabs/welp">
+    <span class="contact-icon" aria-hidden="true">↗</span>
+    <span>
+      <strong>WELP framework</strong>
+      <small>Specification, evaluation tooling and release history.</small>
+    </span>
+  </a>
+
   <a class="contact-card" href="https://github.com/WumboLabs">
     <span class="contact-icon" aria-hidden="true">↗</span>
     <span>
@@ -27,14 +35,9 @@ For questions about a result, include the report or event link so the tested con
     </span>
   </a>
 
-  <a class="contact-card" href="https://github.com/WumboLabs/wumbolabs">
-    <span class="contact-icon" aria-hidden="true">↗</span>
-    <span>
-      <strong>Website source repository</strong>
-      <small>Code for wumbolabs.dev.</small>
-    </span>
-  </a>
 </div>
+
+[Website source repository](https://github.com/WumboLabs/wumbolabs)
 
 ## Personal profiles
 

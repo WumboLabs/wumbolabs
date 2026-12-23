@@ -120,6 +120,8 @@ const controls = {
   'evaluation-sort': new Control('newest'),
   'evaluation-page-size': new Control('10'),
   'evaluation-results': new Control(),
+  'evaluation-clear': new Control(),
+  'evaluation-filter-summary': new Control(),
   'evaluation-previous': new Control(),
   'evaluation-next': new Control(),
   'evaluation-page-indicator': new Control(),
@@ -164,7 +166,7 @@ const changeSize = (value) => {
 const corpus = (page) => searchable(page).toLowerCase();
 const matchPages = (probe) => catalogPages.filter((page) => corpus(page).includes(probe));
 const titles = (pages) => pages.map((page) => page.title.toLowerCase());
-const singular = (count) => (count === 1 ? 'evaluation' : 'evaluations');
+const singular = (count) => (count === 1 ? 'model' : 'models');
 const shownLine = (total) => {
   if (pageSize === 'all') return `Showing all ${total} ${singular(total)}.`;
   const shown = Math.min(Number(pageSize), total);
@@ -214,7 +216,7 @@ for (const statusText of statusTexts) {
   assert.equal(visible().length, 0,
     `status classification text must not be discoverable through search: ${statusText}`);
 }
-assert.equal(controls['evaluation-results'].textContent, 'No evaluations match this search.');
+assert.equal(controls['evaluation-results'].textContent, 'No models match this search.');
 search('');
 
 // Static pagination derives every boundary from the corpus size.
@@ -240,6 +242,25 @@ for (let target = pageCount - 1; target >= 1; target -= 1) {
   assert.equal(controls['evaluation-page-indicator'].textContent, `Page ${target} of ${pageCount}`);
 }
 assert.equal(controls['evaluation-previous'].disabled, true, 'first page must disable Previous');
+assert.equal(controls['evaluation-clear'].hidden, true);
+assert.equal(controls['evaluation-filter-summary'].textContent, 'Filter and sort');
+change('evaluation-gpu', gpus[0]);
+change('evaluation-section', sections[0]);
+assert.equal(controls['evaluation-filter-summary'].textContent, 'Filter and sort (2 active)');
+search('does-not-exist');
+assert.equal(controls['evaluation-clear'].hidden, false);
+assert.equal(controls['evaluation-results'].textContent, 'No models match these filters.');
+controls['evaluation-clear'].focus();
+controls['evaluation-clear'].dispatch('click');
+assert.equal(controls['evaluation-search'].value, '');
+assert.equal(controls['evaluation-gpu'].value, '');
+assert.equal(controls['evaluation-section'].value, '');
+assert.equal(controls['evaluation-clear'].hidden, true);
+assert.equal(controls['evaluation-filter-summary'].textContent, 'Filter and sort');
+assert.equal(document.activeElement, controls['evaluation-search']);
+assert.equal(controls['evaluation-page-indicator'].textContent, `Page 1 of ${pageCount}`);
+assert.deepEqual(visibleModels(), newestOrder.slice(0, perPage));
+
 
 // Search probes picked from the corpus itself.
 const vendorCounts = new Map();
@@ -263,7 +284,7 @@ assert.equal(matchPages('no recommended profile').length, 0,
 
 search('does-not-exist');
 assert.equal(visible().length, 0);
-assert.equal(controls['evaluation-results'].textContent, 'No evaluations match this search.');
+assert.equal(controls['evaluation-results'].textContent, 'No models match this search.');
 search('');
 assert.equal(visible().length, Math.min(perPage, models.length));
 

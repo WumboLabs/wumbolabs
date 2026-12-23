@@ -9,12 +9,10 @@
     <p class="eyebrow">WumboLabs publications</p>
     <h1>{{ section.title }}</h1>
     <p class="page-record-description">{{ section.description }}</p>
-    <p class="archive-feed"><a href="/atom.xml">Subscribe to the research feed (Atom)</a></p>
+    <div class="page-record-content">
+      {{ section.content | safe }}
+    </div>
   </header>
-
-  <div class="page-record-content">
-    {{ section.content | safe }}
-  </div>
 
   {% if section.pages %}
     <section class="archive-section" aria-labelledby="records-catalog">
@@ -33,5 +31,6 @@
       </div>
     </section>
   {% endif %}
+  <p class="archive-feed"><a href="/atom.xml">Subscribe to the research feed (Atom)</a></p>
 </section>
 {% endblock content %}

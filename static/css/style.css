@@ -245,6 +245,8 @@ hr { border: 0; border-block-start: 1px solid var(--wl-border); }
 .evaluation-pagination button:disabled { opacity: 0.64; cursor: default; }
 .evaluation-filter-note, .evaluation-results { margin: 0; font-size: var(--text-meta); }
 .evaluation-filter-note { padding-block: 0.55rem 0.25rem; }
+.evaluation-result-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.65rem; min-inline-size: 0; }
+.evaluation-result-tools button { cursor: pointer; font-size: var(--text-meta); }
 .evaluation-results { align-self: center; }
 .evaluation-table { width: 100%; border-collapse: collapse; text-align: start; font-variant-numeric: tabular-nums; }
 .evaluation-table :is(th, td) { text-align: start; vertical-align: top; overflow-wrap: anywhere; padding: 0.8rem 0.85rem; border-block-end: 1px solid var(--wl-border); }
@@ -263,7 +265,7 @@ hr { border: 0; border-block-start: 1px solid var(--wl-border); }
 .catalog-events summary { padding-block: 0; min-block-size: 1.75rem; font-weight: 600; color: var(--wl-interactive); }
 .catalog-events ul { padding-inline-start: 1.15rem; margin-block: 0.25rem; }
 .catalog-events li + li { margin-block-start: 0.5rem; }
-.catalog-notice { margin-block-start: 1.6rem; }
+.catalog-notice { margin-block-start: 0.4rem; }
 .evaluation-no-results, .evaluation-noscript { margin: 1rem 0; }
 
 /* Model reports: hardware and resources, findings, then event-specific detail. */
@@ -418,6 +420,10 @@ hr { border: 0; border-block-start: 1px solid var(--wl-border); }
   .lab-cap-axis { display: block; }
 }
 @media (max-width: 32rem) {
+  .home-hero h1 { font-size: clamp(2rem, 8vw, 2.55rem); }
+  .evaluation-pagination { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; inline-size: 100%; gap: 0.25rem; font-size: var(--text-meta); }
+  .evaluation-pagination button { padding-inline: 0.4rem; }
+  .evaluation-pagination span { text-align: center; overflow-wrap: anywhere; }
   .evaluation-catalog-controls { grid-template-columns: minmax(0, 1fr); }
   .evaluation-search { max-inline-size: none; }
   .catalog-options summary { min-block-size: 2.4rem; }

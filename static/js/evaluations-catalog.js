@@ -20,6 +20,8 @@
   const sort = document.getElementById('evaluation-sort');
   const pageSize = document.getElementById('evaluation-page-size');
   const status = document.getElementById('evaluation-results');
+  const clear = document.getElementById('evaluation-clear');
+  const filterSummary = document.getElementById('evaluation-filter-summary');
   const previous = document.getElementById('evaluation-previous');
   const next = document.getElementById('evaluation-next');
   const indicator = document.getElementById('evaluation-page-indicator');
@@ -87,6 +89,10 @@
     if (tbody) tbody.append(...matching);
     rows.forEach((row) => { row.hidden = !visible.has(row); });
     const activeControl = document.activeElement;
+    const filterCount = Number(Boolean(gpu.value)) + Number(Boolean(section.value));
+    filterSummary.textContent = filterCount ? `Filter and sort (${filterCount} active)` : 'Filter and sort';
+    clear.hidden = !search.value.trim() && filterCount === 0;
+    if (clear.hidden && activeControl === clear) search.focus();
     previous.disabled = page === 1;
     next.disabled = page === pages;
     if (next.disabled && activeControl === next && !previous.disabled) previous.focus();
@@ -94,17 +100,17 @@
     indicator.textContent = `Page ${page} of ${pages}`;
 
     if (!matching.length) {
-      const message = gpu.value || section.value ? 'No evaluations match these filters.' : 'No evaluations match this search.';
+      const message = gpu.value || section.value ? 'No models match these filters.' : 'No models match this search.';
       status.textContent = message;
       noResults.textContent = message;
       noResults.hidden = false;
     } else if (size === Infinity) {
       noResults.hidden = true;
-      status.textContent = `Showing all ${matching.length} evaluation${matching.length === 1 ? '' : 's'}.`;
+      status.textContent = `Showing all ${matching.length} model${matching.length === 1 ? '' : 's'}.`;
     } else {
       noResults.hidden = true;
       const last = Math.min(first + size, matching.length);
-      status.textContent = `Showing ${first + 1}–${last} of ${matching.length} evaluation${matching.length === 1 ? '' : 's'}.`;
+      status.textContent = `Showing ${first + 1}–${last} of ${matching.length} model${matching.length === 1 ? '' : 's'}.`;
     }
   };
 
@@ -113,6 +119,13 @@
   gpu.addEventListener('change', () => { page = 1; render(); });
   section.addEventListener('change', () => { page = 1; render(); });
   pageSize.addEventListener('change', () => { page = 1; render(); });
+  clear.addEventListener('click', () => {
+    search.value = '';
+    gpu.value = '';
+    section.value = '';
+    page = 1;
+    render();
+  });
   previous.addEventListener('click', () => { page -= 1; render(); });
   next.addEventListener('click', () => { page += 1; render(); });
 

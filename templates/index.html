@@ -44,7 +44,7 @@
           {% set event = evidence.events | filter(attribute="event_id", value=id) | first %}
           <li>
             <h3><a data-event-link href="{{ event.model_url }}#{{ event.event_id }}">{{ event.model }}</a></h3>
-            <p class="activity-scope"><strong>{% if event.gpu_labels %}{{ event.gpu_labels | join(sep=" / ") }}{% else %}GPU not recorded{% endif %}</strong> <span>{{ event.event_type_label }}</span></p>
+            <p class="activity-scope"><strong>{% if event.gpu_labels %}{{ event.gpu_labels | join(sep=" / ") }}{% else %}GPU not recorded{% endif %}</strong> <span>{{ event.event_type_label }}{% if event.catalog_sections %} · {{ event.catalog_sections | join(sep=" + ") }}{% endif %}</span></p>
             <p>Evidence <time datetime="{{ event.event_date }}">{{ event.event_date | date(format="%d %b %Y") }}</time></p>
           </li>
         {% endfor %}
