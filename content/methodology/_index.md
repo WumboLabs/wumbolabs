@@ -1,6 +1,6 @@
 +++
 title = "WELP: Evaluation Methodology"
-description = "WELP v1.7.5 Stable: authenticated prose acceptance for exact partial-baseline scope, with original scientific evidence and limitations preserved."
+description = "WELP v1.8.0 Stable: process-isolated coding oracle, prospective Core /5 contracts (with /4 default), concise profile authoring, and 674/674 verified software checks."
 template = "methodology.html"
 
 [extra]
@@ -8,9 +8,11 @@ back_label = "Back to Home"
 back_url = "/"
 +++
 
-WELP tests specific model deployments under reproducible conditions. The [v1.7.5 source release](https://github.com/WumboLabs/welp/releases/tag/v1.7.5) is the current operational Stable version. The [WELP repository](https://github.com/WumboLabs/welp) provides the software, fixtures and tests; the [v1.7.5 specification](https://github.com/WumboLabs/welp/blob/v1.7.5/SPEC.md) defines the methods.
+WELP tests specific model deployments under reproducible conditions. The [v1.8.0 source release](https://github.com/WumboLabs/welp/releases/tag/v1.8.0) is the current operational Stable version. The [WELP repository](https://github.com/WumboLabs/welp) provides the software, fixtures and tests; the [v1.8.0 specification](https://github.com/WumboLabs/welp/blob/v1.8.0/SPEC.md) defines the methods.
 
-**What changed in v1.7.5:** An owner can accept an exact, replay-verified partial-baseline scope in ordinary prose, including a reply explicitly accepting the retained reviewed scope. The operator records the structured, manifest-bound receipt and the original decision digest. Valid structured approvals remain supported; ambiguous or unrelated approval is insufficient.
+**What changed in v1.8.0:** Coding sandbox probes now use a process-isolated trusted oracle (`welp-sandbox-isolated-oracle/1`): untrusted candidate code executes only inside a `bwrap` worker with no `unittest` runner, frozen test files, or verdict channel, while a separate trusted host controller owns expected tests, assertions, completion accounting, and the final verdict. Prospective scoring and reviewer integrity revisions (`model-baseline/5`, `welp-reliability-scorer/4`, blinded HelicopterBench review contract `/2`, qualitative `observed_actions`, and Agentic checker v4) are integrated alongside concise profile freezing (`welp profile freeze`) and parallel fast/integration test execution. Historical `/2`–`/4` evidence, scoring, and replay remain unchanged.
+
+**Introduced in v1.7.5:** An owner can accept an exact, replay-verified partial-baseline scope in ordinary prose, including a reply explicitly accepting the retained reviewed scope. The operator records the structured, manifest-bound receipt and the original decision digest. Valid structured approvals remain supported; ambiguous or unrelated approval is insufficient.
 
 **Introduced in v1.7.4:** Qualified runtimes can return the prepared prompt and exact input token IDs together. WELP accounts for the runtime's native context margin without reducing the generation reserve. The existing two-route meter remains supported. WELP can also use authenticated loopback runtime requests and verify native configuration properties.
 
@@ -22,13 +24,11 @@ A request that does not fit is blocked before dispatch. A geometry limit or mete
 
 **What changed in v1.7.2:** Operators can explicitly select trusted historical verifiers for supported mixed-version campaigns. WELP checks the recorded source and fixture inventories before loading a historical verifier. Finalized sections are checked under their recorded implementations, with manifest, profile, evidence, authorization, witness and advancement bindings still enforced.
 
-`validate --section` verifies only the selected section. Omitting `--section` verifies the whole campaign. The exporter reuses verified historical Baseline evidence during export preparation; it does not confer scientific acceptance or publication eligibility. See the [v1.7.5 release-validation guide](https://github.com/WumboLabs/welp/blob/v1.7.5/docs/release-validation.md) for supported replay and export rules.
+`validate --section` verifies only the selected section. Omitting `--section` verifies the whole campaign. The exporter reuses verified historical Baseline evidence during export preparation; it does not confer scientific acceptance or publication eligibility. See the [v1.8.0 release-validation guide](https://github.com/WumboLabs/welp/blob/v1.8.0/docs/release-validation.md) for supported replay and export rules.
 
 **Earlier v1.7.1 path fix:** A Baseline summary sealed using a relative campaign path can be opened using the equivalent absolute path, or vice versa. For relative paths, replay starts in the original working directory. WELP checks the manifest and requires an exact match for every reconstructed summary field without rewriting sealed evidence.
 
-Methodologies, fixtures, scoring, budgets and advancement criteria are unchanged.
-
-Ordinary Core still defaults to `model-baseline/4`. Operators can select `/2` or `/3` explicitly, and historical replay uses each campaign's recorded methodology, fixture and implementation.
+Ordinary Core continues to default to `model-baseline/4`. Prospective `model-baseline/5` (`welp-core-contracts/5`, `welp-reliability-scorer/4`) is explicitly selectable for future authorized evaluations without replacing `/4` as the default or granting new execution authority. Operators can also select `/2` or `/3` explicitly, and historical replay uses each campaign's recorded methodology, fixture and implementation.
 
 Core `/4` retains 59 capability tasks and two separate performance workloads. The nine scoring contracts introduced with `/4` cover:
 
@@ -40,9 +40,9 @@ Ordinary `/4` requires qualified native tool support. Both Baseline and supporte
 
 `model-baseline-text/1` is an explicit opt-in for qualified text deployments without native tool protocol support. It retains 58 capability tasks and two separate performance workloads, omitting the native tool-recovery task. Textual tool proxies do not measure native Tool Use. Text Core does not produce official capability witnesses, authorize Advanced advancement or unlock scored Agentic execution.
 
-The exact v1.7.5 package passed **635/635 software checks** and formal offline release validation (exit 0, `ready: true`). Qualification verified three historical `/4` Baselines and their standard witnesses, plus historical Advanced executions on two distinct eligible deployments and two routes. The candidate reproduced those results offline without rerunning the scientific evaluations. Text Core was previously qualified on specific AMD HIP and NVIDIA CUDA reference configurations. These checks do not establish compatibility with other configurations or validate model capability beyond the tested tasks.
+The exact v1.8.0 package passed **674/674 software checks** across 49 modules and formal offline release validation (exit 0, `ready: true`). Qualification verified three historical `/4` Baselines and their standard witnesses, plus historical Advanced executions on two distinct eligible deployments and two routes, and confirmed offline parity on representative retained coding submissions under the isolated oracle without rerunning or rescoring historical scientific evaluations. Text Core was previously qualified on specific AMD HIP and NVIDIA CUDA reference configurations. These checks do not establish compatibility with other configurations or validate model capability beyond the tested tasks.
 
-Eligible ordinary Core and prospective Text Core results can use the [scientific acceptance and publication process](https://github.com/WumboLabs/welp/blob/v1.7.5/docs/publication.md). It requires verified original evidence, manifest-bound owner scientific acceptance, and separate public-safe publication checks and permissions. Neither source qualification nor Stable promotion publishes individual results, lifts a publication hold or revises historical records.
+Eligible ordinary Core and prospective Text Core results can use the [scientific acceptance and publication process](https://github.com/WumboLabs/welp/blob/v1.8.0/docs/publication.md). It requires verified original evidence, manifest-bound owner scientific acceptance, and separate public-safe publication checks and permissions. Neither source qualification nor Stable promotion publishes individual results, lifts a publication hold or revises historical records.
 
 ## Eight independent sections
 
