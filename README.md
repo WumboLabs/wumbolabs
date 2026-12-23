@@ -43,7 +43,7 @@ The static site is generated into:
 
 - **Evaluations** is the registry-backed model catalog and historical evidence surface.
 - **Research** keeps long-form reports, benchmarks, experiments, fit tests, and investigations at `/records/`.
-- **Methodology** explains [WELP v1.9.0 Stable](https://github.com/WumboLabs/welp/releases/tag/v1.9.0), its `model-baseline/5` ordinary Core default (with `/2`–`/4` historical replay preserved), 674/674 software checks, diverse RTX 5070 and R9700 Core `/5` qualification, process-isolated coding oracle, concise profile authoring, exact partial-baseline prose acceptance, paired native metering, authenticated runtime support, and proportionate maintenance qualification. It also covers the eight sections, per-exchange native context checks for Advanced Tool Use, and section-only versus whole-campaign verification. Keep the page metadata and workflow figure source aligned with the release; preserve historical version references in evaluation records.
+- **Methodology** explains what WELP measures, how evidence is collected and reviewed, and how to interpret the results. Keep the current Stable version, specification, publication documentation and workflow figure source aligned. Link to GitHub releases for version history instead of accumulating release-by-release notes; preserve historical methodology references in evaluation records.
 - **Project URLs** under `/projects/` are unlisted compatibility pages. They are not primary navigation.
 
 See [docs/site-content-ownership.md](docs/site-content-ownership.md) for the operational contract.
