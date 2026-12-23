@@ -2,7 +2,7 @@
 title = "Granite 4.2 8B"
 description = "Tested configurations, results, and original evidence for Granite 4.2 8B."
 template = "lab_model.html"
-weight = 53
+weight = 54
 
 [extra]
 kind = "model"
@@ -192,7 +192,7 @@ Expand a configuration to see its settings and related events.
 - Artifact (as recorded): ibm-granite/granite-4.2-8b-GGUF@93f3f6a8 :: granite-4.2-8b-Q4_K_M.gguf (sha256 16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311)
 - Runtime (as recorded): llama.cpp b10999.
 - Hardware (as recorded): NVIDIA GeForce RTX 5070 12 GB.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/granite-4.2-8b/profiles/granite-4.2-8b-q4-k-m-llamacpp-b10999-rtx5070-deployment/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.2-8b/profiles/granite-4.2-8b-q4-k-m-llamacpp-b10999-rtx5070-deployment/profile.json)
 
 Events on this configuration:
 
@@ -208,7 +208,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/granite-4.2-8b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.2-8b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-09-24 First published evaluation via linked completion of the methodology-repair predecessor (official Q4_K_M, upstream llama.cpp b10999)</summary>

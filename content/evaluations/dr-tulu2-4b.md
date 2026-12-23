@@ -2,7 +2,7 @@
 title = "DR-Tulu2-4B"
 description = "Tested configurations, results, and original evidence for DR-Tulu2-4B."
 template = "lab_model.html"
-weight = 22
+weight = 23
 
 [extra]
 kind = "model"
@@ -539,7 +539,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/dr-tulu2-4b/profiles/dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/dr-tulu2-4b/profiles/dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05/profile.json)
 
 Events on this configuration:
 
@@ -556,7 +556,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/dr-tulu2-4b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/dr-tulu2-4b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-05 Advanced Reasoning + Model/Core</summary>

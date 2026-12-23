@@ -2,7 +2,7 @@
 title = "Qwen3.5-4B"
 description = "Tested configurations, results, and original evidence for Qwen3.5-4B."
 template = "lab_model.html"
-weight = 5
+weight = 6
 
 [extra]
 kind = "model"
@@ -631,7 +631,7 @@ Expand a configuration to see its settings and related events.
 - Artifact (as recorded): Qwen3.5-4B-BF16.gguf (text-only conversion; Unsloth rev e87f176479d0855a907a41277aca2f8ee7a09523)
 - Runtime (as recorded): llama.cpp 0.1.0-dev build b10449, commit 0d9ceae1e38291035605613ab41a8f5e693d6fcd (CUDA 13.3, SM120).
 - Hardware (as recorded): WumboJetsII (NVIDIA GeForce RTX 5070 12GB).
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/qwen35-4b/profiles/qwen35-4b-llamacpp-bf16/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-4b/profiles/qwen35-4b-llamacpp-bf16/profile.json)
 
 Events on this configuration:
 
@@ -654,7 +654,7 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.0, presence_penalty 1.5, repeat_penalty 1.0, seed 42, temperature 0.7, top_k 20, top_p 0.8.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/qwen35-4b/profiles/qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-4b/profiles/qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16/profile.json)
 
 Events on this configuration:
 
@@ -670,7 +670,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/e593dd48de04f7df7e7926c0365e0f6abd2a851a/models/qwen35-4b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-4b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-16 Model/Core + Advanced Coding</summary>

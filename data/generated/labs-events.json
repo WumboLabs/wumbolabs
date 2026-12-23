@@ -254,9 +254,62 @@
     },
     "nemotron-labs-cascade-3-30b-a3b": {
       "AI PRO R9700": "cascade-3-30b-a3b-r9700-vulkan-ordinary"
+    },
+    "ling-3.2-air": {
+      "AI PRO R9700": "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22"
     }
   },
   "model_resources": {
+    "ling-3.2-air": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/REPORT.md",
+            "label": "Original report",
+            "event": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
+            "date": "2026-12-22",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
+            "date": "2026-12-22",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#ling-3-2-air-strata-r9700-ordinary-core-2026-12-22-citation",
+            "label": "Cite this event",
+            "event": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
+            "date": "2026-12-22",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)"
+          }
+        ]
+      }
+    ],
     "nemochonk-nano-95b-a7b-preview": [
       {
         "key": "reports",
@@ -6850,11 +6903,52 @@
     ]
   },
   "recent_evaluations": [
+    "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
     "nemochonk-nano-r9700-vulkan-ordinary",
-    "cascade-3-30b-a3b-r9700-vulkan-ordinary",
-    "muse-glimmer-1-5-30b-r9700-vulkan-ordinary"
+    "cascade-3-30b-a3b-r9700-vulkan-ordinary"
   ],
   "events": [
+    {
+      "event_id": "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
+      "slug": "eval-ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
+      "model_id": "ling-3.2-air",
+      "model": "Ling-3.2-Air SQ-96",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
+      "profile_id": "ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22",
+      "profile_name": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)",
+      "date": "2026-12-22",
+      "publication_state": "published",
+      "catalog_gpu": "",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-22",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "UNKNOWN",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/ling-3-2-air/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-22",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
       "slug": "eval-qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",

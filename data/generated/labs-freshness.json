@@ -2,6 +2,16 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-ling-3-2-air-strata-r9700-ordinary-core-2026-12-22": {
+      "file": "data/generated/evaluations-exports/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22.json",
+      "sha256": "db9846e8e7278b97c7d6f2ebd59fd67222d3f975c9dda824173f380c4e2d6109",
+      "repo": "WumboLabs/evaluations",
+      "ref": "294c99229b02d120de368bc31780c815c6e12434",
+      "path": "models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/website-publication.json",
+      "resolved_commit": "294c99229b02d120de368bc31780c815c6e12434",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05": {
       "file": "data/generated/evaluations-exports/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05.json",
       "sha256": "9d710af0228ddc3ac211be17e7ab6185d0d26e63a8593acdfd2a19fcd7cca87d",
@@ -1023,6 +1033,10 @@
       "campaign": "ling-3.0-tiny-rtx5070-welp-reasoning-on-2026-09-25"
     },
     {
+      "slug": "eval-ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
+      "campaign": "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22"
+    },
+    {
       "slug": "eval-mellum2-12b-a25b-recharacterization-2026-09-15",
       "campaign": "mellum2-12b-a2.5b-rtx5070-welp-recharacterization-2026-09-15"
     },
@@ -1252,6 +1266,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 73,
-  "model_events": 145
+  "models": 74,
+  "model_events": 146
 }
