@@ -704,7 +704,7 @@ def catalog_evidence(entry: dict[str, Any], export: dict[str, Any]) -> tuple[str
                              if s["section"] in CATALOG_SECTIONS})
     # Only use explicitly named hardware and do not assign one accelerator to
     # multiple deployments or a section whose profile differs from the event's.
-    hardware = (export.get("hardware") or {}).get("gpu") or entry.get("hardware")
+    hardware = labs_findings_render.presentation_gpu(export, entry.get("hardware"))
     gpus = set(CATALOG_GPU_RE.findall(str(hardware)))
     if len(gpus) == 1 and all(s.get("profile_id") == entry["profile_id"] for s in sections):
         return gpus.pop(), section_labels
@@ -827,7 +827,11 @@ def build_events_data(registry: dict[str, Any], exports: dict[str, dict[str, Any
             hw = export["hardware"]
             gpu = fmt(hw.get("gpu"))
             machine = hw.get("machine")
-            hardware = f"{machine} ({gpu})" if machine else gpu
+            display_gpu = labs_findings_render.presentation_gpu(export, entry.get("hardware"))
+            hardware = (
+                display_gpu if gpu.casefold() == "unknown" and display_gpu != hw.get("gpu")
+                else f"{machine} ({gpu})" if machine else gpu
+            )
             headline = export.get("record_description") or export["public_summary"]
         catalog_gpu, catalog_sections = catalog_evidence(entry, export or {})
         public = entry["publication_state"] == "published"
@@ -1694,6 +1698,16 @@ def selftest() -> int:
         REGISTRY_PATH, GENERATED_MODELS, GENERATED_EVENTS, GENERATED_FRESHNESS, \
             EVALUATIONS_PAGES, GENERATED_ROUTE_MIGRATION, REDIRECTS_FILE, BASE = orig
 
+        gpu = labs_findings_render.presentation_gpu
+        unknown = {"hardware": {"gpu": "UNKNOWN"}}
+        scope = "AMD Radeon AI PRO R9700 / HIP"
+        if (gpu(unknown, scope) != scope
+                or gpu(unknown, "RTX 5070 / AI PRO R9700") != "UNKNOWN"
+                or gpu(unknown, "UNKNOWN") != "UNKNOWN"
+                or gpu({"hardware": {"gpu": "RTX 5070"}}, scope) != "RTX 5070"
+                or unknown["hardware"]["gpu"] != "UNKNOWN"):
+            failures.append("selftest: explicit registry GPU fallback did not preserve evidence precedence")
+
         if failures:
             print(json.dumps({"pass": False, "failures": failures}, indent=2))
             return 1
@@ -1721,6 +1735,7 @@ def selftest() -> int:
             "narrative attached structured evidence retains deployment identity and enforces scientific acceptance",
             "a newly projected central event automatically generates attributed findings, charts and configuration",
             "generated events preserve marked report geometry and visible deployment limitations",
+            "explicit registry GPU fallback only replaces UNKNOWN presentation and preserves frozen export",
         ]}, indent=2))
         return 0
 

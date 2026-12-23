@@ -125,6 +125,14 @@ def _gpu_short(text: Any) -> str:
     return re.sub(r"\s{2,}", " ", s)
 
 
+def presentation_gpu(export, scope):
+    gpu = (export.get("hardware") or {}).get("gpu")
+    if isinstance(gpu, str) and gpu.strip().casefold() == "unknown" and \
+            isinstance(scope, str) and len(set(_RECORDED_GPU_RE.findall(scope))) == 1:
+        return scope
+    return gpu or scope
+
+
 def event_gpu_labels(entry, export):
     """Name what the event says, not what a sibling deployment used."""
     gpu = (export.get("hardware") or {}).get("gpu")
@@ -167,8 +175,7 @@ def profile_short_labels(entries: list[dict[str, Any]],
         entry, export = pair
         artifact = export.get("artifact") or {}
         runtime = export.get("runtime") or {}
-        hardware = export.get("hardware") or {}
-        gpu = hardware.get("gpu") or entry.get("hardware") or ""
+        gpu = presentation_gpu(export, entry.get("hardware")) or ""
         parts = [
             _precision_short(artifact.get("precision")) or entry.get("profile_name") or pid,
             _runtime_short(*_runtime_values(runtime, (profiles or {}).get(pid)))
@@ -922,7 +929,6 @@ def profile_condition(export, profile_id):
 def event_conditions(entry, export, profile, fallback):
     """Summarize only this event and its own registry profile."""
     artifact = export.get("artifact") or {}
-    hardware = export.get("hardware") or {}
     runtime = export.get("runtime") or {}
     condition = profile_condition(export, entry["profile_id"])
     condition_runtime = condition.get("runtime") or {}
@@ -938,7 +944,7 @@ def event_conditions(entry, export, profile, fallback):
         reasoning_text = "Non-thinking (recorded)"
     return " · ".join(filter(None, (
         _precision_short(artifact.get("precision")) or _precision_short(profile.get("artifact_precision")),
-        _gpu_short(hardware.get("gpu") or entry.get("hardware") or profile.get("hardware_scope")),
+        _gpu_short(presentation_gpu(export, entry.get("hardware") or profile.get("hardware_scope"))),
         rt, reasoning_text,
     ))) or fallback
 
@@ -1118,7 +1124,7 @@ def section_results(export, entry, fmt, opening_chart):
         anchor = next_measurement if (section.get("performance_observations") or
                                       section.get("performance_summary")) else ""
         if not pid or pid == entry["profile_id"]:
-            gpu = (export.get("hardware") or {}).get("gpu") or entry.get("hardware")
+            gpu = presentation_gpu(export, entry.get("hardware"))
             scope = f'{entry["event_date"]} · {_gpu_short(gpu) or "GPU not recorded"}'
         else:
             scope = f'{entry["event_date"]} · Profile {pid}; see tested configurations'
@@ -1256,7 +1262,7 @@ def event_results(entry, export, narrative_body, fmt, opening_chart, model_produ
     perf = export.get("performance") or {}
     ctx = export.get("context") or {}
     context_graphs, plotted = context_charts(perf)
-    gpu = (export.get("hardware") or {}).get("gpu") or entry.get("hardware")
+    gpu = presentation_gpu(export, entry.get("hardware"))
     context_graphs = _caption_scope(context_graphs,
                                     f'{entry["event_date"]} · {_gpu_short(gpu) or "GPU not recorded"}')
     if context_graphs and perf.get("surface_note"):
@@ -1413,7 +1419,12 @@ def event_results(entry, export, narrative_body, fmt, opening_chart, model_produ
     if hardware.get("machine") or hardware.get("gpu"):
         gpu = fmt(hardware.get("gpu"))
         machine = hardware.get("machine")
-        detail.append(f'| Hardware | {f"{machine} ({gpu})" if machine else gpu} |')
+        display_gpu = presentation_gpu(export, entry.get("hardware"))
+        if display_gpu and display_gpu != hardware.get("gpu") and gpu.casefold() == "unknown":
+            detail.append(f'| Hardware (event registry) | {display_gpu} |')
+            detail.append(f'| GPU (frozen export) | {gpu} |')
+        else:
+            detail.append(f'| Hardware | {f"{machine} ({gpu})" if machine else gpu} |')
     if runtime.get("notes"):
         detail.append(f'| Runtime notes | {runtime["notes"]} |')
     if hardware.get("notes"):
@@ -1747,8 +1758,13 @@ def render_findings_first_page(*, model, entries, entries_sorted, profile_ids,
         if hardware.get("machine") or hardware.get("gpu"):
             gpu = fmt(hardware.get("gpu"))
             machine = hardware.get("machine")
-            body.append(f"- Hardware (as recorded): "
-                        f"{f'{machine} ({gpu})' if machine else gpu}.")
+            display_gpu = presentation_gpu(export, registry_profile.get("hardware_scope"))
+            if display_gpu and display_gpu != hardware.get("gpu") and gpu.casefold() == "unknown":
+                body.append(f"- Hardware (profile registry): {display_gpu}.")
+                body.append(f"- GPU (frozen export): {gpu}.")
+            else:
+                body.append(f"- Hardware (as recorded): "
+                            f"{f'{machine} ({gpu})' if machine else gpu}.")
         condition = profile_condition(export, pid)
         if condition:
             sampling = condition.get("sampling") or {}
@@ -1776,7 +1792,7 @@ def render_findings_first_page(*, model, entries, entries_sorted, profile_ids,
             rt_label += f" ({backend})"
         summary = " · ".join(filter(None, (
             artifacts.get(pid) or "Artifact not recorded", rt_label,
-            _gpu_short(hardware.get("gpu") or registry_profile.get("hardware_scope")),
+            _gpu_short(presentation_gpu(export, registry_profile.get("hardware_scope"))),
             f"{capacity:,}-token configured capacity" if type(capacity) is int else "",
             f"reasoning {reasoning}" if reasoning else "",
             f"{len(pevents)} event{'s' if len(pevents) != 1 else ''}",

@@ -6921,7 +6921,7 @@
       "profile_name": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)",
       "date": "2026-12-22",
       "publication_state": "published",
-      "catalog_gpu": "",
+      "catalog_gpu": "AI PRO R9700",
       "catalog_sections": [
         "Coding",
         "Model/Core"
@@ -6931,7 +6931,7 @@
       "evidence_maturity": "CURRENT_WELP",
       "shared_event_id": null,
       "related_model_ids": null,
-      "hardware": "UNKNOWN",
+      "hardware": "AMD Radeon AI PRO R9700 / HIP",
       "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
       "evidence_url": "https://github.com/WumboLabs/evaluations/blob/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/REPORT.md",
       "evidence_state": "published",

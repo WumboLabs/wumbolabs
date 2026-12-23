@@ -14,7 +14,7 @@ catalog_profile_id = "ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22"
 profile_count = 1
 event_count = 1
 latest_evidence_date = 2026-12-22
-opening_condition = "SQ-96 · UNKNOWN · Strata (HIP) · Reasoning off"
+opening_condition = "SQ-96 · AI PRO R9700 · Strata (HIP) · Reasoning off"
 +++
 
 <nav class="evaluation-jumps" aria-label="On this evaluation page">
@@ -52,7 +52,7 @@ Findings apply to the named deployment and evidence date.
 
 Performance: 2 of 2 workloads measured (not scored).
 
-<p class="evaluation-card-source"><a href="#ling-3-2-air-strata-r9700-ordinary-core-2026-12-22">2026-12-22 event</a> · SQ-96 · UNKNOWN · Strata (HIP) · Reasoning off</p>
+<p class="evaluation-card-source"><a href="#ling-3-2-air-strata-r9700-ordinary-core-2026-12-22">2026-12-22 event</a> · SQ-96 · AI PRO R9700 · Strata (HIP) · Reasoning off</p>
 
 </article>
 
@@ -66,7 +66,7 @@ Performance: 2 of 2 workloads measured (not scored).
 <div class="evaluation-count-bar" aria-hidden="true"><span class="is-pass" style="flex-grow:3"></span></div>
 </div>
 
-<p class="evaluation-card-source"><a href="#ling-3-2-air-strata-r9700-ordinary-core-2026-12-22">2026-12-22 event</a> · SQ-96 · UNKNOWN · Strata (HIP) · Reasoning off</p>
+<p class="evaluation-card-source"><a href="#ling-3-2-air-strata-r9700-ordinary-core-2026-12-22">2026-12-22 event</a> · SQ-96 · AI PRO R9700 · Strata (HIP) · Reasoning off</p>
 
 </article>
 
@@ -74,7 +74,7 @@ Performance: 2 of 2 workloads measured (not scored).
 
 ## Performance {#evaluation-performance}
 
-**2026-12-22 · SQ-96 · UNKNOWN · Strata (HIP) · Reasoning off**
+**2026-12-22 · SQ-96 · AI PRO R9700 · Strata (HIP) · Reasoning off**
 
 <div class="evaluation-metrics">
 <div><p class="evaluation-metric-title">Generation throughput</p><dl>
@@ -101,7 +101,7 @@ Performance: 2 of 2 workloads measured (not scored).
 
 Configured 16,384-token tier-C NVMe-backed slot; eight Practical Context checkpoints passed up to 8,165 rendered tokens plus 4,096 reserve. Full-window usefulness and attempt-bound performance memory are not established.
 
-<p class="evaluation-card-source"><a href="#ling-3-2-air-strata-r9700-ordinary-core-2026-12-22">2026-12-22 event</a> · SQ-96 · UNKNOWN · Strata (HIP) · Reasoning off</p>
+<p class="evaluation-card-source"><a href="#ling-3-2-air-strata-r9700-ordinary-core-2026-12-22">2026-12-22 event</a> · SQ-96 · AI PRO R9700 · Strata (HIP) · Reasoning off</p>
 
 </article>
 
@@ -120,7 +120,7 @@ Open an event for its full results, test conditions and original evidence.
 <div class="evaluation-event-identity">
 <time datetime="2026-12-22">2026-12-22</time>
 <h3><a href="#ling-3-2-air-strata-r9700-ordinary-core-2026-12-22">Model/Core + Advanced Coding</a></h3>
-<p class="evaluation-condition">SQ-96 · UNKNOWN · Strata (HIP) · Reasoning off</p>
+<p class="evaluation-condition">SQ-96 · AI PRO R9700 · Strata (HIP) · Reasoning off</p>
 </div>
 <div class="evaluation-event-brief">
 <ul>
@@ -211,7 +211,7 @@ Full inventory: 61 recorded · 60 PASS, 1 FAIL.
 <p class="lab-chart-note">Streaming. Spans are observed minima and maxima, not uncertainty intervals. Each dot is an observation; vertical offsets only separate repeats.</p>
 <div class="lab-chart-grid">
 <figure class="lab-chart lab-repeat-chart">
-<figcaption><strong>Generation throughput</strong><span>Native timing · tok/s</span><span class="lab-chart-source">2026-12-22 · UNKNOWN</span></figcaption>
+<figcaption><strong>Generation throughput</strong><span>Native timing · tok/s</span><span class="lab-chart-source">2026-12-22 · AI PRO R9700</span></figcaption>
 <ul class="lab-repeat-list">
 <li><span class="lab-repeat-label">Short workload · 40 input tokens</span><span class="lab-repeat-value">26.9–90.4 tok/s · n=3</span><small>No prompt reuse recorded · 3 recorded repeats</small><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:26.900000000000%;--plot-width:63.500000000000%"></b><i style="--plot-x:26.900000000000%;--plot-y:25.000000000000%"></i><i style="--plot-x:85.200000000000%;--plot-y:50.000000000000%"></i><i style="--plot-x:90.400000000000%;--plot-y:75.000000000000%"></i></span></li>
 <li><span class="lab-repeat-label">Substantial workload · 3,701 input tokens</span><span class="lab-repeat-value">17.4 tok/s · n=1</span><small>No prompt reuse recorded · 1 recorded repeat</small><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><i style="--plot-x:17.400000000000%;--plot-y:50.000000000000%"></i></span></li>
@@ -220,7 +220,7 @@ Full inventory: 61 recorded · 60 PASS, 1 FAIL.
 <div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
 </figure>
 <figure class="lab-chart lab-repeat-chart">
-<figcaption><strong>Time to first token</strong><span>Recorded TTFT · s</span><span class="lab-chart-source">2026-12-22 · UNKNOWN</span></figcaption>
+<figcaption><strong>Time to first token</strong><span>Recorded TTFT · s</span><span class="lab-chart-source">2026-12-22 · AI PRO R9700</span></figcaption>
 <ul class="lab-repeat-list">
 <li><span class="lab-repeat-label">Short workload · 40 input tokens</span><span class="lab-repeat-value">0.1601–2.11 s · n=3</span><small>No prompt reuse recorded · 3 recorded repeats</small><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:0.800303385004%;--plot-width:9.749208605008%"></b><i style="--plot-x:10.549511990012%;--plot-y:25.000000000000%"></i><i style="--plot-x:0.898703524999%;--plot-y:50.000000000000%"></i><i style="--plot-x:0.800303385004%;--plot-y:75.000000000000%"></i></span></li>
 <li><span class="lab-repeat-label">Substantial workload · 3,701 input tokens</span><span class="lab-repeat-value">13.33 s · n=1</span><small>No prompt reuse recorded · 1 recorded repeat</small><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><i style="--plot-x:66.629675955010%;--plot-y:50.000000000000%"></i></span></li>
@@ -229,7 +229,7 @@ Full inventory: 61 recorded · 60 PASS, 1 FAIL.
 <div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span></div>
 </figure>
 <figure class="lab-chart lab-repeat-chart">
-<figcaption><strong>Prompt processing</strong><span>Native prefill · tok/s</span><span class="lab-chart-source">2026-12-22 · UNKNOWN</span></figcaption>
+<figcaption><strong>Prompt processing</strong><span>Native prefill · tok/s</span><span class="lab-chart-source">2026-12-22 · AI PRO R9700</span></figcaption>
 <ul class="lab-repeat-list">
 <li><span class="lab-repeat-label">Short workload · 40 input tokens</span><span class="lab-repeat-value">19–254 tok/s · n=3</span><small>No prompt reuse recorded · 3 recorded repeats</small><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:4.750000000000%;--plot-width:58.750000000000%"></b><i style="--plot-x:4.750000000000%;--plot-y:25.000000000000%"></i><i style="--plot-x:56.275000000000%;--plot-y:50.000000000000%"></i><i style="--plot-x:63.500000000000%;--plot-y:75.000000000000%"></i></span></li>
 <li><span class="lab-repeat-label">Substantial workload · 3,701 input tokens</span><span class="lab-repeat-value">277.9 tok/s · n=1</span><small>No prompt reuse recorded · 1 recorded repeat</small><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><i style="--plot-x:69.475000000000%;--plot-y:50.000000000000%"></i></span></li>
@@ -237,7 +237,7 @@ Full inventory: 61 recorded · 60 PASS, 1 FAIL.
 <div class="lab-plot-ticks" aria-hidden="true"><span>0</span><span>100</span><span>200</span><span>300</span><span>400</span></div>
 </figure>
 <figure class="lab-chart lab-repeat-chart">
-<figcaption><strong>Prompt processing</strong><span>Native uncached interval · tok/s</span><span class="lab-chart-source">2026-12-22 · UNKNOWN</span></figcaption>
+<figcaption><strong>Prompt processing</strong><span>Native uncached interval · tok/s</span><span class="lab-chart-source">2026-12-22 · AI PRO R9700</span></figcaption>
 <ul class="lab-repeat-list">
 <li><span class="lab-repeat-label">Substantial workload · 3,701 input tokens</span><span class="lab-repeat-value">267.2–268.6 tok/s · n=2</span><small>2,048 reused tokens · 2 recorded repeats</small><span class="lab-repeat-track" aria-hidden="true"><span class="lab-plot-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b style="--plot-x:66.800000000000%;--plot-width:0.350000000000%"></b><i style="--plot-x:66.800000000000%;--plot-y:33.333333333333%"></i><i style="--plot-x:67.150000000000%;--plot-y:66.666666666667%"></i></span></li>
 </ul>
@@ -331,7 +331,8 @@ Advancement: ADVANCE.
 |---|---|
 | Engine | Strata 0.2.33 |
 | Runtime backend | `HIP` |
-| Hardware | UNKNOWN |
+| Hardware (event registry) | AMD Radeon AI PRO R9700 / HIP |
+| GPU (frozen export) | UNKNOWN |
 
 #### Context profile
 
@@ -390,7 +391,7 @@ Expand a configuration to see its settings and related events.
 <div class="evaluation-configurations">
 
 <details class="lab-findings-configs">
-<summary>SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)<small>strata · SQ-96 · Strata (HIP) · UNKNOWN · 16,384-token configured capacity · reasoning OFF · 1 event</small></summary>
+<summary>SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)<small>strata · SQ-96 · Strata (HIP) · AI PRO R9700 · 16,384-token configured capacity · reasoning OFF · 1 event</small></summary>
 
 - Full profile name: SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K).
 - Profile identity: `ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22`.
@@ -400,7 +401,8 @@ Expand a configuration to see its settings and related events.
 - Artifact revision: d19a803a0d8edcc790151d26cad558a73b6dc556.
 - Artifact format: strata.
 - Runtime (as recorded): Strata 0.2.33.
-- Hardware (as recorded): UNKNOWN.
+- Hardware (profile registry): AMD Radeon AI PRO R9700 / HIP.
+- GPU (frozen export): UNKNOWN.
 - Sampling (as recorded): seed 42, temperature 0.0, top_p 0.95.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
