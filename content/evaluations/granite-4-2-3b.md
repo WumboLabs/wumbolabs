@@ -534,7 +534,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.2-3b/profiles/granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.2-3b/profiles/granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06/profile.json)
 
 Events on this configuration:
 
@@ -551,7 +551,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.2-3b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.2-3b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-06 Advanced Long Context + Model/Core</summary>

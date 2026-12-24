@@ -472,7 +472,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.1, seed 42, temperature 0.1, top_k 50, top_p 1.0.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28/profile.json)
 
 Events on this configuration:
 
@@ -489,7 +489,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm3-1.7b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm3-1.7b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-11-28 Model/Core + Advanced Coding</summary>

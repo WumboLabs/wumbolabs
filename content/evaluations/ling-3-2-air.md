@@ -2,7 +2,7 @@
 title = "Ling-3.2-Air SQ-96"
 description = "Tested configurations, results, and original evidence for Ling-3.2-Air SQ-96."
 template = "lab_model.html"
-weight = 1
+weight = 2
 
 [extra]
 kind = "model"
@@ -406,7 +406,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): seed 42, temperature 0.0, top_p 0.95.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.2-air/profiles/ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.2-air/profiles/ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22/profile.json)
 
 Events on this configuration:
 
@@ -422,7 +422,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.2-air)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.2-air)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-22 Model/Core + Advanced Coding</summary>

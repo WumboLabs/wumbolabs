@@ -216,7 +216,7 @@
       "RTX 5070": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05"
     },
     "inkling-2-mini": {
-      "AI PRO R9700": "inkling-2-mini-r9700-vulkan-batch14",
+      "AI PRO R9700": "inkling-2-mini-maya-r9700-association-2026-12-23",
       "RTX 5070": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06"
     },
     "granite-4.0-h-tiny": {
@@ -260,6 +260,208 @@
     }
   },
   "model_resources": {
+    "inkling-2-mini": [
+      {
+        "key": "reports",
+        "label": "Original reports",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/f0243e5fded3bf139e2c147158db30ecade38306/models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/REPORT.md",
+            "label": "Original report",
+            "event": "Inkling-2-Mini Maya-L NVFP4: corrected Maya HIP Core, Advanced Tool Use and Coding",
+            "date": "2026-12-23",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Maya-L NVFP4: locally corrected Project Maya v1.2.36 / R9700 HIP LOW"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md",
+            "label": "Original report",
+            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md",
+            "label": "Original report",
+            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md",
+            "label": "Original report",
+            "event": "LocalMaxxing speed benchmark",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifacts",
+        "links": [
+          {
+            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+            "label": "Thinking Machines Lab Inkling-2-Mini",
+            "event": "Inkling-2-Mini Maya-L NVFP4: corrected Maya HIP Core, Advanced Tool Use and Coding",
+            "date": "2026-12-23",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Maya-L NVFP4: locally corrected Project Maya v1.2.36 / R9700 HIP LOW"
+          },
+          {
+            "url": "https://huggingface.co/peasantsmith/Inkling-2-Mini-Maya-GGUF/tree/0943d7b43631a60fe5a6e6024155dfc545fc3730",
+            "label": "peasantsmith Maya-L NVFP4 GGUF conversion",
+            "event": "Inkling-2-Mini Maya-L NVFP4: corrected Maya HIP Core, Advanced Tool Use and Coding",
+            "date": "2026-12-23",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Maya-L NVFP4: locally corrected Project Maya v1.2.36 / R9700 HIP LOW"
+          },
+          {
+            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+            "label": "reviewed source `fcd43a4241eb71e9f56f5f4d4bb125438cc613d9`",
+            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af",
+            "label": "ggml-org GGUF `0bdc580634ceac4c4d921f452777bf44228de9af`",
+            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF/blob/f0da1097633dd7c2f5733e4077cff861be122245/Inkling-2-Mini-GSQ-RCO-Q2_K_XL.gguf",
+            "label": "ISTA-DASLab GSQ-RCO Q2_K_XL evaluated file",
+            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/f0243e5fded3bf139e2c147158db30ecade38306/models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Inkling-2-Mini Maya-L NVFP4: corrected Maya HIP Core, Advanced Tool Use and Coding",
+            "date": "2026-12-23",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Maya-L NVFP4: locally corrected Project Maya v1.2.36 / R9700 HIP LOW"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
+          }
+        ]
+      },
+      {
+        "key": "localmaxxing",
+        "label": "LocalMaxxing",
+        "links": [
+          {
+            "url": "https://www.localmaxxing.com/en/models/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF?run=cmxcbo0zu00nbqm01wxj0k75s",
+            "label": "Verified run",
+            "event": "LocalMaxxing speed benchmark",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citations",
+        "links": [
+          {
+            "url": "#inkling-2-mini-maya-r9700-association-2026-12-23-citation",
+            "label": "Cite this event",
+            "event": "Inkling-2-Mini Maya-L NVFP4: corrected Maya HIP Core, Advanced Tool Use and Coding",
+            "date": "2026-12-23",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Maya-L NVFP4: locally corrected Project Maya v1.2.36 / R9700 HIP LOW"
+          },
+          {
+            "url": "#inkling-2-mini-r9700-vulkan-batch14-citation",
+            "label": "Cite this event",
+            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+            "date": "2026-12-15",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "#inkling-2-mini-q2-rtx5070-cuda-2026-12-06-citation",
+            "label": "Cite this event",
+            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
+          },
+          {
+            "url": "#inkling-2-mini-localmaxxing-2026-12-06-citation",
+            "label": "Cite this event",
+            "event": "LocalMaxxing speed benchmark",
+            "date": "2026-12-06",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
+          }
+        ]
+      }
+    ],
     "ling-3.2-air": [
       {
         "key": "reports",
@@ -1148,158 +1350,6 @@
               "RTX 5070"
             ],
             "configuration": "llama.cpp Q8_0 GGUF"
-          }
-        ]
-      }
-    ],
-    "inkling-2-mini": [
-      {
-        "key": "reports",
-        "label": "Original reports",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md",
-            "label": "Original report",
-            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
-            "date": "2026-12-15",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md",
-            "label": "Original report",
-            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md",
-            "label": "Original report",
-            "event": "LocalMaxxing speed benchmark",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
-          }
-        ]
-      },
-      {
-        "key": "artifacts",
-        "label": "Model artifacts",
-        "links": [
-          {
-            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
-            "label": "reviewed source `fcd43a4241eb71e9f56f5f4d4bb125438cc613d9`",
-            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
-            "date": "2026-12-15",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
-          },
-          {
-            "url": "https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af",
-            "label": "ggml-org GGUF `0bdc580634ceac4c4d921f452777bf44228de9af`",
-            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
-            "date": "2026-12-15",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
-          },
-          {
-            "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF/blob/f0da1097633dd7c2f5733e4077cff861be122245/Inkling-2-Mini-GSQ-RCO-Q2_K_XL.gguf",
-            "label": "ISTA-DASLab GSQ-RCO Q2_K_XL evaluated file",
-            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
-          }
-        ]
-      },
-      {
-        "key": "data",
-        "label": "Source data",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
-            "date": "2026-12-15",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
-          },
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
-          }
-        ]
-      },
-      {
-        "key": "localmaxxing",
-        "label": "LocalMaxxing",
-        "links": [
-          {
-            "url": "https://www.localmaxxing.com/en/models/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF?run=cmxcbo0zu00nbqm01wxj0k75s",
-            "label": "Verified run",
-            "event": "LocalMaxxing speed benchmark",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
-          }
-        ]
-      },
-      {
-        "key": "citations",
-        "label": "Citations",
-        "links": [
-          {
-            "url": "#inkling-2-mini-r9700-vulkan-batch14-citation",
-            "label": "Cite this event",
-            "event": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
-            "date": "2026-12-15",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
-          },
-          {
-            "url": "#inkling-2-mini-q2-rtx5070-cuda-2026-12-06-citation",
-            "label": "Cite this event",
-            "event": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9"
-          },
-          {
-            "url": "#inkling-2-mini-localmaxxing-2026-12-06-citation",
-            "label": "Cite this event",
-            "event": "LocalMaxxing speed benchmark",
-            "date": "2026-12-06",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
           }
         ]
       }
@@ -6903,11 +6953,62 @@
     ]
   },
   "recent_evaluations": [
+    "inkling-2-mini-maya-r9700-association-2026-12-23",
     "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
-    "nemochonk-nano-r9700-vulkan-ordinary",
-    "cascade-3-30b-a3b-r9700-vulkan-ordinary"
+    "nemochonk-nano-r9700-vulkan-ordinary"
   ],
   "events": [
+    {
+      "event_id": "inkling-2-mini-maya-r9700-association-2026-12-23",
+      "slug": "eval-inkling-2-mini-maya-r9700-association-2026-12-23",
+      "model_id": "inkling-2-mini",
+      "model": "Thinking Machines Lab Inkling 2 Mini",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Inkling-2-Mini Maya-L NVFP4: corrected Maya HIP Core, Advanced Tool Use and Coding",
+      "profile_id": "inkling-2-mini-maya-hip-on-2026-12-23",
+      "profile_name": "Maya-L NVFP4: locally corrected Project Maya v1.2.36 / R9700 HIP LOW",
+      "date": "2026-12-23",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core",
+        "Tool Use"
+      ],
+      "event_date": "2026-12-23",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/f0243e5fded3bf139e2c147158db30ecade38306/models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/inkling-2-mini/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-23",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/f0243e5fded3bf139e2c147158db30ecade38306/models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+          "label": "Thinking Machines Lab Inkling-2-Mini"
+        },
+        {
+          "url": "https://huggingface.co/peasantsmith/Inkling-2-Mini-Maya-GGUF/tree/0943d7b43631a60fe5a6e6024155dfc545fc3730",
+          "label": "peasantsmith Maya-L NVFP4 GGUF conversion"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
       "slug": "eval-ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",

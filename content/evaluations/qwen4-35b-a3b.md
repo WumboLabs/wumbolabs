@@ -1059,7 +1059,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03/profile.json)
 
 Events on this configuration:
 
@@ -1083,7 +1083,7 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 32,768 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04/profile.json)
 
 Events on this configuration:
 
@@ -1106,7 +1106,7 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 32,768 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05/profile.json)
 
 Events on this configuration:
 
@@ -1122,7 +1122,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-05 Model/Core + Advanced Coding</summary>

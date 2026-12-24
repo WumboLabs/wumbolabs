@@ -2,6 +2,16 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-inkling-2-mini-maya-r9700-association-2026-12-23": {
+      "file": "data/generated/evaluations-exports/inkling-2-mini-maya-r9700-association-2026-12-23.json",
+      "sha256": "b10be4ae2d1e04f12fdf34f30d9ad60d29311a3560a797b2fccffa73972e2970",
+      "repo": "WumboLabs/evaluations",
+      "ref": "f0243e5fded3bf139e2c147158db30ecade38306",
+      "path": "models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/website-publication.json",
+      "resolved_commit": "f0243e5fded3bf139e2c147158db30ecade38306",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/f0243e5fded3bf139e2c147158db30ecade38306/models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-ling-3-2-air-strata-r9700-ordinary-core-2026-12-22": {
       "file": "data/generated/evaluations-exports/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22.json",
       "sha256": "db9846e8e7278b97c7d6f2ebd59fd67222d3f975c9dda824173f380c4e2d6109",
@@ -985,6 +995,10 @@
       "campaign": "granite-4.2-8b-rtx5070-welp-context-outcome-completion-2026-09-24"
     },
     {
+      "slug": "eval-inkling-2-mini-maya-r9700-association-2026-12-23",
+      "campaign": "inkling-2-mini-maya-r9700-association-2026-12-23"
+    },
+    {
       "slug": "eval-inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
       "campaign": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06"
     },
@@ -1267,5 +1281,5 @@
   ],
   "pending_public_evidence": [],
   "models": 74,
-  "model_events": 146
+  "model_events": 147
 }

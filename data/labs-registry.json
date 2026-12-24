@@ -3,9 +3,9 @@
   "generated_by": "scripts/evaluations_source.py — do not hand-edit",
   "source_pin": {
     "repo": "WumboLabs/evaluations",
-    "commit": "c0ee1a64e028a7834a58d57ca1c2c8937689ca0a",
+    "commit": "e651e8b11d75bf75c8e9d86004602786117b233f",
     "path": "registry.json",
-    "sha256": "6c9edd9cfdd49921f2ba4ca1ed1d380a38da0fc7ebe90983e9cd3d93864cbf8b"
+    "sha256": "d0b05238e6646d95c22f62fefe31e1f1f85c0484533e6e64131792cf6d9c8116"
   },
   "description": "Deterministic derivative of the canonical WumboLabs/evaluations registry; edit that source, not this file.",
   "models": [
@@ -2386,6 +2386,30 @@
     }
   ],
   "profiles": [
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "inkling-2-mini",
+      "model_display_name": "Thinking Machines Lab Inkling 2 Mini",
+      "profile_id": "inkling-2-mini-maya-hip-on-2026-12-23",
+      "profile_display_name": "Maya-L NVFP4: locally corrected Project Maya v1.2.36 / R9700 HIP LOW",
+      "runtime_family": "Project Maya (HIP; local native frontend correction)",
+      "runtime_version": "v1.2.36 ef39d3636de6906bc87d37eaa21714412b3fb27d; qualified patch SHA-256 50d8bc25b9ea41ca9495dadbfe82792960d5d9a732498dfcd996fa2d6afff611",
+      "artifact": "peasantsmith/Inkling-2-Mini-Maya-GGUF; revision 0943d7b43631a60fe5a6e6024155dfc545fc3730; 17,629,759,680 bytes; SHA-256 1945d7b212601f429ef9dc4f6b8208062f3b9f22a1ebbdc1665373f412ebf54a",
+      "artifact_precision": "Maya-L NVFP4",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / HIP",
+      "deployment_topology": "gfx1201 HIP / ROCm 10.1.0, resident, one slot, F16 KV, explicit native LOW, greedy, seed 42. 16,384 physical / 16,376 usable positions; full occupancy not demonstrated. Local frontend fixes native same-function result association; original engine, tokenizer template and weights unchanged.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/inkling-2-mini/profiles/inkling-2-mini-maya-hip-on-2026-12-23",
+      "event_ids": [
+        "inkling-2-mini-maya-r9700-association-2026-12-23"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-23",
+        "note": "Frozen profile 786313d47c5d1c29041baeaf6e58aea7b886214dc7a838ec978f2a223090e391; WELP Stable v1.9.2 d2c4247053770faf2dd56bc25a3ebd55261f8645."
+      }
+    },
     {
       "schema": "wumbolabs-eval-profile/2",
       "model_id": "qwen4-35b-a3b",
@@ -5102,6 +5126,66 @@
   ],
   "records": [
     {
+      "slug": "eval-inkling-2-mini-maya-r9700-association-2026-12-23",
+      "event_id": "inkling-2-mini-maya-r9700-association-2026-12-23",
+      "event_type": "welp-recharacterization",
+      "event_title": "Inkling-2-Mini Maya-L NVFP4: corrected Maya HIP Core, Advanced Tool Use and Coding",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-23",
+      "record_date": "2026-12-23",
+      "model_id": "inkling-2-mini",
+      "profile_id": "inkling-2-mini-maya-hip-on-2026-12-23",
+      "profile_name": "Maya-L NVFP4: locally corrected Project Maya v1.2.36 / R9700 HIP LOW",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / HIP",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Core: 58 PASS / 1 FAIL, both performance workloads complete. Advanced Tool Use and Advanced Coding: 3 PASS / 0 FAIL each. Independent replay 67/67.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-23",
+        "campaign": "inkling-2-mini-maya-r9700-association-2026-12-23",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "b5b159151d64b26d4a91064ae9c1299228324569dfbcdf94a2eecd0b16696287",
+        "note": "Exact corrected deployment, manifest-bound owner acceptance of Core, Advanced Tool Use and Advanced Coding."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "f0243e5fded3bf139e2c147158db30ecade38306",
+        "path": "models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/f0243e5fded3bf139e2c147158db30ecade38306/models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/REPORT.md"
+      },
+      "source": {
+        "kind": "repository-cache",
+        "repo": "WumboLabs/evaluations",
+        "ref": "f0243e5fded3bf139e2c147158db30ecade38306",
+        "path": "models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/website-publication.json",
+        "sha256": "b10be4ae2d1e04f12fdf34f30d9ad60d29311a3560a797b2fccffa73972e2970",
+        "file": "data/generated/evaluations-exports/inkling-2-mini-maya-r9700-association-2026-12-23.json"
+      },
+      "body_source": {
+        "path": "models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/REPORT.md",
+        "sha256": "b5b159151d64b26d4a91064ae9c1299228324569dfbcdf94a2eecd0b16696287",
+        "commit": "f0243e5fded3bf139e2c147158db30ecade38306"
+      },
+      "profile_metadata_urls": {
+        "inkling-2-mini-maya-hip-on-2026-12-23": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/inkling-2-mini/profiles/inkling-2-mini-maya-hip-on-2026-12-23/profile.json"
+      },
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/inkling-2-mini",
+      "event_body": "labs-events/inkling-2-mini-maya-r9700-association-2026-12-23.md"
+    },
+    {
       "slug": "eval-ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
       "event_id": "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
       "event_type": "welp-recharacterization",
@@ -5156,9 +5240,9 @@
         "commit": "294c99229b02d120de368bc31780c815c6e12434"
       },
       "profile_metadata_urls": {
-        "ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.2-air/profiles/ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22/profile.json"
+        "ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.2-air/profiles/ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.2-air",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.2-air",
       "event_body": "labs-events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22.md"
     },
     {
@@ -5216,9 +5300,9 @@
         "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d"
       },
       "profile_metadata_urls": {
-        "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05/profile.json"
+        "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b",
       "event_body": "labs-events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05.md"
     },
     {
@@ -5275,9 +5359,9 @@
         "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d"
       },
       "profile_metadata_urls": {
-        "qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04/profile.json"
+        "qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b",
       "event_body": "labs-events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04.md"
     },
     {
@@ -5335,9 +5419,9 @@
         "commit": "e6bf68a4e863add99dcce782c21d0a95fa66101b"
       },
       "profile_metadata_urls": {
-        "nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemochonk-nano-95b-a7b-preview/profiles/nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20/profile.json"
+        "nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemochonk-nano-95b-a7b-preview/profiles/nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemochonk-nano-95b-a7b-preview",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemochonk-nano-95b-a7b-preview",
       "event_body": "labs-events/nemochonk-nano-r9700-vulkan-ordinary.md"
     },
     {
@@ -5395,9 +5479,9 @@
         "commit": "dc30d5c379bf606b7fd4cb479fee4a32f7951d4d"
       },
       "profile_metadata_urls": {
-        "nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-labs-cascade-3-30b-a3b/profiles/nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19/profile.json"
+        "nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-labs-cascade-3-30b-a3b/profiles/nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-labs-cascade-3-30b-a3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-labs-cascade-3-30b-a3b",
       "event_body": "labs-events/cascade-3-30b-a3b-r9700-vulkan-ordinary.md"
     },
     {
@@ -5455,9 +5539,9 @@
         "commit": "bc110302c25369ba2882ffed40390ed921e6d535"
       },
       "profile_metadata_urls": {
-        "muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/muse-glimmer-1.5-30b/profiles/muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19/profile.json"
+        "muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/muse-glimmer-1.5-30b/profiles/muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/muse-glimmer-1.5-30b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/muse-glimmer-1.5-30b",
       "event_body": "labs-events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary.md"
     },
     {
@@ -5523,9 +5607,9 @@
         "commit": "ed31b676318b95e69e05a225f136a056fc4e0bbe"
       },
       "profile_metadata_urls": {
-        "qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-4b/profiles/qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16/profile.json"
+        "qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-4b/profiles/qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-4b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-4b",
       "event_body": "labs-events/qwen3-5-4b-rtx5070-cuda-batch15.md"
     },
     {
@@ -5582,9 +5666,9 @@
         "commit": "5841d22c0ba0fbed218afe67a4ae7fcfd839fca9"
       },
       "profile_metadata_urls": {
-        "nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nanbeige4.3-3b/profiles/nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16/profile.json"
+        "nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nanbeige4.3-3b/profiles/nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nanbeige4.3-3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nanbeige4.3-3b",
       "event_body": "labs-events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16.md"
     },
     {
@@ -5650,9 +5734,9 @@
         "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
       },
       "profile_metadata_urls": {
-        "qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b/profiles/qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15/profile.json"
+        "qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b/profiles/qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b",
       "event_body": "labs-events/qwen3-5-9b-r9700-vulkan-batch14.md"
     },
     {
@@ -5710,9 +5794,9 @@
         "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
       },
       "profile_metadata_urls": {
-        "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-8b/profiles/qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15/profile.json"
+        "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-8b/profiles/qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-8b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-8b",
       "event_body": "labs-events/qwen3-8b-rtx5070-cuda-batch14.md"
     },
     {
@@ -5769,9 +5853,9 @@
         "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
       },
       "profile_metadata_urls": {
-        "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/inkling-2-mini/profiles/inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15/profile.json"
+        "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/inkling-2-mini/profiles/inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/inkling-2-mini",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/inkling-2-mini",
       "event_body": "labs-events/inkling-2-mini-r9700-vulkan-batch14.md"
     },
     {
@@ -5828,9 +5912,9 @@
         "commit": "ac532f8df894649766645f98877f90a0bad23ede"
       },
       "profile_metadata_urls": {
-        "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ministral-3-8b-instruct-2512/profiles/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14/profile.json"
+        "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ministral-3-8b-instruct-2512/profiles/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ministral-3-8b-instruct-2512",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ministral-3-8b-instruct-2512",
       "event_body": "labs-events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13.md"
     },
     {
@@ -5888,9 +5972,9 @@
         "commit": "375a72fabe2997254d27fa2538aabb5be475e2f6"
       },
       "profile_metadata_urls": {
-        "granite-4.0-h-small-r9700-vulkan-batch13-not-configurable-2026-12-15": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.0-h-small/profiles/granite-4.0-h-small-r9700-vulkan-batch13-not-configurable-2026-12-15/profile.json"
+        "granite-4.0-h-small-r9700-vulkan-batch13-not-configurable-2026-12-15": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.0-h-small/profiles/granite-4.0-h-small-r9700-vulkan-batch13-not-configurable-2026-12-15/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.0-h-small",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.0-h-small",
       "event_body": "labs-events/granite-4-0-h-small-r9700-vulkan-batch13.md"
     },
     {
@@ -5948,9 +6032,9 @@
         "commit": "375a72fabe2997254d27fa2538aabb5be475e2f6"
       },
       "profile_metadata_urls": {
-        "gpt-oss-20b-r9700-vulkan-batch13-on-2026-12-14": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gpt-oss-20b/profiles/gpt-oss-20b-r9700-vulkan-batch13-on-2026-12-14/profile.json"
+        "gpt-oss-20b-r9700-vulkan-batch13-on-2026-12-14": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gpt-oss-20b/profiles/gpt-oss-20b-r9700-vulkan-batch13-on-2026-12-14/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gpt-oss-20b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gpt-oss-20b",
       "event_body": "labs-events/gpt-oss-20b-r9700-vulkan-batch13.md"
     },
     {
@@ -6007,9 +6091,9 @@
         "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
       },
       "profile_metadata_urls": {
-        "qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-4b/profiles/qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14/profile.json"
+        "qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-4b/profiles/qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-4b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-4b",
       "event_body": "labs-events/qwen3-4b-rtx5070-cuda-batch12-cont.md"
     },
     {
@@ -6067,9 +6151,9 @@
         "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
       },
       "profile_metadata_urls": {
-        "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/sage-evolve-35b/profiles/sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13/profile.json"
+        "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/sage-evolve-35b/profiles/sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/sage-evolve-35b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/sage-evolve-35b",
       "event_body": "labs-events/sage-evolve-35b-r9700-vulkan-batch12.md"
     },
     {
@@ -6127,9 +6211,9 @@
         "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
       },
       "profile_metadata_urls": {
-        "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/flint/profiles/flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13/profile.json"
+        "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/flint/profiles/flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/flint",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/flint",
       "event_body": "labs-events/flint-r9700-vulkan-batch12-retry.md"
     },
     {
@@ -6187,9 +6271,9 @@
         "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
       },
       "profile_metadata_urls": {
-        "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.2-3b/profiles/granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06/profile.json"
+        "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.2-3b/profiles/granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.2-3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.2-3b",
       "event_body": "labs-events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06.md"
     },
     {
@@ -6234,9 +6318,9 @@
         "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
       },
       "profile_metadata_urls": {
-        "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.2-3b/profiles/granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06/profile.json"
+        "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.2-3b/profiles/granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.2-3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.2-3b",
       "event_body": "labs-events/granite-4-2-3b-localmaxxing-2026-12-06.md"
     },
     {
@@ -6294,9 +6378,9 @@
         "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
       },
       "profile_metadata_urls": {
-        "openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/openfrognano-4b/profiles/openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06/profile.json"
+        "openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/openfrognano-4b/profiles/openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/openfrognano-4b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/openfrognano-4b",
       "event_body": "labs-events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06.md"
     },
     {
@@ -6341,9 +6425,9 @@
         "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
       },
       "profile_metadata_urls": {
-        "openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/openfrognano-4b/profiles/openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06/profile.json"
+        "openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/openfrognano-4b/profiles/openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/openfrognano-4b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/openfrognano-4b",
       "event_body": "labs-events/openfrognano-4b-localmaxxing-2026-12-06.md"
     },
     {
@@ -6401,9 +6485,9 @@
         "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
       },
       "profile_metadata_urls": {
-        "gemma-4-e2b-it-rtx5070-cuda-batch10-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-e2b-it/profiles/gemma-4-e2b-it-rtx5070-cuda-batch10-on-2026-12-06/profile.json"
+        "gemma-4-e2b-it-rtx5070-cuda-batch10-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-e2b-it/profiles/gemma-4-e2b-it-rtx5070-cuda-batch10-on-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-e2b-it",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-e2b-it",
       "event_body": "labs-events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06.md"
     },
     {
@@ -6460,9 +6544,9 @@
         "commit": "514b4665dc8ae57b9b7d95c1fd8f08072bd34a64"
       },
       "profile_metadata_urls": {
-        "lfm2.5-230m-rtx5070-cuda-logdrain-replacement-not-configurable-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-230m/profiles/lfm2.5-230m-rtx5070-cuda-logdrain-replacement-not-configurable-2026-12-06/profile.json"
+        "lfm2.5-230m-rtx5070-cuda-logdrain-replacement-not-configurable-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-230m/profiles/lfm2.5-230m-rtx5070-cuda-logdrain-replacement-not-configurable-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-230m",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-230m",
       "event_body": "labs-events/lfm25-230m-rtx5070-cuda-logdrain-replacement.md"
     },
     {
@@ -6507,9 +6591,9 @@
         "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
       },
       "profile_metadata_urls": {
-        "lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-230m/profiles/lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06/profile.json"
+        "lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-230m/profiles/lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-230m",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-230m",
       "event_body": "labs-events/lfm2-5-230m-localmaxxing-2026-12-06.md"
     },
     {
@@ -6567,9 +6651,9 @@
         "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
       },
       "profile_metadata_urls": {
-        "minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/minicpm5-15b-a2.5b/profiles/minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
+        "minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/minicpm5-15b-a2.5b/profiles/minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/minicpm5-15b-a2.5b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/minicpm5-15b-a2.5b",
       "event_body": "labs-events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05.md"
     },
     {
@@ -6614,9 +6698,9 @@
         "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
       },
       "profile_metadata_urls": {
-        "minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/minicpm5-15b-a2.5b/profiles/minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
+        "minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/minicpm5-15b-a2.5b/profiles/minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/minicpm5-15b-a2.5b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/minicpm5-15b-a2.5b",
       "event_body": "labs-events/minicpm5-15b-a2-5b-localmaxxing-2026-12-05.md"
     },
     {
@@ -6674,9 +6758,9 @@
         "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
       },
       "profile_metadata_urls": {
-        "nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nvidia-nemotron-3.5-bolt-e2b/profiles/nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
+        "nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nvidia-nemotron-3.5-bolt-e2b/profiles/nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nvidia-nemotron-3.5-bolt-e2b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nvidia-nemotron-3.5-bolt-e2b",
       "event_body": "labs-events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05.md"
     },
     {
@@ -6721,9 +6805,9 @@
         "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
       },
       "profile_metadata_urls": {
-        "nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nvidia-nemotron-3.5-bolt-e2b/profiles/nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
+        "nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nvidia-nemotron-3.5-bolt-e2b/profiles/nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nvidia-nemotron-3.5-bolt-e2b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nvidia-nemotron-3.5-bolt-e2b",
       "event_body": "labs-events/nemotron-3-5-bolt-e2b-localmaxxing-2026-12-05.md"
     },
     {
@@ -6781,9 +6865,9 @@
         "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
       },
       "profile_metadata_urls": {
-        "raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/raon-1-nano/profiles/raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
+        "raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/raon-1-nano/profiles/raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/raon-1-nano",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/raon-1-nano",
       "event_body": "labs-events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05.md"
     },
     {
@@ -6828,9 +6912,9 @@
         "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
       },
       "profile_metadata_urls": {
-        "raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/raon-1-nano/profiles/raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
+        "raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/raon-1-nano/profiles/raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/raon-1-nano",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/raon-1-nano",
       "event_body": "labs-events/raon-1-nano-localmaxxing-2026-12-05.md"
     },
     {
@@ -6888,9 +6972,9 @@
         "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
       },
       "profile_metadata_urls": {
-        "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/dr-tulu2-4b/profiles/dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05/profile.json"
+        "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/dr-tulu2-4b/profiles/dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/dr-tulu2-4b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/dr-tulu2-4b",
       "event_body": "labs-events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05.md"
     },
     {
@@ -6935,9 +7019,9 @@
         "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
       },
       "profile_metadata_urls": {
-        "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/dr-tulu2-4b/profiles/dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05/profile.json"
+        "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/dr-tulu2-4b/profiles/dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/dr-tulu2-4b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/dr-tulu2-4b",
       "event_body": "labs-events/dr-tulu2-4b-localmaxxing-2026-12-05.md"
     },
     {
@@ -6994,9 +7078,9 @@
         "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
       },
       "profile_metadata_urls": {
-        "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/aion-1.0-instruct-2.3b/profiles/aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05/profile.json"
+        "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/aion-1.0-instruct-2.3b/profiles/aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/aion-1.0-instruct-2.3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/aion-1.0-instruct-2.3b",
       "event_body": "labs-events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05.md"
     },
     {
@@ -7041,9 +7125,9 @@
         "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
       },
       "profile_metadata_urls": {
-        "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/aion-1.0-instruct-2.3b/profiles/aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05/profile.json"
+        "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/aion-1.0-instruct-2.3b/profiles/aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/aion-1.0-instruct-2.3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/aion-1.0-instruct-2.3b",
       "event_body": "labs-events/aion-1-0-instruct-2-3b-localmaxxing-2026-12-05.md"
     },
     {
@@ -7101,9 +7185,9 @@
         "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
       },
       "profile_metadata_urls": {
-        "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/sensenova-loop-9b/profiles/sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05/profile.json"
+        "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/sensenova-loop-9b/profiles/sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/sensenova-loop-9b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/sensenova-loop-9b",
       "event_body": "labs-events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05.md"
     },
     {
@@ -7148,9 +7232,9 @@
         "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
       },
       "profile_metadata_urls": {
-        "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/sensenova-loop-9b/profiles/sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05/profile.json"
+        "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/sensenova-loop-9b/profiles/sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/sensenova-loop-9b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/sensenova-loop-9b",
       "event_body": "labs-events/sensenova-loop-9b-localmaxxing-2026-12-05.md"
     },
     {
@@ -7195,9 +7279,9 @@
         "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
       },
       "profile_metadata_urls": {
-        "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03/profile.json"
+        "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b",
       "event_body": "labs-events/qwen4-35b-a3b-localmaxxing-2026-12-04.md"
     },
     {
@@ -7242,9 +7326,9 @@
         "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
       },
       "profile_metadata_urls": {
-        "daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/daisyrose-27b/profiles/daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
+        "daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/daisyrose-27b/profiles/daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/daisyrose-27b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/daisyrose-27b",
       "event_body": "labs-events/daisyrose-27b-localmaxxing-2026-12-04.md"
     },
     {
@@ -7289,9 +7373,9 @@
         "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
       },
       "profile_metadata_urls": {
-        "ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ternary-bonsai-2.5-27b/profiles/ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
+        "ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ternary-bonsai-2.5-27b/profiles/ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ternary-bonsai-2.5-27b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ternary-bonsai-2.5-27b",
       "event_body": "labs-events/ternary-bonsai-2-5-27b-localmaxxing-2026-12-04.md"
     },
     {
@@ -7336,9 +7420,9 @@
         "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
       },
       "profile_metadata_urls": {
-        "arete-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/arete-27b/profiles/arete-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
+        "arete-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/arete-27b/profiles/arete-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/arete-27b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/arete-27b",
       "event_body": "labs-events/arete-27b-localmaxxing-2026-12-04.md"
     },
     {
@@ -7383,9 +7467,9 @@
         "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
       },
       "profile_metadata_urls": {
-        "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/flint-v1.1/profiles/flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03/profile.json"
+        "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/flint-v1.1/profiles/flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/flint-v1.1",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/flint-v1.1",
       "event_body": "labs-events/flint-v1-1-localmaxxing-2026-12-04.md"
     },
     {
@@ -7430,9 +7514,9 @@
         "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
       },
       "profile_metadata_urls": {
-        "glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/glm-4.7-flash/profiles/glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03/profile.json"
+        "glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/glm-4.7-flash/profiles/glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/glm-4.7-flash",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/glm-4.7-flash",
       "event_body": "labs-events/glm-4-7-flash-localmaxxing-2026-12-04.md"
     },
     {
@@ -7477,9 +7561,9 @@
         "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
       },
       "profile_metadata_urls": {
-        "nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-3.5-lightning-30b-a3b/profiles/nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03/profile.json"
+        "nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-3.5-lightning-30b-a3b/profiles/nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-3.5-lightning-30b-a3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-3.5-lightning-30b-a3b",
       "event_body": "labs-events/nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04.md"
     },
     {
@@ -7524,9 +7608,9 @@
         "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
       },
       "profile_metadata_urls": {
-        "spark-x2.6-4b-rtx5070-cuda-localmaxxing-2026-12-04": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/spark-x2.6-4b/profiles/spark-x2.6-4b-rtx5070-cuda-localmaxxing-2026-12-04/profile.json"
+        "spark-x2.6-4b-rtx5070-cuda-localmaxxing-2026-12-04": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/spark-x2.6-4b/profiles/spark-x2.6-4b-rtx5070-cuda-localmaxxing-2026-12-04/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/spark-x2.6-4b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/spark-x2.6-4b",
       "event_body": "labs-events/spark-x2-6-4b-localmaxxing-2026-12-04.md"
     },
     {
@@ -7571,9 +7655,9 @@
         "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
       },
       "profile_metadata_urls": {
-        "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2.1-12b-a2.5b-thinking/profiles/mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28/profile.json"
+        "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2.1-12b-a2.5b-thinking/profiles/mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2.1-12b-a2.5b-thinking",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2.1-12b-a2.5b-thinking",
       "event_body": "labs-events/mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04.md"
     },
     {
@@ -7618,9 +7702,9 @@
         "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
       },
       "profile_metadata_urls": {
-        "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28/profile.json"
+        "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm3-1.7b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm3-1.7b",
       "event_body": "labs-events/lfm3-1-7b-localmaxxing-2026-12-04.md"
     },
     {
@@ -7675,9 +7759,9 @@
         "file": "data/generated/evaluations-exports/ling-3-0-tiny-rtx5070-welp-reasoning-off-20260925.json"
       },
       "profile_metadata_urls": {
-        "ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.0-tiny/profiles/ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off/profile.json"
+        "ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.0-tiny/profiles/ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.0-tiny"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.0-tiny"
     },
     {
       "slug": "eval-ling-3-0-tiny-rtx5070-welp-reasoning-on-20260925",
@@ -7731,9 +7815,9 @@
         "file": "data/generated/evaluations-exports/ling-3-0-tiny-rtx5070-welp-reasoning-on-20260925.json"
       },
       "profile_metadata_urls": {
-        "ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.0-tiny/profiles/ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment/profile.json"
+        "ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.0-tiny/profiles/ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.0-tiny"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.0-tiny"
     },
     {
       "slug": "eval-ling-3-0-tiny-rtx5070-welp-characterization-20260924",
@@ -7787,9 +7871,9 @@
         "file": "data/generated/evaluations-exports/ling-3-0-tiny-rtx5070-welp-characterization-20260924.json"
       },
       "profile_metadata_urls": {
-        "ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.0-tiny/profiles/ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment/profile.json"
+        "ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.0-tiny/profiles/ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.0-tiny"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.0-tiny"
     },
     {
       "slug": "eval-granite-42-8b-rtx5070-welp-context-completion-20260924",
@@ -7867,9 +7951,9 @@
         "file": "data/generated/evaluations-exports/granite-42-8b-rtx5070-welp-context-completion-20260924.json"
       },
       "profile_metadata_urls": {
-        "granite-4.2-8b-q4-k-m-llamacpp-b10999-rtx5070-deployment": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.2-8b/profiles/granite-4.2-8b-q4-k-m-llamacpp-b10999-rtx5070-deployment/profile.json"
+        "granite-4.2-8b-q4-k-m-llamacpp-b10999-rtx5070-deployment": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.2-8b/profiles/granite-4.2-8b-q4-k-m-llamacpp-b10999-rtx5070-deployment/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.2-8b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.2-8b"
     },
     {
       "slug": "eval-lfm25-8b-a1b-rtx5070-welp-adjudication-20260924",
@@ -7928,9 +8012,9 @@
         "file": "data/generated/evaluations-exports/lfm25-8b-a1b-rtx5070-welp-adjudication-20260924.json"
       },
       "profile_metadata_urls": {
-        "lfm25-8b-a1b-q6-k-llamacpp-b10999-rtx5070-deployment": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-8b-a1b/profiles/lfm25-8b-a1b-q6-k-llamacpp-b10999-rtx5070-deployment/profile.json"
+        "lfm25-8b-a1b-q6-k-llamacpp-b10999-rtx5070-deployment": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-8b-a1b/profiles/lfm25-8b-a1b-q6-k-llamacpp-b10999-rtx5070-deployment/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-8b-a1b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-8b-a1b"
     },
     {
       "slug": "qwen3.8-27b",
@@ -7995,9 +8079,9 @@
         "commit": "e695e53837b8c5565ecb2d4779f6fc8886c9723e"
       },
       "profile_metadata_urls": {
-        "qwen38-27b-llamacpp-ud-q2-k-xl": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen38-27b/profiles/qwen38-27b-llamacpp-ud-q2-k-xl/profile.json"
+        "qwen38-27b-llamacpp-ud-q2-k-xl": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen38-27b/profiles/qwen38-27b-llamacpp-ud-q2-k-xl/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen38-27b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen38-27b",
       "event_body": "labs-events/initial-evaluation-2026-08-21.md"
     },
     {
@@ -8067,9 +8151,9 @@
         "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen38-27b/events/h1-canonical-promotion-2026-09-09/REPORT.md"
       },
       "profile_metadata_urls": {
-        "qwen38-27b-exl3-h1": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen38-27b/profiles/qwen38-27b-exl3-h1/profile.json"
+        "qwen38-27b-exl3-h1": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen38-27b/profiles/qwen38-27b-exl3-h1/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen38-27b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen38-27b"
     },
     {
       "slug": "qwen38-27b-context-envelope",
@@ -8136,9 +8220,9 @@
         "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen38-27b/events/context-envelope-completion-2026-09-12/REPORT.md"
       },
       "profile_metadata_urls": {
-        "qwen38-27b-exl3-h1": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen38-27b/profiles/qwen38-27b-exl3-h1/profile.json"
+        "qwen38-27b-exl3-h1": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen38-27b/profiles/qwen38-27b-exl3-h1/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen38-27b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen38-27b"
     },
     {
       "slug": "nemotron-3-nano-4b",
@@ -8192,9 +8276,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "nemotron-3-nano-4b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-3-nano-4b/profiles/nemotron-3-nano-4b-llamacpp-q4km/profile.json"
+        "nemotron-3-nano-4b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-3-nano-4b/profiles/nemotron-3-nano-4b-llamacpp-q4km/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-3-nano-4b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-3-nano-4b",
       "event_body": "labs-events/initial-evaluation-2026-08-25.md"
     },
     {
@@ -8263,9 +8347,9 @@
         "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/nemotron-3-nano-4b/events/welp-recharacterization-2026-09-11/REPORT.md"
       },
       "profile_metadata_urls": {
-        "nemotron-3-nano-4b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-3-nano-4b/profiles/nemotron-3-nano-4b-llamacpp-q4km/profile.json"
+        "nemotron-3-nano-4b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-3-nano-4b/profiles/nemotron-3-nano-4b-llamacpp-q4km/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-3-nano-4b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-3-nano-4b"
     },
     {
       "slug": "apodex-1.1-mini",
@@ -8319,9 +8403,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "apodex-1.1-mini-llamacpp-iq1m": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/apodex-1.1-mini/profiles/apodex-1.1-mini-llamacpp-iq1m/profile.json"
+        "apodex-1.1-mini-llamacpp-iq1m": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/apodex-1.1-mini/profiles/apodex-1.1-mini-llamacpp-iq1m/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/apodex-1.1-mini",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/apodex-1.1-mini",
       "event_body": "labs-events/initial-evaluation-2026-08-25-apodex.md"
     },
     {
@@ -8379,9 +8463,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "lfm2.5-1.2b-llamacpp-qad-q4-0": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-1.2b/profiles/lfm2.5-1.2b-llamacpp-qad-q4-0/profile.json"
+        "lfm2.5-1.2b-llamacpp-qad-q4-0": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-1.2b/profiles/lfm2.5-1.2b-llamacpp-qad-q4-0/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-1.2b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-1.2b",
       "event_body": "labs-events/initial-evaluation-2026-08-26-lfm12.md"
     },
     {
@@ -8439,9 +8523,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "lfm2.5-2.6b-llamacpp-qad-q4-0": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-2.6b/profiles/lfm2.5-2.6b-llamacpp-qad-q4-0/profile.json"
+        "lfm2.5-2.6b-llamacpp-qad-q4-0": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-2.6b/profiles/lfm2.5-2.6b-llamacpp-qad-q4-0/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-2.6b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-2.6b",
       "event_body": "labs-events/initial-evaluation-2026-08-26-lfm26.md"
     },
     {
@@ -8499,9 +8583,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "ornith-1.5-9b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ornith-1.5-9b/profiles/ornith-1.5-9b-llamacpp-q4km/profile.json"
+        "ornith-1.5-9b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ornith-1.5-9b/profiles/ornith-1.5-9b-llamacpp-q4km/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ornith-1.5-9b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ornith-1.5-9b",
       "event_body": "labs-events/initial-evaluation-2026-08-27.md"
     },
     {
@@ -8565,9 +8649,9 @@
         "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen35-4b/events/context-envelope-completion-2026-09-11-qwen35-4b/REPORT.md"
       },
       "profile_metadata_urls": {
-        "qwen35-4b-llamacpp-bf16": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-4b/profiles/qwen35-4b-llamacpp-bf16/profile.json"
+        "qwen35-4b-llamacpp-bf16": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-4b/profiles/qwen35-4b-llamacpp-bf16/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-4b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-4b"
     },
     {
       "slug": "qwen35-9b",
@@ -8630,9 +8714,9 @@
         "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen35-9b/events/context-envelope-completion-2026-09-11-qwen35-9b/REPORT.md"
       },
       "profile_metadata_urls": {
-        "qwen35-9b-llamacpp-q8": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b/profiles/qwen35-9b-llamacpp-q8/profile.json"
+        "qwen35-9b-llamacpp-q8": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b/profiles/qwen35-9b-llamacpp-q8/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b"
     },
     {
       "slug": "minicpm5-2b",
@@ -8697,9 +8781,9 @@
         "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/minicpm5-2b/events/initial-evaluation-2026-09-10-minicpm5/REPORT.md"
       },
       "profile_metadata_urls": {
-        "minicpm5-2b-vllm-bf16": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/minicpm5-2b/profiles/minicpm5-2b-vllm-bf16/profile.json"
+        "minicpm5-2b-vllm-bf16": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/minicpm5-2b/profiles/minicpm5-2b-vllm-bf16/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/minicpm5-2b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/minicpm5-2b"
     },
     {
       "slug": "gemma4-e4b",
@@ -8764,9 +8848,9 @@
         "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/gemma4-e4b/events/initial-evaluation-2026-09-10-gemma4/REPORT.md"
       },
       "profile_metadata_urls": {
-        "gemma4-e4b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma4-e4b/profiles/gemma4-e4b-llamacpp-qat-q4-0/profile.json"
+        "gemma4-e4b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma4-e4b/profiles/gemma4-e4b-llamacpp-qat-q4-0/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma4-e4b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma4-e4b"
     },
     {
       "slug": "gemma4-12b-practical-use-family-2026-06-21",
@@ -8841,9 +8925,9 @@
       "model_id": "gemma-4-12b",
       "profile_id": "gemma-4-12b-llamacpp-qat-q4-0",
       "profile_metadata_urls": {
-        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json"
+        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b",
       "event_body": "labs-events/gemma4-12b-practical-use-family-2026-06-21.md"
     },
     {
@@ -8898,9 +8982,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json"
+        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b",
       "event_body": "labs-events/gemma4-12b-core-agent-v016-2026-06-16.md"
     },
     {
@@ -8955,9 +9039,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json"
+        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b",
       "event_body": "labs-events/gemma4-12b-honesty-ladder-2026-06-21.md"
     },
     {
@@ -9037,9 +9121,9 @@
       "model_id": "gemma-4-12b",
       "profile_id": "gemma-4-12b-llamacpp-qat-q4-0",
       "profile_metadata_urls": {
-        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json"
+        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b",
       "event_body": "labs-events/gemma4-12b-practical-pool-v025-2026-07-04.md"
     },
     {
@@ -9098,12 +9182,12 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "gemma-4-12b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-q4km/profile.json",
-        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json",
-        "gemma-4-12b-llamacpp-ud-q5-k-xl": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-ud-q5-k-xl/profile.json",
-        "gemma-4-12b-llamacpp-ud-q6-k-xl": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-ud-q6-k-xl/profile.json"
+        "gemma-4-12b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-q4km/profile.json",
+        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json",
+        "gemma-4-12b-llamacpp-ud-q5-k-xl": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-ud-q5-k-xl/profile.json",
+        "gemma-4-12b-llamacpp-ud-q6-k-xl": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-ud-q6-k-xl/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b",
       "event_body": "labs-events/gemma4-12b-lmx-speed-2026-07-04.md"
     },
     {
@@ -9158,9 +9242,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "gemmable-4-12b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemmable-4-12b/profiles/gemmable-4-12b-llamacpp-q4km/profile.json"
+        "gemmable-4-12b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemmable-4-12b/profiles/gemmable-4-12b-llamacpp-q4km/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemmable-4-12b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemmable-4-12b",
       "event_body": "labs-events/gemmable-agent-backend-2026-06-21.md"
     },
     {
@@ -9214,9 +9298,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "gemmable-4-12b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemmable-4-12b/profiles/gemmable-4-12b-llamacpp-q4km/profile.json"
+        "gemmable-4-12b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemmable-4-12b/profiles/gemmable-4-12b-llamacpp-q4km/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemmable-4-12b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemmable-4-12b",
       "event_body": "labs-events/gemmable-lmx-speed-2026-07-04.md"
     },
     {
@@ -9270,9 +9354,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "grug-12b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/grug-12b/profiles/grug-12b-llamacpp-q4km/profile.json"
+        "grug-12b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/grug-12b/profiles/grug-12b-llamacpp-q4km/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/grug-12b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/grug-12b",
       "event_body": "labs-events/grug-honesty-smoke-2026-07-04.md"
     },
     {
@@ -9326,9 +9410,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "grug-12b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/grug-12b/profiles/grug-12b-llamacpp-q4km/profile.json"
+        "grug-12b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/grug-12b/profiles/grug-12b-llamacpp-q4km/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/grug-12b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/grug-12b",
       "event_body": "labs-events/grug-lmx-speed-2026-07-04.md"
     },
     {
@@ -9388,10 +9472,10 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "mellum2-12b-a2.5b-llamacpp-q4km-instruct": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-instruct/profile.json",
-        "mellum2-12b-a2.5b-llamacpp-q4km-thinking": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-thinking/profile.json"
+        "mellum2-12b-a2.5b-llamacpp-q4km-instruct": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-instruct/profile.json",
+        "mellum2-12b-a2.5b-llamacpp-q4km-thinking": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-thinking/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b",
       "event_body": "labs-events/mellum2-agent-backend-64k-2026-06-17.md"
     },
     {
@@ -9446,9 +9530,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "mellum2-12b-a2.5b-llamacpp-q4km-instruct": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-instruct/profile.json"
+        "mellum2-12b-a2.5b-llamacpp-q4km-instruct": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-instruct/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b",
       "event_body": "labs-events/mellum2-fake-tool-2026-06-17.md"
     },
     {
@@ -9502,9 +9586,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "mellum2-12b-a2.5b-llamacpp-q4km-instruct": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-instruct/profile.json"
+        "mellum2-12b-a2.5b-llamacpp-q4km-instruct": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-instruct/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b",
       "event_body": "labs-events/mellum2-lmx-speed-2026-07-04.md"
     },
     {
@@ -9558,9 +9642,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen3-14b-ollama-q4km-wumbo": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-14b/profiles/qwen3-14b-ollama-q4km-wumbo/profile.json"
+        "qwen3-14b-ollama-q4km-wumbo": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-14b/profiles/qwen3-14b-ollama-q4km-wumbo/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-14b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-14b",
       "event_body": "labs-events/qwen3-14b-wumbo-daily-evaluation-2026-05-07.md"
     },
     {
@@ -9614,9 +9698,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen3-14b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-14b/profiles/qwen3-14b-llamacpp-q4km/profile.json"
+        "qwen3-14b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-14b/profiles/qwen3-14b-llamacpp-q4km/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-14b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-14b",
       "event_body": "labs-events/qwen3-14b-lmx-speed-2026-07-05.md"
     },
     {
@@ -9670,9 +9754,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen3-14b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-14b/profiles/qwen3-14b-llamacpp-q4km/profile.json"
+        "qwen3-14b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-14b/profiles/qwen3-14b-llamacpp-q4km/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-14b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-14b",
       "event_body": "labs-events/qwen3-14b-fit-ladder-2026-07-15.md"
     },
     {
@@ -9727,9 +9811,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen3.6-35b-a3b-llamacpp-ud-iq2-m": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.6-35b-a3b/profiles/qwen3.6-35b-a3b-llamacpp-ud-iq2-m/profile.json"
+        "qwen3.6-35b-a3b-llamacpp-ud-iq2-m": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.6-35b-a3b/profiles/qwen3.6-35b-a3b-llamacpp-ud-iq2-m/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.6-35b-a3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.6-35b-a3b",
       "event_body": "labs-events/qwen36-35b-practical-v071-2026-07-22.md"
     },
     {
@@ -9783,9 +9867,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen3.6-35b-a3b-llamacpp-ud-iq2-m": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.6-35b-a3b/profiles/qwen3.6-35b-a3b-llamacpp-ud-iq2-m/profile.json"
+        "qwen3.6-35b-a3b-llamacpp-ud-iq2-m": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.6-35b-a3b/profiles/qwen3.6-35b-a3b-llamacpp-ud-iq2-m/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.6-35b-a3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.6-35b-a3b",
       "event_body": "labs-events/qwen36-35b-fit-ladder-e2e-2026-07-15.md"
     },
     {
@@ -9840,9 +9924,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen2.5-3b-llamacpp-f16": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen2.5-3b/profiles/qwen2.5-3b-llamacpp-f16/profile.json"
+        "qwen2.5-3b-llamacpp-f16": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen2.5-3b/profiles/qwen2.5-3b-llamacpp-f16/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen2.5-3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen2.5-3b",
       "event_body": "labs-events/qwen25-3b-cross-runtime-2026-07-15.md"
     },
     {
@@ -9896,9 +9980,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen2.5-3b-vllm-bf16": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen2.5-3b/profiles/qwen2.5-3b-vllm-bf16/profile.json"
+        "qwen2.5-3b-vllm-bf16": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen2.5-3b/profiles/qwen2.5-3b-vllm-bf16/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen2.5-3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen2.5-3b",
       "event_body": "labs-events/qwen25-3b-vllm-fingerprint-smoke-2026-07-15.md"
     },
     {
@@ -9954,9 +10038,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen3.8-2b-empero-vllm-bf16": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-2b-empero/profiles/qwen3.8-2b-empero-vllm-bf16/profile.json"
+        "qwen3.8-2b-empero-vllm-bf16": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-2b-empero/profiles/qwen3.8-2b-empero-vllm-bf16/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-2b-empero",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-2b-empero",
       "event_body": "labs-events/qwen38-empero-2b-vendor-battery-2026-08-18.md"
     },
     {
@@ -10011,9 +10095,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen3.8-4b-empero-vendor-battery": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-4b-empero/profiles/qwen3.8-4b-empero-vendor-battery/profile.json"
+        "qwen3.8-4b-empero-vendor-battery": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-4b-empero/profiles/qwen3.8-4b-empero-vendor-battery/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-4b-empero",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-4b-empero",
       "event_body": "labs-events/qwen38-empero-4b-vendor-battery-2026-08-18.md"
     },
     {
@@ -10067,9 +10151,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen3.8-4b-empero-distill-llamacpp-q4km-wumboserver": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-4b-empero/profiles/qwen3.8-4b-empero-distill-llamacpp-q4km-wumboserver/profile.json"
+        "qwen3.8-4b-empero-distill-llamacpp-q4km-wumboserver": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-4b-empero/profiles/qwen3.8-4b-empero-distill-llamacpp-q4km-wumboserver/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-4b-empero",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-4b-empero",
       "event_body": "labs-events/qwen38-empero-4b-distill-wumboserver-2026-09-01.md"
     },
     {
@@ -10124,9 +10208,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen3.8-9b-empero-vendor-battery": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-9b-empero/profiles/qwen3.8-9b-empero-vendor-battery/profile.json"
+        "qwen3.8-9b-empero-vendor-battery": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-9b-empero/profiles/qwen3.8-9b-empero-vendor-battery/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-9b-empero",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-9b-empero",
       "event_body": "labs-events/qwen38-empero-9b-vendor-battery-2026-08-18.md"
     },
     {
@@ -10180,9 +10264,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen3.8-9b-empero-distill-llamacpp-q4q5q6-wumboserver": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-9b-empero/profiles/qwen3.8-9b-empero-distill-llamacpp-q4q5q6-wumboserver/profile.json"
+        "qwen3.8-9b-empero-distill-llamacpp-q4q5q6-wumboserver": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-9b-empero/profiles/qwen3.8-9b-empero-distill-llamacpp-q4q5q6-wumboserver/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-9b-empero",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-9b-empero",
       "event_body": "labs-events/qwen38-empero-9b-distill-wumboserver-2026-09-01.md"
     },
     {
@@ -10235,9 +10319,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "bonsai-27b-q1-0-llamacpp": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/bonsai-27b/profiles/bonsai-27b-q1-0-llamacpp/profile.json"
+        "bonsai-27b-q1-0-llamacpp": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/bonsai-27b/profiles/bonsai-27b-q1-0-llamacpp/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/bonsai-27b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/bonsai-27b",
       "event_body": "labs-events/bonsai-27b-smoke-v070-2026-07-14.md"
     },
     {
@@ -10291,9 +10375,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "ornith-1.5-9b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ornith-1.5-9b/profiles/ornith-1.5-9b-llamacpp-q4km/profile.json"
+        "ornith-1.5-9b-llamacpp-q4km": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ornith-1.5-9b/profiles/ornith-1.5-9b-llamacpp-q4km/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ornith-1.5-9b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ornith-1.5-9b",
       "event_body": "labs-events/ornith-9b-wumboserver-admission-2026-09-02.md"
     },
     {
@@ -10348,9 +10432,9 @@
         "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
       },
       "profile_metadata_urls": {
-        "qwen38-27b-llamacpp-ud-q2-k-xl": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen38-27b/profiles/qwen38-27b-llamacpp-ud-q2-k-xl/profile.json"
+        "qwen38-27b-llamacpp-ud-q2-k-xl": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen38-27b/profiles/qwen38-27b-llamacpp-ud-q2-k-xl/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen38-27b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen38-27b",
       "event_body": "labs-events/qwen38-27b-quant-showdowns-2026-08-20.md"
     },
     {
@@ -10419,9 +10503,9 @@
         "url": "https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/gemma-4-12b/events/gemma4-12b-it-rtx5070-welp-recharacterization-2026-09-12/REPORT.md"
       },
       "profile_metadata_urls": {
-        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json"
+        "gemma-4-12b-llamacpp-qat-q4-0": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b"
     },
     {
       "slug": "eval-qwen3-14b-recharacterization-2026-09-14",
@@ -10475,9 +10559,9 @@
         "file": "data/generated/evaluations-exports/qwen3-14b-rtx5070-welp-recharacterization-2026-09-14.json"
       },
       "profile_metadata_urls": {
-        "qwen3-14b-llamacpp-q4km-q8kv": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-14b/profiles/qwen3-14b-llamacpp-q4km-q8kv/profile.json"
+        "qwen3-14b-llamacpp-q4km-q8kv": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-14b/profiles/qwen3-14b-llamacpp-q4km-q8kv/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-14b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-14b"
     },
     {
       "slug": "eval-qwen36-35b-a3b-recharacterization-2026-09-15",
@@ -10532,9 +10616,9 @@
         "file": "data/generated/evaluations-exports/qwen36-35b-a3b-rtx5070-welp-recharacterization-2026-09-15.json"
       },
       "profile_metadata_urls": {
-        "qwen3.6-35b-a3b-llamacpp-ud-iq2-m-q8kv": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.6-35b-a3b/profiles/qwen3.6-35b-a3b-llamacpp-ud-iq2-m-q8kv/profile.json"
+        "qwen3.6-35b-a3b-llamacpp-ud-iq2-m-q8kv": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.6-35b-a3b/profiles/qwen3.6-35b-a3b-llamacpp-ud-iq2-m-q8kv/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.6-35b-a3b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.6-35b-a3b"
     },
     {
       "slug": "eval-mellum2-12b-a25b-recharacterization-2026-09-15",
@@ -10589,9 +10673,9 @@
         "file": "data/generated/evaluations-exports/mellum2-12b-a25b-rtx5070-welp-recharacterization-2026-09-15.json"
       },
       "profile_metadata_urls": {
-        "mellum2-12b-a2.5b-llamacpp-q4km-instruct": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-instruct/profile.json"
+        "mellum2-12b-a2.5b-llamacpp-q4km-instruct": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-instruct/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b"
     },
     {
       "slug": "eval-mellum2-12b-a25b-thinking-recharacterization-2026-09-16",
@@ -10640,9 +10724,9 @@
         "file": "data/generated/evaluations-exports/mellum2-12b-a25b-thinking-rtx5070-welp-recharacterization-2026-09-16.json"
       },
       "profile_metadata_urls": {
-        "mellum2-12b-a2.5b-llamacpp-q4km-thinking": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-thinking/profile.json"
+        "mellum2-12b-a2.5b-llamacpp-q4km-thinking": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b/profiles/mellum2-12b-a2.5b-llamacpp-q4km-thinking/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2-12b-a2.5b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2-12b-a2.5b"
     },
     {
       "slug": "eval-bonsai2-27b-welp-characterization-2026-09-18",
@@ -10696,9 +10780,9 @@
         "file": "data/generated/evaluations-exports/bonsai2-27b-rtx5070-welp-20260918.json"
       },
       "profile_metadata_urls": {
-        "bonsai2-27b-ptq1-0-prism-llamacpp": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/bonsai-2-27b/profiles/bonsai2-27b-ptq1-0-prism-llamacpp/profile.json"
+        "bonsai2-27b-ptq1-0-prism-llamacpp": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/bonsai-2-27b/profiles/bonsai2-27b-ptq1-0-prism-llamacpp/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/bonsai-2-27b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/bonsai-2-27b"
     },
     {
       "slug": "eval-bonsai2-27b-welp-methodology-supplement-2026-09-20",
@@ -10750,9 +10834,9 @@
         "file": "data/generated/evaluations-exports/bonsai2-27b-rtx5070-welp-methodology-supplement-20260920.json"
       },
       "profile_metadata_urls": {
-        "bonsai2-27b-ptq1-0-prism-llamacpp-thinking-off": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/bonsai-2-27b/profiles/bonsai2-27b-ptq1-0-prism-llamacpp-thinking-off/profile.json"
+        "bonsai2-27b-ptq1-0-prism-llamacpp-thinking-off": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/bonsai-2-27b/profiles/bonsai2-27b-ptq1-0-prism-llamacpp-thinking-off/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/bonsai-2-27b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/bonsai-2-27b"
     },
     {
       "slug": "eval-spark25-4b-rtx5070-welp-20260920",
@@ -10806,9 +10890,9 @@
         "file": "data/generated/evaluations-exports/spark25-4b-rtx5070-welp-20260920.json"
       },
       "profile_metadata_urls": {
-        "spark25-4b-q8-0-llamacpp": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/spark-x2.5-4b/profiles/spark25-4b-q8-0-llamacpp/profile.json"
+        "spark25-4b-q8-0-llamacpp": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/spark-x2.5-4b/profiles/spark25-4b-q8-0-llamacpp/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/spark-x2.5-4b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/spark-x2.5-4b"
     },
     {
       "slug": "eval-lfm25-8b-a1b-rtx5070-welp-20260923",
@@ -10862,9 +10946,9 @@
         "file": "data/generated/evaluations-exports/lfm25-8b-a1b-rtx5070-welp-20260923.json"
       },
       "profile_metadata_urls": {
-        "lfm25-8b-a1b-q6-k-llamacpp-b10999-rtx5070-deployment": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-8b-a1b/profiles/lfm25-8b-a1b-q6-k-llamacpp-b10999-rtx5070-deployment/profile.json"
+        "lfm25-8b-a1b-q6-k-llamacpp-b10999-rtx5070-deployment": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-8b-a1b/profiles/lfm25-8b-a1b-q6-k-llamacpp-b10999-rtx5070-deployment/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-8b-a1b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-8b-a1b"
     },
     {
       "slug": "eval-ling-3-0-tiny-rtx5070-welp-agentic-20260925",
@@ -10913,9 +10997,9 @@
         "file": "data/generated/evaluations-exports/ling-3-0-tiny-rtx5070-welp-agentic-20260925.json"
       },
       "profile_metadata_urls": {
-        "ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.0-tiny/profiles/ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off/profile.json"
+        "ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.0-tiny/profiles/ling-3.0-tiny-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ling-3.0-tiny"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ling-3.0-tiny"
     },
     {
       "slug": "eval-neohorse-1-9b-rtx5070-welp-reasoning-on-20260925",
@@ -10966,9 +11050,9 @@
         "file": "data/generated/evaluations-exports/neohorse-1-9b-rtx5070-welp-reasoning-on-20260925.json"
       },
       "profile_metadata_urls": {
-        "neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-on": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/neohorse-1-9b/profiles/neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-on/profile.json"
+        "neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-on": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/neohorse-1-9b/profiles/neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-on/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/neohorse-1-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/neohorse-1-9b"
     },
     {
       "slug": "eval-neohorse-1-9b-rtx5070-welp-reasoning-off-20260925",
@@ -11019,9 +11103,9 @@
         "file": "data/generated/evaluations-exports/neohorse-1-9b-rtx5070-welp-reasoning-off-20260925.json"
       },
       "profile_metadata_urls": {
-        "neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/neohorse-1-9b/profiles/neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off/profile.json"
+        "neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/neohorse-1-9b/profiles/neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-off/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/neohorse-1-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/neohorse-1-9b"
     },
     {
       "slug": "eval-neohorse-1-9b-rtx5070-welp-agentic-20260925",
@@ -11069,9 +11153,9 @@
         "file": "data/generated/evaluations-exports/neohorse-1-9b-rtx5070-welp-agentic-20260925.json"
       },
       "profile_metadata_urls": {
-        "neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-on": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/neohorse-1-9b/profiles/neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-on/profile.json"
+        "neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-on": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/neohorse-1-9b/profiles/neohorse-1-9b-q8-0-llamacpp-b10999-rtx5070-deployment-reasoning-on/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/neohorse-1-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/neohorse-1-9b"
     },
     {
       "authoring": "generated",
@@ -11123,9 +11207,9 @@
         "file": "data/generated/evaluations-exports/gemma-4-12b-rtx5070-cuda-m2-fresh-ssd-2026-11-09.json"
       },
       "profile_metadata_urls": {
-        "gemma-4-12b-rtx5070-cuda-ssd-not-configurable-2026-11-09": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b/profiles/gemma-4-12b-rtx5070-cuda-ssd-not-configurable-2026-11-09/profile.json"
+        "gemma-4-12b-rtx5070-cuda-ssd-not-configurable-2026-11-09": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b/profiles/gemma-4-12b-rtx5070-cuda-ssd-not-configurable-2026-11-09/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-12b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-12b"
     },
     {
       "authoring": "generated",
@@ -11177,9 +11261,9 @@
         "file": "data/generated/evaluations-exports/lfm25-8b-a1b-rtx5070-cuda-m2-2026-11-10.json"
       },
       "profile_metadata_urls": {
-        "lfm2.5-8b-a1b-rtx5070-cuda-not-configurable-2026-11-10": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-8b-a1b/profiles/lfm2.5-8b-a1b-rtx5070-cuda-not-configurable-2026-11-10/profile.json"
+        "lfm2.5-8b-a1b-rtx5070-cuda-not-configurable-2026-11-10": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-8b-a1b/profiles/lfm2.5-8b-a1b-rtx5070-cuda-not-configurable-2026-11-10/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-8b-a1b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-8b-a1b"
     },
     {
       "authoring": "generated",
@@ -11227,9 +11311,9 @@
         "file": "data/generated/evaluations-exports/lfm25-8b-a1b-rtx5070-cuda-helicopterbench-v2-2026-11-11.json"
       },
       "profile_metadata_urls": {
-        "lfm2.5-8b-a1b-rtx5070-cuda-heli-not-configurable-2026-11-11": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-8b-a1b/profiles/lfm2.5-8b-a1b-rtx5070-cuda-heli-not-configurable-2026-11-11/profile.json"
+        "lfm2.5-8b-a1b-rtx5070-cuda-heli-not-configurable-2026-11-11": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-8b-a1b/profiles/lfm2.5-8b-a1b-rtx5070-cuda-heli-not-configurable-2026-11-11/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm2.5-8b-a1b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm2.5-8b-a1b"
     },
     {
       "authoring": "generated",
@@ -11280,9 +11364,9 @@
         "file": "data/generated/evaluations-exports/qwen35-9b-r9700-hip-m2-geometry-2026-10-22.json"
       },
       "profile_metadata_urls": {
-        "qwen35-9b-r9700-hip-on-2026-10-22": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b/profiles/qwen35-9b-r9700-hip-on-2026-10-22/profile.json"
+        "qwen35-9b-r9700-hip-on-2026-10-22": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b/profiles/qwen35-9b-r9700-hip-on-2026-10-22/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b"
     },
     {
       "authoring": "generated",
@@ -11330,9 +11414,9 @@
         "file": "data/generated/evaluations-exports/qwen35-9b-rtx5070-cuda-advanced-coding-2026-11-06.json"
       },
       "profile_metadata_urls": {
-        "qwen35-9b-rtx5070-cuda-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-on-2026-11-06/profile.json"
+        "qwen35-9b-rtx5070-cuda-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-on-2026-11-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b"
     },
     {
       "authoring": "generated",
@@ -11380,9 +11464,9 @@
         "file": "data/generated/evaluations-exports/qwen35-9b-rtx5070-cuda-advanced-reasoning-2026-11-06.json"
       },
       "profile_metadata_urls": {
-        "qwen35-9b-rtx5070-cuda-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-on-2026-11-06/profile.json"
+        "qwen35-9b-rtx5070-cuda-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-on-2026-11-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b"
     },
     {
       "authoring": "generated",
@@ -11430,9 +11514,9 @@
         "file": "data/generated/evaluations-exports/qwen35-9b-rtx5070-cuda-advanced-long-context-2026-11-06.json"
       },
       "profile_metadata_urls": {
-        "qwen35-9b-rtx5070-cuda-lc-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-lc-on-2026-11-06/profile.json"
+        "qwen35-9b-rtx5070-cuda-lc-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-lc-on-2026-11-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b"
     },
     {
       "authoring": "generated",
@@ -11480,9 +11564,9 @@
         "file": "data/generated/evaluations-exports/qwen35-9b-rtx5070-cuda-advanced-tool-use-2026-11-06.json"
       },
       "profile_metadata_urls": {
-        "qwen35-9b-rtx5070-cuda-atu-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-atu-on-2026-11-06/profile.json"
+        "qwen35-9b-rtx5070-cuda-atu-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-atu-on-2026-11-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b"
     },
     {
       "authoring": "generated",
@@ -11530,9 +11614,9 @@
         "file": "data/generated/evaluations-exports/qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06.json"
       },
       "profile_metadata_urls": {
-        "qwen35-9b-rtx5070-cuda-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-on-2026-11-06/profile.json"
+        "qwen35-9b-rtx5070-cuda-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-on-2026-11-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b"
     },
     {
       "authoring": "generated",
@@ -11580,9 +11664,9 @@
         "file": "data/generated/evaluations-exports/qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06.json"
       },
       "profile_metadata_urls": {
-        "qwen35-9b-rtx5070-cuda-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-on-2026-11-06/profile.json"
+        "qwen35-9b-rtx5070-cuda-on-2026-11-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-on-2026-11-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b"
     },
     {
       "authoring": "generated",
@@ -11631,9 +11715,9 @@
         "file": "data/generated/evaluations-exports/qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08.json"
       },
       "profile_metadata_urls": {
-        "qwen35-9b-rtx5070-cuda-rtperf-on-2026-11-08": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-rtperf-on-2026-11-08/profile.json"
+        "qwen35-9b-rtx5070-cuda-rtperf-on-2026-11-08": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b/profiles/qwen35-9b-rtx5070-cuda-rtperf-on-2026-11-08/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen35-9b"
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen35-9b"
     },
     {
       "slug": "eval-qwen38-flash-next-welp-v11-strata-r9700-2026-11-11",
@@ -11690,9 +11774,9 @@
         "note": "Real owner scientific acceptance, welp-scientific-acceptance/1, original delivered source sha256 08becfc90444cdbfa1a6366969792b92d1927aaef608dca7e644a2a4716b5a2d. Accepted baseline/advanced-tool-use/runtime-performance only; helicopterbench excluded DEFERRED_BY_OWNER. Original section manifests and all accepted negative findings preserved. Event-introduction and registry snapshot pins remain distinct."
       },
       "profile_metadata_urls": {
-        "qwen3.8-flash-next-strata-r9700-hip-v11-on-2026-11-11": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-flash-next/profiles/qwen3.8-flash-next-strata-r9700-hip-v11-on-2026-11-11/profile.json"
+        "qwen3.8-flash-next-strata-r9700-hip-v11-on-2026-11-11": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-flash-next/profiles/qwen3.8-flash-next-strata-r9700-hip-v11-on-2026-11-11/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3.8-flash-next",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3.8-flash-next",
       "event_body": "labs-events/qwen38-flash-next-welp-v11-strata-r9700-2026-11-11.md"
     },
     {
@@ -11750,9 +11834,9 @@
         "note": "Direct owner scientific acceptance 2026-11-18 UTC with private decision-source SHA-256 bbd66fe6a7314746f8bb77e386c5e68cf78b6121c374c35d5a0a22a2b54b10e4. Original sections and outcomes retained; SCI-01 Q02 is an attributed interpretation, not a rescore. Event and registry pins remain distinct."
       },
       "profile_metadata_urls": {
-        "mimo-v2.6-distill-qwen-9b-rtx5070-cuda-on-2026-11-14": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mimo-v2.6-distill-qwen-9b/profiles/mimo-v2.6-distill-qwen-9b-rtx5070-cuda-on-2026-11-14/profile.json"
+        "mimo-v2.6-distill-qwen-9b-rtx5070-cuda-on-2026-11-14": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/mimo-v2.6-distill-qwen-9b/profiles/mimo-v2.6-distill-qwen-9b-rtx5070-cuda-on-2026-11-14/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mimo-v2.6-distill-qwen-9b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/mimo-v2.6-distill-qwen-9b",
       "event_body": "labs-events/mimo-v26-distill-qwen9b-rtx5070-cuda-on-2026-11-14.md"
     },
     {
@@ -11810,9 +11894,9 @@
         "note": "Direct owner scientific acceptance 2026-11-18 UTC with private decision-source SHA-256 bbd66fe6a7314746f8bb77e386c5e68cf78b6121c374c35d5a0a22a2b54b10e4. Original sections and outcomes retained; SCI-01 Q02 is an attributed interpretation, not a rescore. Event and registry pins remain distinct."
       },
       "profile_metadata_urls": {
-        "nanbeige4.3-33b-r9700-hip-recovery-on-2026-11-16": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nanbeige4.3-33b/profiles/nanbeige4.3-33b-r9700-hip-recovery-on-2026-11-16/profile.json"
+        "nanbeige4.3-33b-r9700-hip-recovery-on-2026-11-16": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nanbeige4.3-33b/profiles/nanbeige4.3-33b-r9700-hip-recovery-on-2026-11-16/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nanbeige4.3-33b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nanbeige4.3-33b",
       "event_body": "labs-events/nanbeige43-33b-r9700-hip-on-recovery-2026-11-16.md"
     },
     {
@@ -11870,9 +11954,9 @@
         "note": "Direct owner scientific acceptance 2026-11-18 UTC with private decision-source SHA-256 bbd66fe6a7314746f8bb77e386c5e68cf78b6121c374c35d5a0a22a2b54b10e4. Original sections and outcomes retained; SCI-01 Q02 is an attributed interpretation, not a rescore. Event and registry pins remain distinct."
       },
       "profile_metadata_urls": {
-        "tess-4.5-27b-r9700-hip-on-2026-11-17": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/tess-4.5-27b/profiles/tess-4.5-27b-r9700-hip-on-2026-11-17/profile.json"
+        "tess-4.5-27b-r9700-hip-on-2026-11-17": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/tess-4.5-27b/profiles/tess-4.5-27b-r9700-hip-on-2026-11-17/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/tess-4.5-27b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/tess-4.5-27b",
       "event_body": "labs-events/tess45-27b-r9700-hip-on-2026-11-17.md"
     },
     {
@@ -11930,9 +12014,9 @@
         "note": "Direct owner scientific acceptance 2026-11-18 UTC with private decision-source SHA-256 bbd66fe6a7314746f8bb77e386c5e68cf78b6121c374c35d5a0a22a2b54b10e4. Original sections and outcomes retained; SCI-01 Q02 is an attributed interpretation, not a rescore. Event and registry pins remain distinct."
       },
       "profile_metadata_urls": {
-        "occamy-1.0-r9700-hip-on-2026-11-17": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/occamy-1.0/profiles/occamy-1.0-r9700-hip-on-2026-11-17/profile.json"
+        "occamy-1.0-r9700-hip-on-2026-11-17": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/occamy-1.0/profiles/occamy-1.0-r9700-hip-on-2026-11-17/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/occamy-1.0",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/occamy-1.0",
       "event_body": "labs-events/occamy10-r9700-hip-on-2026-11-17.md"
     },
     {
@@ -11989,9 +12073,9 @@
         "note": "Direct owner scientific acceptance 2026-11-18 UTC with private decision-source SHA-256 891b97683f05246b5c8321af0cb0b1e02ebe1218549229cda04f5abf835dbd3c. All accepted outcomes retained; Advanced Coding retains original manifest provenance only."
       },
       "profile_metadata_urls": {
-        "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-17": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-coder-30b-a3b-instruct/profiles/qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-17/profile.json"
+        "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-17": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-coder-30b-a3b-instruct/profiles/qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-17/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-coder-30b-a3b-instruct",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-coder-30b-a3b-instruct",
       "event_body": "labs-events/qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17.md"
     },
     {
@@ -12048,9 +12132,9 @@
         "note": "Direct owner scientific acceptance 2026-11-18 UTC with private decision-source SHA-256 891b97683f05246b5c8321af0cb0b1e02ebe1218549229cda04f5abf835dbd3c. All accepted outcomes retained; Advanced Coding retains original manifest provenance only."
       },
       "profile_metadata_urls": {
-        "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-17": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nanbeige4.2-3b/profiles/nanbeige4.2-3b-rtx5070-cuda-on-2026-11-17/profile.json"
+        "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-17": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nanbeige4.2-3b/profiles/nanbeige4.2-3b-rtx5070-cuda-on-2026-11-17/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nanbeige4.2-3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nanbeige4.2-3b",
       "event_body": "labs-events/nanbeige42-3b-rtx5070-cuda-on-2026-11-17.md"
     },
     {
@@ -12108,9 +12192,9 @@
         "note": "Direct owner scientific acceptance 2026-11-18 UTC with private decision-source SHA-256 891b97683f05246b5c8321af0cb0b1e02ebe1218549229cda04f5abf835dbd3c. All accepted outcomes retained; Advanced Tool Use is limited to the frozen simulator."
       },
       "profile_metadata_urls": {
-        "muse-glimmer-30b-r9700-hip-not-configurable-2026-11-17": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/muse-glimmer-30b/profiles/muse-glimmer-30b-r9700-hip-not-configurable-2026-11-17/profile.json"
+        "muse-glimmer-30b-r9700-hip-not-configurable-2026-11-17": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/muse-glimmer-30b/profiles/muse-glimmer-30b-r9700-hip-not-configurable-2026-11-17/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/muse-glimmer-30b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/muse-glimmer-30b",
       "event_body": "labs-events/muse-glimmer-30b-r9700-hip-high-2026-11-17.md"
     },
     {
@@ -12164,9 +12248,9 @@
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
       },
       "profile_metadata_urls": {
-        "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-27": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-coder-30b-a3b-instruct/profiles/qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-27/profile.json"
+        "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-27": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-coder-30b-a3b-instruct/profiles/qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-27/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-coder-30b-a3b-instruct",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-coder-30b-a3b-instruct",
       "event_body": "labs-events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27.md"
     },
     {
@@ -12220,9 +12304,9 @@
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
       },
       "profile_metadata_urls": {
-        "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-27": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nanbeige4.2-3b/profiles/nanbeige4.2-3b-rtx5070-cuda-on-2026-11-27/profile.json"
+        "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-27": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nanbeige4.2-3b/profiles/nanbeige4.2-3b-rtx5070-cuda-on-2026-11-27/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nanbeige4.2-3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nanbeige4.2-3b",
       "event_body": "labs-events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27.md"
     },
     {
@@ -12280,9 +12364,9 @@
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
       },
       "profile_metadata_urls": {
-        "devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/devstral-small-2-24b-instruct-2512/profiles/devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27/profile.json"
+        "devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/devstral-small-2-24b-instruct-2512/profiles/devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/devstral-small-2-24b-instruct-2512",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/devstral-small-2-24b-instruct-2512",
       "event_body": "labs-events/devstral-r9700-vulkan-native-2026-11-27.md"
     },
     {
@@ -12340,9 +12424,9 @@
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
       },
       "profile_metadata_urls": {
-        "nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-3.5-bolt-e4b/profiles/nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27/profile.json"
+        "nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-3.5-bolt-e4b/profiles/nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-3.5-bolt-e4b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-3.5-bolt-e4b",
       "event_body": "labs-events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27.md"
     },
     {
@@ -12400,9 +12484,9 @@
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
       },
       "profile_metadata_urls": {
-        "gemma-4-31b-it-r9700-vulkan-off-2026-11-27": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-31b-it/profiles/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/profile.json"
+        "gemma-4-31b-it-r9700-vulkan-off-2026-11-27": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-31b-it/profiles/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/gemma-4-31b-it",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/gemma-4-31b-it",
       "event_body": "labs-events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27.md"
     },
     {
@@ -12460,9 +12544,9 @@
         "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
       },
       "profile_metadata_urls": {
-        "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2.1-12b-a2.5b-thinking/profiles/mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28/profile.json"
+        "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2.1-12b-a2.5b-thinking/profiles/mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/mellum2.1-12b-a2.5b-thinking",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/mellum2.1-12b-a2.5b-thinking",
       "event_body": "labs-events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05.md"
     },
     {
@@ -12520,9 +12604,9 @@
         "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
       },
       "profile_metadata_urls": {
-        "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28/profile.json"
+        "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/lfm3-1.7b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/lfm3-1.7b",
       "event_body": "labs-events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05.md"
     },
     {
@@ -12580,9 +12664,9 @@
         "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
       },
       "profile_metadata_urls": {
-        "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/flint-v1.1/profiles/flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03/profile.json"
+        "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/flint-v1.1/profiles/flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/flint-v1.1",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/flint-v1.1",
       "event_body": "labs-events/flint-v11-r9700-vulkan-batch06-2026-12-03.md"
     },
     {
@@ -12640,9 +12724,9 @@
         "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
       },
       "profile_metadata_urls": {
-        "glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/glm-4.7-flash/profiles/glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03/profile.json"
+        "glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/glm-4.7-flash/profiles/glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/glm-4.7-flash",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/glm-4.7-flash",
       "event_body": "labs-events/glm-47-flash-r9700-vulkan-batch06-2026-12-03.md"
     },
     {
@@ -12700,9 +12784,9 @@
         "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
       },
       "profile_metadata_urls": {
-        "nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-3.5-lightning-30b-a3b/profiles/nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03/profile.json"
+        "nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-3.5-lightning-30b-a3b/profiles/nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/nemotron-3.5-lightning-30b-a3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/nemotron-3.5-lightning-30b-a3b",
       "event_body": "labs-events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03.md"
     },
     {
@@ -12760,9 +12844,9 @@
         "commit": "67e3384e27a3ae8de36222172c9e34ac697e0568"
       },
       "profile_metadata_urls": {
-        "spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/spark-x2.6-4b/profiles/spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28/profile.json"
+        "spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/spark-x2.6-4b/profiles/spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/spark-x2.6-4b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/spark-x2.6-4b",
       "event_body": "labs-events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28.md"
     },
     {
@@ -12820,9 +12904,9 @@
         "commit": "934bbf07d56800d4793951a160a797f89df58376"
       },
       "profile_metadata_urls": {
-        "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03/profile.json"
+        "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen4-35b-a3b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen4-35b-a3b",
       "event_body": "labs-events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03.md"
     },
     {
@@ -12880,9 +12964,9 @@
         "commit": "934bbf07d56800d4793951a160a797f89df58376"
       },
       "profile_metadata_urls": {
-        "daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/daisyrose-27b/profiles/daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
+        "daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/daisyrose-27b/profiles/daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/daisyrose-27b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/daisyrose-27b",
       "event_body": "labs-events/daisyrose-27b-r9700-vulkan-batch07-2026-12-03.md"
     },
     {
@@ -12940,9 +13024,9 @@
         "commit": "934bbf07d56800d4793951a160a797f89df58376"
       },
       "profile_metadata_urls": {
-        "ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ternary-bonsai-2.5-27b/profiles/ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
+        "ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ternary-bonsai-2.5-27b/profiles/ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ternary-bonsai-2.5-27b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ternary-bonsai-2.5-27b",
       "event_body": "labs-events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03.md"
     },
     {
@@ -13000,9 +13084,9 @@
         "commit": "934bbf07d56800d4793951a160a797f89df58376"
       },
       "profile_metadata_urls": {
-        "arete-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/arete-27b/profiles/arete-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
+        "arete-27b-r9700-vulkan-batch07-on-2026-12-03": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/arete-27b/profiles/arete-27b-r9700-vulkan-batch07-on-2026-12-03/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/arete-27b",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/arete-27b",
       "event_body": "labs-events/arete-27b-r9700-vulkan-batch07-2026-12-03.md"
     },
     {
@@ -13060,9 +13144,9 @@
         "file": "data/generated/evaluations-exports/inkling-2-mini-q2-rtx5070-cuda-2026-12-06.json"
       },
       "profile_metadata_urls": {
-        "inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06/profile.json"
+        "inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/inkling-2-mini",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/inkling-2-mini",
       "event_body": "labs-events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06.md"
     },
     {
@@ -13107,9 +13191,9 @@
         "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24"
       },
       "profile_metadata_urls": {
-        "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06/profile.json"
+        "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/inkling-2-mini",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/inkling-2-mini",
       "event_body": "labs-events/inkling-2-mini-localmaxxing-2026-12-06.md"
     },
     {
@@ -13166,9 +13250,9 @@
         "file": "data/generated/evaluations-exports/granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06.json"
       },
       "profile_metadata_urls": {
-        "granite-4.0-h-tiny-rtx5070-cuda-batch11-not-configurable-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.0-h-tiny/profiles/granite-4.0-h-tiny-rtx5070-cuda-batch11-not-configurable-2026-12-06/profile.json"
+        "granite-4.0-h-tiny-rtx5070-cuda-batch11-not-configurable-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.0-h-tiny/profiles/granite-4.0-h-tiny-rtx5070-cuda-batch11-not-configurable-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.0-h-tiny",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.0-h-tiny",
       "event_body": "labs-events/granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06.md"
     },
     {
@@ -13213,9 +13297,9 @@
         "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
       },
       "profile_metadata_urls": {
-        "granite-4.0-h-tiny-rtx5070-cuda-batch11-localmaxxing-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.0-h-tiny/profiles/granite-4.0-h-tiny-rtx5070-cuda-batch11-localmaxxing-2026-12-06/profile.json"
+        "granite-4.0-h-tiny-rtx5070-cuda-batch11-localmaxxing-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.0-h-tiny/profiles/granite-4.0-h-tiny-rtx5070-cuda-batch11-localmaxxing-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/granite-4.0-h-tiny",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/granite-4.0-h-tiny",
       "event_body": "labs-events/granite-4-0-h-tiny-localmaxxing-2026-12-06.md"
     },
     {
@@ -13260,9 +13344,9 @@
         "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
       },
       "profile_metadata_urls": {
-        "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-localmaxxing-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ministral-3-3b-reasoning-2512/profiles/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-localmaxxing-2026-12-06/profile.json"
+        "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-localmaxxing-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ministral-3-3b-reasoning-2512/profiles/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-localmaxxing-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ministral-3-3b-reasoning-2512",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ministral-3-3b-reasoning-2512",
       "event_body": "labs-events/ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06.md"
     },
     {
@@ -13320,9 +13404,9 @@
         "file": "data/generated/evaluations-exports/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06.json"
       },
       "profile_metadata_urls": {
-        "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-not-configurable-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-4b-instruct-2507/profiles/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-not-configurable-2026-12-06/profile.json"
+        "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-not-configurable-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-4b-instruct-2507/profiles/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-not-configurable-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-4b-instruct-2507",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-4b-instruct-2507",
       "event_body": "labs-events/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06.md"
     },
     {
@@ -13367,9 +13451,9 @@
         "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
       },
       "profile_metadata_urls": {
-        "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-localmaxxing-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-4b-instruct-2507/profiles/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-localmaxxing-2026-12-06/profile.json"
+        "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-localmaxxing-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-4b-instruct-2507/profiles/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-localmaxxing-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/qwen3-4b-instruct-2507",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-4b-instruct-2507",
       "event_body": "labs-events/qwen3-4b-instruct-2507-localmaxxing-2026-12-06.md"
     },
     {
@@ -13427,9 +13511,9 @@
         "file": "data/generated/evaluations-exports/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06.json"
       },
       "profile_metadata_urls": {
-        "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ministral-3-3b-reasoning-2512/profiles/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06/profile.json"
+        "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06": "https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/ministral-3-3b-reasoning-2512/profiles/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06/profile.json"
       },
-      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/c0ee1a64e028a7834a58d57ca1c2c8937689ca0a/models/ministral-3-3b-reasoning-2512",
+      "model_evidence_url": "https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/ministral-3-3b-reasoning-2512",
       "event_body": "labs-events/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06.md"
     }
   ]
