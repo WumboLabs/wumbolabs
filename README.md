@@ -1,5 +1,7 @@
 # WumboLabs
 
+Website development and documentation were AI-assisted. Evaluation content derives from pinned public evidence.
+
 WumboLabs is a static website for local language-model evaluations, technical reports, and methodology notes.
 
 The site is built with Zola and deployed with Cloudflare Pages.
