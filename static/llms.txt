@@ -1,0 +1,18 @@
+# WumboLabs
+
+> Public research on local language-model inference, practical evaluations, hardware measurements, and testing methodology.
+
+Evaluation findings are specific to the tested model artifact, quantization, hardware, runtime, context, workload, and methodology. They are not universal model rankings. Historical results retain their original test conditions and limitations.
+
+## Public research
+
+- [Home](https://wumbolabs.dev/): Research overview.
+- [Evaluations](https://wumbolabs.dev/evaluations/): Model catalog and individual deployment evidence.
+- [Research](https://wumbolabs.dev/records/): Technical reports, experiments, fit tests, and controlled benchmarks.
+- [WELP methodology](https://wumbolabs.dev/methodology/): Evaluation framework, evidence rules, scoring, and comparison limits.
+
+## Structured public evidence
+
+- [Scientific registry JSON](https://raw.githubusercontent.com/WumboLabs/evaluations/main/registry.json): Canonical public evaluation registry; the main branch can advance independently of the website.
+- [Website registry source pin](https://raw.githubusercontent.com/WumboLabs/wumbolabs/main/data/evaluations-source.json): Registry repository, exact commit, artifact path, and SHA-256 used by the website source. Individual evaluation pages link their underlying evidence and provenance.
+- [Hugging Face results dataset](https://huggingface.co/datasets/cheezz/welp-local-results): Structured public results and model-discussion links, complementary to the scientific registry.
