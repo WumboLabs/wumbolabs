@@ -70,11 +70,11 @@ For questions about a result, include the report or event link so the tested con
     </span>
   </a>
 
-  <a class="contact-card" href="https://x.com/cheeez42">
+  <a class="contact-card" href="https://x.com/cheeez">
     <span class="contact-icon" aria-hidden="true">↗</span>
     <span>
       <strong>X / Twitter</strong>
-      <small>@cheeez42</small>
+      <small>@cheeez</small>
     </span>
   </a>
 </div>
