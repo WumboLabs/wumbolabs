@@ -519,7 +519,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/sensenova-loop-9b/profiles/sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/sensenova-loop-9b/profiles/sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05/profile.json)
 
 Events on this configuration:
 
@@ -536,7 +536,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/sensenova-loop-9b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/sensenova-loop-9b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-05 Advanced Long Context + Model/Core</summary>

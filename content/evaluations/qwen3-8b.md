@@ -426,7 +426,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.7, top_k 20, top_p 0.8.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-8b/profiles/qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/qwen3-8b/profiles/qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15/profile.json)
 
 Events on this configuration:
 
@@ -442,7 +442,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/e651e8b11d75bf75c8e9d86004602786117b233f/models/qwen3-8b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/qwen3-8b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-15 Advanced Tool Use + Model/Core</summary>

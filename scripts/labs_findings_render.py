@@ -914,7 +914,9 @@ def supplementary_report_sections(body):
             sections[current].append(line)
         fence = _in_fence(line, fence)
     required = ("Practical Context — measured prompt geometry", "Deployment-specific limitations")
-    return sections if all(name in sections for name in required) else {}
+    engineering = ("Scientific findings", "Tested deployment", "Supplemental engineering measurements")
+    return sections if any(all(name in sections for name in group)
+                           for group in (required, engineering)) else {}
 
 
 # ---------------------------------------------------------------------------
@@ -1241,15 +1243,18 @@ def event_section_lines(entry, export, label, full_profile_name, fmt, narrative_
         report_url = (entry.get("canonical_evidence") or {}).get("url", "")
         selected = []
         for title in ("Model/Core — capability outcomes", "Practical Context — measured prompt geometry",
-                      "Advanced Coding — independent result"):
+                      "Advanced Coding — independent result", "Scientific findings",
+                      "Tested deployment", "Supplemental engineering measurements"):
             selected.extend(supplementary.get(title, []))
         selected.extend(supplementary.get("Advanced Long Context — independent result")
                         or supplementary.get("Advanced Long Context — outcomes", []))
         if selected:
             body.extend([*details_block("Supplementary report findings",
                          _demote_headings(_dedupe_report_links(selected, report_url))), ""])
-        header.extend(_demote_headings(_dedupe_report_links(
-            supplementary["Deployment-specific limitations"], report_url), levels=2))
+        if limitations := supplementary.get("Deployment-specific limitations"):
+            header.extend(_demote_headings(_dedupe_report_links(limitations, report_url), levels=2))
+        elif entry.get("headline"):
+            header.extend([escape(entry["headline"]), ""])
     body.extend([*event_metadata(entry, full_profile_name, fmt), ""])
     return [*header, *details_block("Results and evidence", body, css_class="evaluation-event-data"),
             "", '</article>', ""]

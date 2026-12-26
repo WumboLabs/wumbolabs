@@ -256,10 +256,116 @@
       "AI PRO R9700": "cascade-3-30b-a3b-r9700-vulkan-ordinary"
     },
     "ling-3.2-air": {
-      "AI PRO R9700": "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22"
+      "AI PRO R9700": "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25"
     }
   },
   "model_resources": {
+    "ling-3.2-air": [
+      {
+        "key": "reports",
+        "label": "Original reports",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/58c7388df42f81d2ef98abf275d30d9a7c29f7c3/models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/REPORT.md",
+            "label": "Original report",
+            "event": "Ling-3.2-Air Maya-S IQ2_XXS: experimental R9700 HIP Core, Advanced Reasoning, Coding and Tool Use",
+            "date": "2026-12-25",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Maya-S IQ2_XXS: experimental Project Maya v1.2.39 / R9700 HIP 16K HIGH"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/REPORT.md",
+            "label": "Original report",
+            "event": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
+            "date": "2026-12-22",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifacts",
+        "links": [
+          {
+            "url": "https://huggingface.co/peasantsmith/Ling-3.2-air-Maya-GGUF/tree/55c2cdbbe76c02aaf2cb88d7a8e247a9c94a6e3f",
+            "label": "peasantsmith conversion",
+            "event": "Ling-3.2-Air Maya-S IQ2_XXS: experimental R9700 HIP Core, Advanced Reasoning, Coding and Tool Use",
+            "date": "2026-12-25",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Maya-S IQ2_XXS: experimental Project Maya v1.2.39 / R9700 HIP 16K HIGH"
+          },
+          {
+            "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+            "label": "inclusionAI Ling-3.2-air",
+            "event": "Ling-3.2-Air Maya-S IQ2_XXS: experimental R9700 HIP Core, Advanced Reasoning, Coding and Tool Use",
+            "date": "2026-12-25",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Maya-S IQ2_XXS: experimental Project Maya v1.2.39 / R9700 HIP 16K HIGH"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/58c7388df42f81d2ef98abf275d30d9a7c29f7c3/models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Ling-3.2-Air Maya-S IQ2_XXS: experimental R9700 HIP Core, Advanced Reasoning, Coding and Tool Use",
+            "date": "2026-12-25",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Maya-S IQ2_XXS: experimental Project Maya v1.2.39 / R9700 HIP 16K HIGH"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
+            "date": "2026-12-22",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citations",
+        "links": [
+          {
+            "url": "#ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25-citation",
+            "label": "Cite this event",
+            "event": "Ling-3.2-Air Maya-S IQ2_XXS: experimental R9700 HIP Core, Advanced Reasoning, Coding and Tool Use",
+            "date": "2026-12-25",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Maya-S IQ2_XXS: experimental Project Maya v1.2.39 / R9700 HIP 16K HIGH"
+          },
+          {
+            "url": "#ling-3-2-air-strata-r9700-ordinary-core-2026-12-22-citation",
+            "label": "Cite this event",
+            "event": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
+            "date": "2026-12-22",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)"
+          }
+        ]
+      }
+    ],
     "inkling-2-mini": [
       {
         "key": "reports",
@@ -458,56 +564,6 @@
               "RTX 5070"
             ],
             "configuration": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)"
-          }
-        ]
-      }
-    ],
-    "ling-3.2-air": [
-      {
-        "key": "reports",
-        "label": "Original report",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/REPORT.md",
-            "label": "Original report",
-            "event": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
-            "date": "2026-12-22",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)"
-          }
-        ]
-      },
-      {
-        "key": "data",
-        "label": "Source data",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
-            "date": "2026-12-22",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)"
-          }
-        ]
-      },
-      {
-        "key": "citations",
-        "label": "Citation",
-        "links": [
-          {
-            "url": "#ling-3-2-air-strata-r9700-ordinary-core-2026-12-22-citation",
-            "label": "Cite this event",
-            "event": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
-            "date": "2026-12-22",
-            "gpu_labels": [
-              "AI PRO R9700"
-            ],
-            "configuration": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)"
           }
         ]
       }
@@ -6953,11 +7009,63 @@
     ]
   },
   "recent_evaluations": [
+    "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
     "inkling-2-mini-maya-r9700-association-2026-12-23",
-    "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
     "nemochonk-nano-r9700-vulkan-ordinary"
   ],
   "events": [
+    {
+      "event_id": "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
+      "slug": "eval-ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
+      "model_id": "ling-3.2-air",
+      "model": "Ling-3.2-Air",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Ling-3.2-Air Maya-S IQ2_XXS: experimental R9700 HIP Core, Advanced Reasoning, Coding and Tool Use",
+      "profile_id": "ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25",
+      "profile_name": "Maya-S IQ2_XXS: experimental Project Maya v1.2.39 / R9700 HIP 16K HIGH",
+      "date": "2026-12-26",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core",
+        "Reasoning",
+        "Tool Use"
+      ],
+      "event_date": "2026-12-25",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/58c7388df42f81d2ef98abf275d30d9a7c29f7c3/models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/ling-3-2-air/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-26",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/58c7388df42f81d2ef98abf275d30d9a7c29f7c3/models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/peasantsmith/Ling-3.2-air-Maya-GGUF/tree/55c2cdbbe76c02aaf2cb88d7a8e247a9c94a6e3f",
+          "label": "peasantsmith conversion"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+          "label": "inclusionAI Ling-3.2-air"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "inkling-2-mini-maya-r9700-association-2026-12-23",
       "slug": "eval-inkling-2-mini-maya-r9700-association-2026-12-23",
@@ -7013,7 +7121,7 @@
       "event_id": "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
       "slug": "eval-ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
       "model_id": "ling-3.2-air",
-      "model": "Ling-3.2-Air SQ-96",
+      "model": "Ling-3.2-Air",
       "event_type": "welp-recharacterization",
       "event_type_label": "WELP evaluation",
       "event_kicker": "HUMAN_ACCEPTED",

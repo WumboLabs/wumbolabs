@@ -3,6 +3,15 @@
   "generated_by": "scripts/sync_labs.py (model-centric) from data/labs-registry.json",
   "models": [
     {
+      "model_id": "ling-3.2-air",
+      "display_name": "Ling-3.2-Air",
+      "page": "/evaluations/ling-3-2-air/",
+      "classification": null,
+      "profile_count": 2,
+      "event_count": 2,
+      "latest_evidence_date": "2026-12-25"
+    },
+    {
       "model_id": "inkling-2-mini",
       "display_name": "Thinking Machines Lab Inkling 2 Mini",
       "page": "/evaluations/inkling-2-mini/",
@@ -10,15 +19,6 @@
       "profile_count": 4,
       "event_count": 4,
       "latest_evidence_date": "2026-12-23"
-    },
-    {
-      "model_id": "ling-3.2-air",
-      "display_name": "Ling-3.2-Air SQ-96",
-      "page": "/evaluations/ling-3-2-air/",
-      "classification": null,
-      "profile_count": 1,
-      "event_count": 1,
-      "latest_evidence_date": "2026-12-22"
     },
     {
       "model_id": "nemochonk-nano-95b-a7b-preview",
