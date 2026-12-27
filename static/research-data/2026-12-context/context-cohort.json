@@ -1,0 +1,1236 @@
+{
+  "registry": {
+    "repo": "WumboLabs/evaluations",
+    "commit": "e593dd48de04f7df7e7926c0365e0f6abd2a851a",
+    "path": "registry.json",
+    "sha256": "f78e5e8d55ed993a711ca3e67bc2c3318112a047d4ca178aa423f0eb0a5e29bb"
+  },
+  "methodology": "model-baseline/4",
+  "fixture_sha256": "e1cfa829be0c8affbb299b0f19777fa34235a9c8e701d6f9b35475d8890d7c9b",
+  "event_count": 14,
+  "total": {
+    "PASS": 90,
+    "FAIL": 19,
+    "BUDGET_LIMITED": 3
+  },
+  "all_eight_pass": 6,
+  "implementation_source_pins": {
+    "e6bf1f1bc96856c1c27cbc12c9b7184bd9203aefc62ff05a10c67786bf8e4073": 5,
+    "99ff00160714779385885a22894100559db5937280779ed1851f3a5766d1d992": 6,
+    "f444f434c7321f7fa498bcd9e57fc8e7e81b07468b2b8faac89f1123b14c81b5": 1,
+    "f307be33bfa95df5f325beef855fd8bafa86fd90d881132c0d8d24f3becc3a1e": 2
+  },
+  "units": {
+    "context-family-a-v3-3072-seed-314159": {
+      "PASS": 13,
+      "FAIL": 1,
+      "BUDGET_LIMITED": 0
+    },
+    "context-family-a-v3-3072-seed-42": {
+      "PASS": 13,
+      "FAIL": 1,
+      "BUDGET_LIMITED": 0
+    },
+    "context-family-a-v3-4096-seed-314159": {
+      "PASS": 11,
+      "FAIL": 2,
+      "BUDGET_LIMITED": 1
+    },
+    "context-family-a-v3-4096-seed-42": {
+      "PASS": 13,
+      "FAIL": 1,
+      "BUDGET_LIMITED": 0
+    },
+    "context-family-a-v3-8192-seed-314159": {
+      "PASS": 12,
+      "FAIL": 1,
+      "BUDGET_LIMITED": 1
+    },
+    "context-family-a-v3-8192-seed-42": {
+      "PASS": 12,
+      "FAIL": 1,
+      "BUDGET_LIMITED": 1
+    },
+    "context-multidocument-v3-6144-seed-42": {
+      "PASS": 7,
+      "FAIL": 7,
+      "BUDGET_LIMITED": 0
+    },
+    "context-multidocument-v3-8192-seed-42": {
+      "PASS": 9,
+      "FAIL": 5,
+      "BUDGET_LIMITED": 0
+    }
+  },
+  "rows": [
+    {
+      "name": "GPT-OSS-20B",
+      "model_id": "gpt-oss-20b",
+      "event_id": "gpt-oss-20b-r9700-vulkan-batch13",
+      "date": "2026-12-14",
+      "profile_id": "gpt-oss-20b-r9700-vulkan-batch13-on-2026-12-14",
+      "hardware": "AMD Radeon AI PRO R9700",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "MXFP4",
+        "revision": "ef9b12f2ff56c69cf32153a02784e7a3c88bf524",
+        "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+        "shards": [],
+        "tested": "gpt-oss-20b"
+      },
+      "runtime": {
+        "backend": "Vulkan",
+        "engine": "llama.cpp",
+        "version": "b12556-50518b64c"
+      },
+      "section_manifest_sha256": "3af3dc5e078d6c3056774aa71ff9b8c5baf4d4f98401c002b8a70e95458bb73d",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "99ff00160714779385885a22894100559db5937280779ed1851f3a5766d1d992"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "gpt-oss-20b-r9700-vulkan-batch13-on-2026-12-14",
+          "reasoning": {
+            "arm": "ON",
+            "controls": {
+              "chat_template_kwargs": {
+                "reasoning_effort": "medium"
+              }
+            },
+            "controls_contrast": {
+              "chat_template_kwargs": {
+                "reasoning_effort": "low"
+              }
+            }
+          },
+          "runtime": {
+            "backend": "Vulkan",
+            "engine": "llama.cpp",
+            "version": "b12556-50518b64c"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 1.0,
+            "top_k": 20,
+            "top_p": 0.95
+          },
+          "serve_model_id": "gpt-oss-20b-MXFP4",
+          "template_sha256": "b2215de6da8ba369957eece8c5aa18f4af94f6c4d311d85e691373a421d80e89"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "FAIL",
+        "context-multidocument-v3-8192-seed-42": "PASS"
+      },
+      "counts": {
+        "PASS": 7,
+        "FAIL": 1,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "375a72fabe2997254d27fa2538aabb5be475e2f6",
+      "source_path": "models/gpt-oss-20b/events/gpt-oss-20b-r9700-vulkan-batch13/website-publication.json",
+      "source_sha256": "afcd62e6da78f1e61e957186511ac980069a28ae7095eb606f91753209e26e17",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/gpt-oss-20b/events/gpt-oss-20b-r9700-vulkan-batch13/website-publication.json"
+    },
+    {
+      "name": "IBM Granite 4.0 H Small",
+      "model_id": "granite-4.0-h-small",
+      "event_id": "granite-4-0-h-small-r9700-vulkan-batch13",
+      "date": "2026-12-15",
+      "profile_id": "granite-4.0-h-small-r9700-vulkan-batch13-not-configurable-2026-12-15",
+      "hardware": "AMD Radeon AI PRO R9700",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "Q4_K_M",
+        "revision": "6522095069a86fc3186b8632850e4373dd850cac",
+        "sha256": "23c6019f2e6fa56eb8872ecf8d9d1e4b2ebf3c087fb5275257ea07602d2a38b6",
+        "shards": [],
+        "tested": "granite-4.0-h-small"
+      },
+      "runtime": {
+        "backend": "Vulkan",
+        "engine": "llama.cpp",
+        "version": "b12556-50518b64c"
+      },
+      "section_manifest_sha256": "d0e24b6889ccb6ef3db40c82a4494ca1b2dbcaef26b7126ef93f5b1ca93208a4",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "99ff00160714779385885a22894100559db5937280779ed1851f3a5766d1d992"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "23c6019f2e6fa56eb8872ecf8d9d1e4b2ebf3c087fb5275257ea07602d2a38b6",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "granite-4.0-h-small-r9700-vulkan-batch13-not-configurable-2026-12-15",
+          "reasoning": {
+            "arm": "NOT_CONFIGURABLE",
+            "controls": {}
+          },
+          "runtime": {
+            "backend": "Vulkan",
+            "engine": "llama.cpp",
+            "version": "b12556-50518b64c"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 1.0,
+            "top_k": 20,
+            "top_p": 0.95
+          },
+          "serve_model_id": "granite-4.0-h-small-Q4_K_M",
+          "template_sha256": "9524df67b77a7b25a2dfee898f75b316a157eb9d855b51e32aeac79d7c8a83ce"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "FAIL",
+        "context-multidocument-v3-8192-seed-42": "PASS"
+      },
+      "counts": {
+        "PASS": 7,
+        "FAIL": 1,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "375a72fabe2997254d27fa2538aabb5be475e2f6",
+      "source_path": "models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/website-publication.json",
+      "source_sha256": "5898c51ddf9a45b3096079207e0f2d1b4490c4b3e08b9449768a42d83b39bd8d",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/website-publication.json"
+    },
+    {
+      "name": "Ministral 3 8B Instruct 2512",
+      "model_id": "ministral-3-8b-instruct-2512",
+      "event_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+      "date": "2026-12-14",
+      "profile_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14",
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "Q5_K_M",
+        "revision": "0102285ad796bd99af90f58de616092e5630e970",
+        "sha256": "7a5454127ec772e2389f0e71a77fedb88b83d4366d8a69facd0cfd0898f04d35",
+        "shards": [],
+        "tested": "ministral-3-8b-instruct-2512"
+      },
+      "runtime": {
+        "backend": "CUDA",
+        "engine": "llama.cpp",
+        "version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7"
+      },
+      "section_manifest_sha256": "ef85d2c8779ab72ac187a0d2ee2fa41d0497c165cb638fafa51c9bce3e68919e",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "99ff00160714779385885a22894100559db5937280779ed1851f3a5766d1d992"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "7a5454127ec772e2389f0e71a77fedb88b83d4366d8a69facd0cfd0898f04d35",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14",
+          "reasoning": {
+            "arm": "NOT_CONFIGURABLE",
+            "controls": {}
+          },
+          "runtime": {
+            "backend": "CUDA",
+            "engine": "llama.cpp",
+            "version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 0.2,
+            "top_k": 20,
+            "top_p": 0.95
+          },
+          "serve_model_id": "Ministral-3-8B-Instruct-2512-Q5_K_M",
+          "template_sha256": "54d75870b562f77f1cb0fc11164477fe1fd17628a4227b4e302335cfc3b2ef8b"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "FAIL",
+        "context-multidocument-v3-8192-seed-42": "FAIL"
+      },
+      "counts": {
+        "PASS": 6,
+        "FAIL": 2,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "ac532f8df894649766645f98877f90a0bad23ede",
+      "source_path": "models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/website-publication.json",
+      "source_sha256": "8704020c80a544100be3a4aaa64072922f2347ccf110828ba99c5a7178ada53f",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/ac532f8df894649766645f98877f90a0bad23ede/models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/website-publication.json"
+    },
+    {
+      "name": "Mistral 5 Nano Preview",
+      "model_id": "nemochonk-nano-95b-a7b-preview",
+      "event_id": "nemochonk-nano-r9700-vulkan-ordinary",
+      "date": "2026-12-20",
+      "profile_id": "nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20",
+      "hardware": "AMD Radeon AI PRO R9700",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "UD-IQ2_XXS",
+        "revision": "230bd63684ec5070de38c6feecec8ce2767de429",
+        "sha256": "72a642e0b534291b6af359d08813d31d674d33cd0c5312ee035c0dc081b55839",
+        "shards": [],
+        "tested": "nemochonk-nano-95b-a7b-preview"
+      },
+      "runtime": {
+        "backend": "Vulkan",
+        "engine": "llama.cpp",
+        "version": "b0-b4db4ebf88c515e9d525c4065748741e0912e829"
+      },
+      "section_manifest_sha256": "9641e3967c1818147ccababe5c219d11a01e7bc1892ed848b27488ed4e4f9db5",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "e6bf1f1bc96856c1c27cbc12c9b7184bd9203aefc62ff05a10c67786bf8e4073"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "72a642e0b534291b6af359d08813d31d674d33cd0c5312ee035c0dc081b55839",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20",
+          "reasoning": {
+            "arm": "ON",
+            "controls": {
+              "reasoning_effort": "low"
+            },
+            "controls_contrast": {
+              "reasoning_effort": "high"
+            }
+          },
+          "runtime": {
+            "backend": "Vulkan",
+            "engine": "llama.cpp",
+            "version": "b0-b4db4ebf88c515e9d525c4065748741e0912e829"
+          },
+          "sampling": {
+            "min_p": 0.005,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 1.0,
+            "top_k": 40,
+            "top_p": 1.0
+          },
+          "serve_model_id": "NemoChonk-Nano-95B-A7B-Preview-UD-IQ2_XXS",
+          "template_sha256": "2e7b386713407a4fb5788e7c80d6b582d8d365e8b15d4c6dd27cc9fcd56aea32"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "PASS",
+        "context-multidocument-v3-8192-seed-42": "PASS"
+      },
+      "counts": {
+        "PASS": 8,
+        "FAIL": 0,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "e6bf68a4e863add99dcce782c21d0a95fa66101b",
+      "source_path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/website-publication.json",
+      "source_sha256": "3587997447ed3350d4e9673abee65f907a308fb98235b44760cd5e720cd20b0b",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/e6bf68a4e863add99dcce782c21d0a95fa66101b/models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/website-publication.json"
+    },
+    {
+      "name": "Muse Glimmer 1.5-30B",
+      "model_id": "muse-glimmer-1.5-30b",
+      "event_id": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+      "date": "2026-12-19",
+      "profile_id": "muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19",
+      "hardware": "AMD Radeon AI PRO R9700",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "Q4_K",
+        "revision": "916bf4e6737f6e99751310a7d4c569f21da516aa",
+        "sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+        "shards": [],
+        "tested": "muse-glimmer-1.5-30b"
+      },
+      "runtime": {
+        "backend": "Vulkan",
+        "engine": "llama.cpp",
+        "version": "b0-b4db4ebf88c515e9d525c4065748741e0912e829"
+      },
+      "section_manifest_sha256": "374e914841b09c33a33824ee984aa9fa17849c584886ff6db2f488bd063285c2",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "e6bf1f1bc96856c1c27cbc12c9b7184bd9203aefc62ff05a10c67786bf8e4073"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19",
+          "reasoning": {
+            "arm": "ON",
+            "controls": {
+              "reasoning_effort": "high"
+            },
+            "controls_contrast": {
+              "reasoning_effort": "medium"
+            }
+          },
+          "runtime": {
+            "backend": "Vulkan",
+            "engine": "llama.cpp",
+            "version": "b0-b4db4ebf88c515e9d525c4065748741e0912e829"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 1.0,
+            "top_k": 64,
+            "top_p": 0.95
+          },
+          "serve_model_id": "Muse-Glimmer-1.5-30B-INT4-Q4_K",
+          "template_sha256": "fb02e9ce1074e9028d07cb2f7561e61dc98f7dfb1e1e100f6b7480eb0bb5a993"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "BUDGET_LIMITED",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "BUDGET_LIMITED",
+        "context-family-a-v3-8192-seed-42": "BUDGET_LIMITED",
+        "context-multidocument-v3-6144-seed-42": "PASS",
+        "context-multidocument-v3-8192-seed-42": "PASS"
+      },
+      "counts": {
+        "PASS": 5,
+        "FAIL": 0,
+        "BUDGET_LIMITED": 3
+      },
+      "source_commit": "bc110302c25369ba2882ffed40390ed921e6d535",
+      "source_path": "models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/website-publication.json",
+      "source_sha256": "51354c217b6848832b8fda3169fa932dc50e444401c30087f200479171d247b8",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/bc110302c25369ba2882ffed40390ed921e6d535/models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/website-publication.json"
+    },
+    {
+      "name": "Nanbeige4.3-3B",
+      "model_id": "nanbeige4.3-3b",
+      "event_id": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
+      "date": "2026-12-16",
+      "profile_id": "nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16",
+      "hardware": "NVIDIA GeForce RTX 2060 SUPER",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "Q4_K_M",
+        "revision": "fe50591c889c2beeb957f0bc39a9bec23783846f",
+        "sha256": "13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8",
+        "shards": [],
+        "tested": "nanbeige4.3-3b"
+      },
+      "runtime": {
+        "backend": "CUDA",
+        "engine": "llama.cpp",
+        "version": "b0-unknown-b13006-0379ee269bce6accf30c7f09a2eb81d1ecf21ddf-sm75"
+      },
+      "section_manifest_sha256": "9ffd5303d24d08a5d575f98bca46a2cff12cf9b78e9f84778f9e09b687fd484e",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "e6bf1f1bc96856c1c27cbc12c9b7184bd9203aefc62ff05a10c67786bf8e4073"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16",
+          "reasoning": {
+            "arm": "OFF",
+            "controls": {
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "controls_contrast": {
+              "chat_template_kwargs": {
+                "enable_thinking": true
+              }
+            }
+          },
+          "runtime": {
+            "backend": "CUDA",
+            "engine": "llama.cpp",
+            "version": "b0-unknown-b13006-0379ee269bce6accf30c7f09a2eb81d1ecf21ddf-sm75"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 0.6,
+            "top_k": 20,
+            "top_p": 0.95
+          },
+          "serve_model_id": "nanbeige-2060",
+          "template_sha256": "4a350a1ea24800e2d198557304bbd1c5bc83feecadf8252e7800df87eb050d0d"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "FAIL",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "FAIL",
+        "context-multidocument-v3-8192-seed-42": "FAIL"
+      },
+      "counts": {
+        "PASS": 5,
+        "FAIL": 3,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "5841d22c0ba0fbed218afe67a4ae7fcfd839fca9",
+      "source_path": "models/nanbeige4.3-3b/events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16/website-publication.json",
+      "source_sha256": "b153aa398bd2fd06132d9673319cc8925d1f81b82cd87beee6892cf57bb69f54",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/5841d22c0ba0fbed218afe67a4ae7fcfd839fca9/models/nanbeige4.3-3b/events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16/website-publication.json"
+    },
+    {
+      "name": "NVIDIA Nemotron Cascade-3-30B-A3B",
+      "model_id": "nemotron-labs-cascade-3-30b-a3b",
+      "event_id": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+      "date": "2026-12-19",
+      "profile_id": "nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19",
+      "hardware": "AMD Radeon AI PRO R9700",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "Q4_K_M",
+        "revision": "9f05e941b64ea074ffef4bc4db71739ec5228a4d",
+        "sha256": "bfd84c35ff27b8e539d92d7bc4af7541cf7aa506c1df13bf4ba03d75b930f7ec",
+        "shards": [],
+        "tested": "nemotron-labs-cascade-3-30b-a3b"
+      },
+      "runtime": {
+        "backend": "Vulkan",
+        "engine": "llama.cpp",
+        "version": "b0-b4db4ebf88c515e9d525c4065748741e0912e829"
+      },
+      "section_manifest_sha256": "04b139dd1f894247bfecd1eea1f6e987857a4de28c5816b882f180e1da7ec379",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "e6bf1f1bc96856c1c27cbc12c9b7184bd9203aefc62ff05a10c67786bf8e4073"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "bfd84c35ff27b8e539d92d7bc4af7541cf7aa506c1df13bf4ba03d75b930f7ec",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19",
+          "reasoning": {
+            "arm": "ON",
+            "controls": {
+              "chat_template_kwargs": {
+                "enable_thinking": true
+              }
+            },
+            "controls_contrast": {
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            }
+          },
+          "runtime": {
+            "backend": "Vulkan",
+            "engine": "llama.cpp",
+            "version": "b0-b4db4ebf88c515e9d525c4065748741e0912e829"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 1.0,
+            "top_k": 0,
+            "top_p": 0.95
+          },
+          "serve_model_id": "cascade-3-Q4_K_M",
+          "template_sha256": "86775a351c546cdc86ed2125c263aefe6decf74be0c5643f05832acb3625583e"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "FAIL",
+        "context-multidocument-v3-8192-seed-42": "FAIL"
+      },
+      "counts": {
+        "PASS": 6,
+        "FAIL": 2,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "dc30d5c379bf606b7fd4cb479fee4a32f7951d4d",
+      "source_path": "models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/website-publication.json",
+      "source_sha256": "715c035bfa3303df8e7a219851ecf6c3a524dc0603b0e35f43a5e6ea9aee0d7e",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/dc30d5c379bf606b7fd4cb479fee4a32f7951d4d/models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/website-publication.json"
+    },
+    {
+      "name": "Qwen3-4B",
+      "model_id": "qwen3-4b",
+      "event_id": "qwen3-4b-rtx5070-cuda-batch12-cont",
+      "date": "2026-12-14",
+      "profile_id": "qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14",
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "Q5_K_M",
+        "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+        "sha256": "aca596860e8cb40af6539e3f2ea40df305f42515deac56d49c08d39a02e6533f",
+        "shards": [],
+        "tested": "qwen3-4b"
+      },
+      "runtime": {
+        "backend": "CUDA",
+        "engine": "llama.cpp",
+        "version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7"
+      },
+      "section_manifest_sha256": "b28c100704f0dccf000d9bdeff0ce0f20c3478fb31317269306d6497366f3497",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "f444f434c7321f7fa498bcd9e57fc8e7e81b07468b2b8faac89f1123b14c81b5"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "aca596860e8cb40af6539e3f2ea40df305f42515deac56d49c08d39a02e6533f",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14",
+          "reasoning": {
+            "arm": "OFF",
+            "controls": {
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "controls_contrast": {
+              "chat_template_kwargs": {
+                "enable_thinking": true
+              }
+            }
+          },
+          "runtime": {
+            "backend": "CUDA",
+            "engine": "llama.cpp",
+            "version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 0.2,
+            "top_k": 20,
+            "top_p": 0.95
+          },
+          "serve_model_id": "Qwen3-4B-Q5_K_M",
+          "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "FAIL",
+        "context-multidocument-v3-8192-seed-42": "FAIL"
+      },
+      "counts": {
+        "PASS": 6,
+        "FAIL": 2,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+      "source_path": "models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/website-publication.json",
+      "source_sha256": "567c93a7c631d139e73baebeefc6b383a71eec894de439ba2f3e0468fe59cec4",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/website-publication.json"
+    },
+    {
+      "name": "Qwen3-8B",
+      "model_id": "qwen3-8b",
+      "event_id": "qwen3-8b-rtx5070-cuda-batch14",
+      "date": "2026-12-15",
+      "profile_id": "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15",
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "Q5_K_M",
+        "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+        "sha256": "068bae163faa96ad48032daf4e071a6a28fe67d8dcc95367609c2ff165e52738",
+        "shards": [],
+        "tested": "qwen3-8b"
+      },
+      "runtime": {
+        "backend": "CUDA",
+        "engine": "llama.cpp",
+        "version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7"
+      },
+      "section_manifest_sha256": "f9715264125bb9338d8213f2275bb4606d4d973530df7a12c67642c4eba467a0",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "99ff00160714779385885a22894100559db5937280779ed1851f3a5766d1d992"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "068bae163faa96ad48032daf4e071a6a28fe67d8dcc95367609c2ff165e52738",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15",
+          "reasoning": {
+            "arm": "OFF",
+            "controls": {
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "controls_contrast": {
+              "chat_template_kwargs": {
+                "enable_thinking": true
+              }
+            }
+          },
+          "runtime": {
+            "backend": "CUDA",
+            "engine": "llama.cpp",
+            "version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8
+          },
+          "serve_model_id": "Qwen3-8B-Q5_K_M",
+          "template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "FAIL",
+        "context-family-a-v3-3072-seed-42": "FAIL",
+        "context-family-a-v3-4096-seed-314159": "FAIL",
+        "context-family-a-v3-4096-seed-42": "FAIL",
+        "context-family-a-v3-8192-seed-314159": "FAIL",
+        "context-family-a-v3-8192-seed-42": "FAIL",
+        "context-multidocument-v3-6144-seed-42": "FAIL",
+        "context-multidocument-v3-8192-seed-42": "FAIL"
+      },
+      "counts": {
+        "PASS": 0,
+        "FAIL": 8,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "3d54556a8c79836a86bc0587959c5e64873b22a4",
+      "source_path": "models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/website-publication.json",
+      "source_sha256": "0fe25054b735c399dcde3c02a50209cc6f21f4be6495fa6c79eebbe07f37b39c",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/website-publication.json"
+    },
+    {
+      "name": "Qwen3.5-4B",
+      "model_id": "qwen35-4b",
+      "event_id": "qwen3-5-4b-rtx5070-cuda-batch15",
+      "date": "2026-12-16",
+      "profile_id": "qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16",
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "Q4_K_M",
+        "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+        "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+        "shards": [],
+        "tested": "qwen3.5-4b"
+      },
+      "runtime": {
+        "backend": "CUDA",
+        "engine": "llama.cpp",
+        "version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7"
+      },
+      "section_manifest_sha256": "49a274db7cfdeb3d04c35bb20a1efe7e005ac23874a5831d2b41424530358464",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "e6bf1f1bc96856c1c27cbc12c9b7184bd9203aefc62ff05a10c67786bf8e4073"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16",
+          "reasoning": {
+            "arm": "OFF",
+            "controls": {
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "controls_contrast": {
+              "chat_template_kwargs": {
+                "enable_thinking": true
+              }
+            }
+          },
+          "runtime": {
+            "backend": "CUDA",
+            "engine": "llama.cpp",
+            "version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 1.5,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8
+          },
+          "serve_model_id": "Qwen3.5-4B-Q4_K_M",
+          "template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "PASS",
+        "context-multidocument-v3-8192-seed-42": "PASS"
+      },
+      "counts": {
+        "PASS": 8,
+        "FAIL": 0,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027",
+      "source_path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication-registry.json",
+      "source_sha256": "c55272daec19fb894731d20eea0d7a8fa2b1d5281b3c26cde588430c4a48bc7f",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/3c896886bb11b1ecb570ec0a74c7cb33e7822027/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication-registry.json"
+    },
+    {
+      "name": "Qwen3.5-9B",
+      "model_id": "qwen35-9b",
+      "event_id": "qwen3-5-9b-r9700-vulkan-batch14",
+      "date": "2026-12-15",
+      "profile_id": "qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15",
+      "hardware": "AMD Radeon AI PRO R9700",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "BF16",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "sha256": "742ca72226b7e9856ddcd3327990b270a61913d86aaddae9a4a0878ed36505fe",
+        "shards": [],
+        "tested": "qwen3.5-9b"
+      },
+      "runtime": {
+        "backend": "Vulkan",
+        "engine": "llama.cpp",
+        "version": "b13006-0379ee269"
+      },
+      "section_manifest_sha256": "14decea22f2a87031649d026fe140cf7f7189fc7932a37472c701f4cd8a77c16",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "99ff00160714779385885a22894100559db5937280779ed1851f3a5766d1d992"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "742ca72226b7e9856ddcd3327990b270a61913d86aaddae9a4a0878ed36505fe",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15",
+          "reasoning": {
+            "arm": "OFF",
+            "controls": {
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            },
+            "controls_contrast": {
+              "chat_template_kwargs": {
+                "enable_thinking": true
+              }
+            }
+          },
+          "runtime": {
+            "backend": "Vulkan",
+            "engine": "llama.cpp",
+            "version": "b13006-0379ee269"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 1.5,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 0.7,
+            "top_k": 20,
+            "top_p": 0.8
+          },
+          "serve_model_id": "Qwen3.5-9B-BF16-llama-b13006",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "PASS",
+        "context-multidocument-v3-8192-seed-42": "PASS"
+      },
+      "counts": {
+        "PASS": 8,
+        "FAIL": 0,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "3c444ba0679c6ccd82b9fedd24fe5f72b0b0dafd",
+      "source_path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication-registry.json",
+      "source_sha256": "a3a6befe8c572471eb7cda4c0657a4c1cf506ffe8ae68b050cacf8fbd07ba82c",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/3c444ba0679c6ccd82b9fedd24fe5f72b0b0dafd/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication-registry.json"
+    },
+    {
+      "name": "Recursive Flint",
+      "model_id": "flint",
+      "event_id": "flint-r9700-vulkan-batch12-retry",
+      "date": "2026-12-13",
+      "profile_id": "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13",
+      "hardware": "AMD Radeon AI PRO R9700",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "Q4_1",
+        "revision": "9c47151036bc2c34331142dda04488bceab2bc9f",
+        "sha256": "43c07baccdba42eb7528a9630ee15699b1942c297291dc1b39a061f508ee1a4b",
+        "shards": [],
+        "tested": "flint"
+      },
+      "runtime": {
+        "backend": "Vulkan",
+        "engine": "llama.cpp",
+        "version": "b12556-50518b64c"
+      },
+      "section_manifest_sha256": "62522a531e9a4de55fb18e716307bc8824aaa236cddb4e0b8863a93356bafc3a",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "f307be33bfa95df5f325beef855fd8bafa86fd90d881132c0d8d24f3becc3a1e"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "43c07baccdba42eb7528a9630ee15699b1942c297291dc1b39a061f508ee1a4b",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13",
+          "reasoning": {
+            "arm": "NOT_CONFIGURABLE",
+            "controls": {}
+          },
+          "runtime": {
+            "backend": "Vulkan",
+            "engine": "llama.cpp",
+            "version": "b12556-50518b64c"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 1.0,
+            "top_k": 20,
+            "top_p": 0.95
+          },
+          "serve_model_id": "flint-int4-q4_1",
+          "template_sha256": "be867446158d546501ed204ea40d581ced1c93a52367bd79e1a86440d57f2931"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "PASS",
+        "context-multidocument-v3-8192-seed-42": "PASS"
+      },
+      "counts": {
+        "PASS": 8,
+        "FAIL": 0,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+      "source_path": "models/flint/events/flint-r9700-vulkan-batch12-retry/website-publication.json",
+      "source_sha256": "15bfb4f7a521af45a7e4a2fd4102fa6ac2ae816c130086cea382534d6ccd05e5",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/flint/events/flint-r9700-vulkan-batch12-retry/website-publication.json"
+    },
+    {
+      "name": "Sage-Evolve-35B",
+      "model_id": "sage-evolve-35b",
+      "event_id": "sage-evolve-35b-r9700-vulkan-batch12",
+      "date": "2026-12-13",
+      "profile_id": "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13",
+      "hardware": "AMD Radeon AI PRO R9700",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "Q4_K_M",
+        "revision": "440032e9cbe4f65a32bf8d000e265329254ab32b",
+        "sha256": "b416482542d4f8c6477869e5b9ed2c0647874826a33494481f81ff7cbaf0c974",
+        "shards": [],
+        "tested": "sage-evolve-35b"
+      },
+      "runtime": {
+        "backend": "Vulkan",
+        "engine": "llama.cpp",
+        "version": "b12556-50518b64c"
+      },
+      "section_manifest_sha256": "5b2d26267eb932f04f29fedda631a30bee0c963eb12bbd0b87e5e29c021a9de6",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "f307be33bfa95df5f325beef855fd8bafa86fd90d881132c0d8d24f3becc3a1e"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "b416482542d4f8c6477869e5b9ed2c0647874826a33494481f81ff7cbaf0c974",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13",
+          "reasoning": {
+            "arm": "ON",
+            "controls": {
+              "chat_template_kwargs": {
+                "enable_thinking": true
+              }
+            },
+            "controls_contrast": {
+              "chat_template_kwargs": {
+                "enable_thinking": false
+              }
+            }
+          },
+          "runtime": {
+            "backend": "Vulkan",
+            "engine": "llama.cpp",
+            "version": "b12556-50518b64c"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 1.0,
+            "top_k": 20,
+            "top_p": 0.95
+          },
+          "serve_model_id": "Sage-Evolve-35B-Q4_K_M",
+          "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "PASS",
+        "context-multidocument-v3-8192-seed-42": "PASS"
+      },
+      "counts": {
+        "PASS": 8,
+        "FAIL": 0,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+      "source_path": "models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/website-publication.json",
+      "source_sha256": "2bb20374413177d301d077b9e443776f56fffb303f8154ef18e20b41e9cf4561",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/website-publication.json"
+    },
+    {
+      "name": "Thinking Machines Lab Inkling 2 Mini",
+      "model_id": "inkling-2-mini",
+      "event_id": "inkling-2-mini-r9700-vulkan-batch14",
+      "date": "2026-12-15",
+      "profile_id": "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15",
+      "hardware": "AMD Radeon AI PRO R9700",
+      "artifact": {
+        "format": "GGUF",
+        "precision": "IQ4_NL",
+        "revision": "0bdc580634ceac4c4d921f452777bf44228de9af",
+        "sha256": "cbdf3fa9dc50a4124977980f37da4f1fa764b0cfe800d275cd43d26ce2a81af4",
+        "shards": [],
+        "tested": "inkling-2-mini"
+      },
+      "runtime": {
+        "backend": "Vulkan",
+        "engine": "llama.cpp",
+        "version": "b13006-0379ee269"
+      },
+      "section_manifest_sha256": "5b34ac602e83b141e55b3a6d1b8e91e50ce2b335aa10626868154a63ee52dd21",
+      "implementation_sha256": {
+        "fixtures": "eb6ab1141c937d4e2831d14d13fa29befa3e06445edc212c37a7694c03171937",
+        "source": "99ff00160714779385885a22894100559db5937280779ed1851f3a5766d1d992"
+      },
+      "context_capacity": 16384,
+      "profile_conditions": [
+        {
+          "artifact_sha256": "cbdf3fa9dc50a4124977980f37da4f1fa764b0cfe800d275cd43d26ce2a81af4",
+          "context_capacity": 16384,
+          "framework": {
+            "methodology": "model-baseline/4",
+            "version": "welp/1.0.0-alpha-m2"
+          },
+          "profile_id": "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15",
+          "reasoning": {
+            "arm": "ON",
+            "controls": {
+              "chat_template_kwargs": {
+                "reasoning_effort": "high"
+              }
+            },
+            "controls_contrast": {
+              "chat_template_kwargs": {
+                "reasoning_effort": "low"
+              }
+            }
+          },
+          "runtime": {
+            "backend": "Vulkan",
+            "engine": "llama.cpp",
+            "version": "b13006-0379ee269"
+          },
+          "sampling": {
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "seed": 42,
+            "temperature": 0.2,
+            "top_k": 20,
+            "top_p": 0.95
+          },
+          "serve_model_id": "Inkling-2-Mini-IQ4_NL",
+          "template_sha256": "a04653367fbabaf38e91c426b8572ec18b1342dee6675caa8ce9564b6877da94"
+        }
+      ],
+      "unit_results": {
+        "context-family-a-v3-3072-seed-314159": "PASS",
+        "context-family-a-v3-3072-seed-42": "PASS",
+        "context-family-a-v3-4096-seed-314159": "PASS",
+        "context-family-a-v3-4096-seed-42": "PASS",
+        "context-family-a-v3-8192-seed-314159": "PASS",
+        "context-family-a-v3-8192-seed-42": "PASS",
+        "context-multidocument-v3-6144-seed-42": "PASS",
+        "context-multidocument-v3-8192-seed-42": "PASS"
+      },
+      "counts": {
+        "PASS": 8,
+        "FAIL": 0,
+        "BUDGET_LIMITED": 0
+      },
+      "source_commit": "3d54556a8c79836a86bc0587959c5e64873b22a4",
+      "source_path": "models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/website-publication.json",
+      "source_sha256": "5decc8b3e005f53ef2b5c4358379dd77910ddcd84e2f0673e6d1159fdf60d2f5",
+      "source_url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/website-publication.json"
+    }
+  ]
+}

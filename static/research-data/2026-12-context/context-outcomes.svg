@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 206" role="img" aria-labelledby="title desc">
+<title id="title">Scored and budget-limited outcomes by practical-context task family</title>
+<desc id="desc">Family A: 74 pass, 7 fail, 3 budget-limited of 84. Multi-Document: 16 pass, 12 fail, 0 budget-limited of 28. Bars normalized to their family denominators.</desc>
+<rect width="360" height="206" rx="8" fill="#181a1d"/>
+<g font-family="IBM Plex Sans,system-ui,sans-serif" font-size="17" fill="#e6e8ea">
+<text x="14" y="31" font-weight="650">Family A · n=84</text>
+<rect x="14.0000" y="42" width="292.4762" height="23" fill="#a3c2ae" stroke="#181a1d" stroke-width="0.8"/>
+<rect x="306.4762" y="42" width="27.6667" height="23" fill="#e5a6af" stroke="#181a1d" stroke-width="0.8"/>
+<rect x="334.1429" y="42" width="11.8571" height="23" fill="#dfc294" stroke="#181a1d" stroke-width="0.8"/>
+<text x="14" y="88" font-size="16">74 pass · 7 fail · 3 limited</text>
+<text x="14" y="124" font-weight="650">Multi-Document · n=28</text>
+<rect x="14.0000" y="135" width="189.7143" height="23" fill="#a3c2ae" stroke="#181a1d" stroke-width="0.8"/>
+<rect x="203.7143" y="135" width="142.2857" height="23" fill="#e5a6af" stroke="#181a1d" stroke-width="0.8"/>
+<text x="14" y="181" font-size="16">16 pass · 12 fail · 0 limited</text>
+</g>
+</svg>
