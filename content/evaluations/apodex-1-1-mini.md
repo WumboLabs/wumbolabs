@@ -2,7 +2,7 @@
 title = "Apodex 1.1 mini"
 description = "Tested configurations, results, and original evidence for Apodex 1.1 mini."
 template = "lab_model.html"
-weight = 69
+weight = 70
 
 [extra]
 kind = "model"
@@ -173,14 +173,14 @@ Decision identical across seeds => stable FAIL. Bounded failure review: ~19 genu
 
 ###### Evidence Links
 
-- **Canonical evaluation repo:** https://github.com/WumboLabs/evaluations/tree/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/apodex-1.1-mini/profiles/apodex-1.1-mini-llamacpp-iq1m
+- **Canonical evaluation repo:** https://github.com/WumboLabs/evaluations/tree/0d0d4f66b45e8fb73e01065e987141470220e635/models/apodex-1.1-mini/profiles/apodex-1.1-mini-llamacpp-iq1m
 - **WELP protocol:** https://github.com/WumboLabs/welp
-- **Labs catalog:** https://github.com/WumboLabs/evaluations/tree/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models
+- **Labs catalog:** https://github.com/WumboLabs/evaluations/tree/0d0d4f66b45e8fb73e01065e987141470220e635/models
 - **LocalMaxxing:** Speed result SUBMITTED/APPROVED (ID `cmt9ijytg00xali017f46xk25`, 182.31 tok/s p512/n128). Benchmark suites NOT_SUBMITTED due to early WELP stop.
 
 ###### Reproduction
 
-Direct link to canonical reproduction material: [Central evidence](https://github.com/WumboLabs/evaluations/tree/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/apodex-1.1-mini/profiles/apodex-1.1-mini-llamacpp-iq1m)
+Direct link to canonical reproduction material: [Central evidence](https://github.com/WumboLabs/evaluations/tree/0d0d4f66b45e8fb73e01065e987141470220e635/models/apodex-1.1-mini/profiles/apodex-1.1-mini-llamacpp-iq1m)
 
 This Lab Record is a summary; the canonical repo is the source of truth.
 
@@ -223,7 +223,7 @@ Expand a configuration to see its settings and related events.
 - Status: current.
 - Artifact (as recorded): Apodex-1.1-mini-IQ1_M.gguf (community conversion abenzerps/Apodex-1.1-mini-GGUF @ 59afa57852525f79a9634d5f80dd639cceee572c)
 - Runtime (as recorded): llama.cpp.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/apodex-1.1-mini/profiles/apodex-1.1-mini-llamacpp-iq1m/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0d0d4f66b45e8fb73e01065e987141470220e635/models/apodex-1.1-mini/profiles/apodex-1.1-mini-llamacpp-iq1m/profile.json)
 
 Events on this configuration:
 
@@ -239,7 +239,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/apodex-1.1-mini)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0d0d4f66b45e8fb73e01065e987141470220e635/models/apodex-1.1-mini)
 
 ### Legacy provenance
 

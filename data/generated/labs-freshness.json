@@ -2,6 +2,26 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-nemochonk-nano-ud-b13735-v5-match": {
+      "file": "data/generated/evaluations-exports/nemochonk-nano-ud-b13735-v5-match.json",
+      "sha256": "10c6eec85a5f58aa9e466577e468c4aca28ca11211c6295d62cb3226e32e54ad",
+      "repo": "WumboLabs/evaluations",
+      "ref": "cc24124d764dd09c99bd4e2e5892f34cf104d426",
+      "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-ud-b13735-v5-match/website-publication.json",
+      "resolved_commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/cc24124d764dd09c99bd4e2e5892f34cf104d426/models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-ud-b13735-v5-match/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-nemochonk-nano-gsq-rco-r9700-vulkan-batch19": {
+      "file": "data/generated/evaluations-exports/nemochonk-nano-gsq-rco-r9700-vulkan-batch19.json",
+      "sha256": "6cf7d49d82a096cce0c1b28ce27560d61e5042001d459d440ae12131e806f505",
+      "repo": "WumboLabs/evaluations",
+      "ref": "cc24124d764dd09c99bd4e2e5892f34cf104d426",
+      "path": "models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19/website-publication.json",
+      "resolved_commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/cc24124d764dd09c99bd4e2e5892f34cf104d426/models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25": {
       "file": "data/generated/evaluations-exports/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25.json",
       "sha256": "8508655db65be56d95105109a5d704c8bcbde215c13f853465337eeaea47f49a",
@@ -1117,8 +1137,16 @@
       "campaign": "nanbeige43-33b-r9700-hip-on-recovery-2026-11-16"
     },
     {
+      "slug": "eval-nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+      "campaign": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19"
+    },
+    {
       "slug": "eval-nemochonk-nano-r9700-vulkan-ordinary",
       "campaign": "nemochonk-nano-r9700-vulkan-ordinary"
+    },
+    {
+      "slug": "eval-nemochonk-nano-ud-b13735-v5-match",
+      "campaign": "nemochonk-nano-ud-b13735-v5-match"
     },
     {
       "slug": "eval-nemotron-3-nano-4b-recharacterization-2026-09-11",
@@ -1294,6 +1322,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 74,
-  "model_events": 148
+  "models": 75,
+  "model_events": 150
 }

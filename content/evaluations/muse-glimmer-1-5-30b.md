@@ -2,7 +2,7 @@
 title = "Muse Glimmer 1.5-30B"
 description = "Tested configurations, results, and original evidence for Muse Glimmer 1.5-30B."
 template = "lab_model.html"
-weight = 5
+weight = 6
 
 [extra]
 kind = "model"
@@ -405,7 +405,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 64, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/muse-glimmer-1.5-30b/profiles/muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0d0d4f66b45e8fb73e01065e987141470220e635/models/muse-glimmer-1.5-30b/profiles/muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19/profile.json)
 
 Events on this configuration:
 
@@ -421,7 +421,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/muse-glimmer-1.5-30b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0d0d4f66b45e8fb73e01065e987141470220e635/models/muse-glimmer-1.5-30b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-19 Model/Core + Advanced Coding</summary>

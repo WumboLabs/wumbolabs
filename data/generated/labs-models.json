@@ -3,6 +3,24 @@
   "generated_by": "scripts/sync_labs.py (model-centric) from data/labs-registry.json",
   "models": [
     {
+      "model_id": "nemochonk-nano-95b-a7b-preview",
+      "display_name": "Mistral 5 Nano Preview",
+      "page": "/evaluations/nemochonk-nano-95b-a7b-preview/",
+      "classification": null,
+      "profile_count": 2,
+      "event_count": 2,
+      "latest_evidence_date": "2026-12-29"
+    },
+    {
+      "model_id": "nemochonk-nano-gsq-rco",
+      "display_name": "Mistral 5 Nano Preview (GSQ-RCO)",
+      "page": "/evaluations/nemochonk-nano-gsq-rco/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-27"
+    },
+    {
       "model_id": "ling-3.2-air",
       "display_name": "Ling-3.2-Air",
       "page": "/evaluations/ling-3-2-air/",
@@ -19,15 +37,6 @@
       "profile_count": 4,
       "event_count": 4,
       "latest_evidence_date": "2026-12-23"
-    },
-    {
-      "model_id": "nemochonk-nano-95b-a7b-preview",
-      "display_name": "Mistral 5 Nano Preview",
-      "page": "/evaluations/nemochonk-nano-95b-a7b-preview/",
-      "classification": null,
-      "profile_count": 1,
-      "event_count": 1,
-      "latest_evidence_date": "2026-12-20"
     },
     {
       "model_id": "nemotron-labs-cascade-3-30b-a3b",

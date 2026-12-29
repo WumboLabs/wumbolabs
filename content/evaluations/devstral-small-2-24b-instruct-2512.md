@@ -2,7 +2,7 @@
 title = "Devstral Small 2 24B"
 description = "Tested configurations, results, and original evidence for Devstral Small 2 24B."
 template = "lab_model.html"
-weight = 39
+weight = 40
 
 [extra]
 kind = "model"
@@ -394,7 +394,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.15, top_k 0, top_p 1.0.
 - Reasoning arm: NOT_CONFIGURABLE.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/devstral-small-2-24b-instruct-2512/profiles/devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0d0d4f66b45e8fb73e01065e987141470220e635/models/devstral-small-2-24b-instruct-2512/profiles/devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27/profile.json)
 
 Events on this configuration:
 
@@ -410,7 +410,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/1cb101a6a9ba144cd827c9cafb6fc18487d26914/models/devstral-small-2-24b-instruct-2512)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0d0d4f66b45e8fb73e01065e987141470220e635/models/devstral-small-2-24b-instruct-2512)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-11-27 Model/Core + Corrective Advanced Coding</summary>
