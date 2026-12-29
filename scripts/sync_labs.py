@@ -1708,6 +1708,9 @@ def selftest() -> int:
                 or unknown["hardware"]["gpu"] != "UNKNOWN"):
             failures.append("selftest: explicit registry GPU fallback did not preserve evidence precedence")
 
+        from test_methodology_render import check_methodology_rendering
+        failures.extend(check_methodology_rendering())
+
         if failures:
             print(json.dumps({"pass": False, "failures": failures}, indent=2))
             return 1
@@ -1736,6 +1739,7 @@ def selftest() -> int:
             "a newly projected central event automatically generates attributed findings, charts and configuration",
             "generated events preserve marked report geometry and visible deployment limitations",
             "explicit registry GPU fallback only replaces UNKNOWN presentation and preserves frozen export",
+            "methodology-aware Core and Text Core cards, separate workload denominators, Advanced lineage and recorded recovery strategy",
         ]}, indent=2))
         return 0
 

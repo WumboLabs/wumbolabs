@@ -758,7 +758,22 @@ def section_lines(section: dict[str, Any], measurement_anchor: str = "", opening
     elif units:
         lines.extend([f"**Workload execution: {len(units)} recorded · "
                       f"{outcome_text(unit_outcomes(units))}.** Not capability scores.", ""])
-    annotated = [u for u in units if u.get("outcome") != "PASS" or u.get("reason") or u.get("exclusion_reason")]
+    if scope := text_core_scope(section):
+        lines.extend([scope, ""])
+    if section.get("methodology") == "tool-use-advanced/2":
+        strategy_labels = {
+            "proactive_discovery": "Proactive discovery (not error-driven recovery)",
+            "error_driven_recovery": "Error-driven recovery",
+            "parallel_hedged_discovery": "Parallel hedged discovery (not error-driven recovery)",
+        }
+        strategies = ["- `{}`: {}.".format(fmt_or(u.get("unit_id")), strategy_labels[u["strategy"]])
+                      for u in units if u.get("strategy") in strategy_labels]
+        if strategies:
+            lines.extend(["**Recorded recovery strategy** (not a separate score).", "", *strategies, ""])
+    performance_ids = {o.get("unit_id") for o in section.get("performance_observations") or [] if o.get("unit_id")}
+    annotated = [u for u in units if (u.get("outcome") != "PASS" and not
+                 (u.get("outcome") == "COMPLETE" and u.get("unit_id") in performance_ids))
+                 or u.get("reason") or u.get("exclusion_reason")]
     if annotated:
         summary = Counter((u.get("outcome") or "Not recorded",
                            u.get("reason") or u.get("exclusion_reason")) for u in annotated)
@@ -959,8 +974,22 @@ _SECTION_TITLES = {
 }
 
 
+_TEXT_CORE_METHODS = {"model-baseline-text/1", "model-baseline-text/2"}
+
+
+def text_core_scope(section):
+    if section.get("section") == "baseline" and section.get("methodology") in _TEXT_CORE_METHODS:
+        return f"Text Core /{section['methodology'].rsplit('/', 1)[1]}: textual tool proxies only; native tool execution not measured."
+    origin = (section.get("advancement") or {}).get("baseline_methodology")
+    if origin == "model-baseline-text/2" and section.get("section") in {"coding", "advanced-reasoning", "advanced-long-context"}:
+        return "Advanced from Text Core (`model-baseline-text/2`); native tool support not established."
+    return ""
+
+
 def section_title(section, entry):
     name = section.get("section") or "Evaluation"
+    if name == "baseline" and section.get("methodology") in _TEXT_CORE_METHODS:
+        return "Text Core"
     if name == "coding" and "corrective" in (entry.get("event_title") or "").casefold():
         return "Corrective Advanced Coding"
     return _SECTION_TITLES.get(name, name.replace("-", " ").title())
@@ -1052,6 +1081,8 @@ def _finding_cards(entry, export, condition, profiles, *, only_lane=None):
             body = outcome_panel(unit_outcomes(units), f"{len(units)} recorded units")
         else:
             continue
+        if scope := text_core_scope(section):
+            body.extend([scope, ""])
         if limits := unit_limits(section):
             body.extend([limits + ".", ""])
         scope = condition
