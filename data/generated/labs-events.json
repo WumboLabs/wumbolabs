@@ -15,6 +15,7 @@
     "Model/Core",
     "Reasoning",
     "Runtime Performance",
+    "Text Core",
     "Tool Use"
   ],
   "event_types": {
@@ -7298,7 +7299,7 @@
       "catalog_gpu": "RTX 5070",
       "catalog_sections": [
         "Coding",
-        "Model/Core"
+        "Text Core"
       ],
       "event_date": "2026-12-29",
       "status": "NOT_ASSIGNED",
@@ -7344,7 +7345,7 @@
       "catalog_gpu": "RTX 5070",
       "catalog_sections": [
         "Coding",
-        "Model/Core"
+        "Text Core"
       ],
       "event_date": "2026-12-29",
       "status": "NOT_ASSIGNED",

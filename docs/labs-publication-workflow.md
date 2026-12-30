@@ -2,7 +2,7 @@
 
 The website is a derivative of accepted public scientific evidence, never a second
 source of model facts. The canonical operating contract lives in
-[WELP publication documentation](https://github.com/WumboLabs/welp/blob/main/docs/publication.md).
+[WELP v1.11.1 publication documentation](https://github.com/WumboLabs/welp/blob/v1.11.1/docs/publication.md).
 
 ## Four layers and scientific identity
 
@@ -186,6 +186,23 @@ Share the website model URL for ordinary discussion, central model/profile index
 for navigation, and `https://github.com/WumboLabs/evaluations/blob/FULL_SHA/PATH` for
 an exact scientific claim. Branch links are discovery, not immutable citations.
 Legacy links are historical provenance, never future publication targets.
+
+## Hosted API presentation is not publication
+
+The [Hosted API guide](https://github.com/WumboLabs/welp/blob/v1.11.1/docs/hosted-api.md)
+and [public exporter](https://github.com/WumboLabs/welp/blob/v1.11.1/welp_next/hosted_runner.py)
+define `welp.hosted-public-export/1` (`hosted-baseline/1`). This is a separate,
+held overlay, not a local section or an accepted publication envelope. Exercise
+the presentation with `python3 scripts/test_methodology_render.py` only. Never
+add synthetic fixtures to the registry, model pages or search. Authentic Hosted
+records need separate review, acceptance and authorization before registry
+integration. Do not convert a public-safe export into a publication decision.
+
+Keep API samples separate from native charts, preserve each context maximum's
+own task and band, and distinguish derived expenditure from confirmed billing.
+The tagged overlay exposes revision but not a dedicated fingerprint or raw
+qualification report. Use only exported evidence, including tool eligibility
+reasons; never fill gaps from private exchanges or a sibling profile.
 
 ## Successor WELP section exports (offline qualified)
 

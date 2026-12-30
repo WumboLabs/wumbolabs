@@ -135,6 +135,8 @@ def presentation_gpu(export, scope):
 
 def event_gpu_labels(entry, export):
     """Name what the event says, not what a sibling deployment used."""
+    if is_hosted(export):
+        return []
     gpu = (export.get("hardware") or {}).get("gpu")
     scope = entry.get("hardware") or ""
     if labels := _RECORDED_GPU_RE.findall(f"{gpu or ''} {scope}"):
@@ -945,6 +947,11 @@ def profile_condition(export, profile_id):
 
 def event_conditions(entry, export, profile, fallback):
     """Summarize only this event and its own registry profile."""
+    if is_hosted(export):
+        provider = export.get("provider") or {}
+        model = export.get("model") or {}
+        return " · ".join(("Hosted API", provider.get("name") or provider.get("id") or "UNKNOWN",
+                           model.get("requested_model_id") or "UNKNOWN"))
     artifact = export.get("artifact") or {}
     runtime = export.get("runtime") or {}
     condition = profile_condition(export, entry["profile_id"])
@@ -977,6 +984,138 @@ _SECTION_TITLES = {
 _TEXT_CORE_METHODS = {"model-baseline-text/1", "model-baseline-text/2"}
 
 
+def is_hosted(export):
+    return (export.get("schema") == "welp.hosted-public-export/1"
+            and export.get("methodology") == "hosted-baseline/1")
+
+
+def _hosted_value(value):
+    """Keep exact decimal strings and real zeros; never interpolate missing observations."""
+    if value is None or value == "":
+        return "UNKNOWN"
+    if isinstance(value, (dict, list)):
+        value = json.dumps(value, ensure_ascii=False, sort_keys=True)
+    return chart_text(value)
+
+
+def _hosted_summary(export):
+    cap = export.get("capability_totals") or {}
+    perf = export.get("performance_totals") or {}
+    passed, failed = cap.get("pass"), cap.get("fail")
+    scored = passed + failed if type(passed) is int and type(failed) is int else None
+    v = _hosted_value
+    return (f"{v(scored)} scored of {v(cap.get('capability_identities'))} capability checks: "
+            f"{v(passed)} PASS · {v(failed)} FAIL. Outside the score: "
+            f"{v(cap.get('budget_limited'))} budget-limited · {v(cap.get('indeterminate'))} indeterminate · "
+            f"{v(cap.get('invalid'))} invalid. API performance: {v(perf.get('complete'))} of "
+            f"{v(perf.get('workloads'))} workloads complete (not scored).")
+
+
+def hosted_results(export, measurement_id):
+    """Render the held v1.11.1 public overlay, not a native section or a publication receipt."""
+    v = _hosted_value
+    provider = export.get("provider") or {}
+    model = export.get("model") or {}
+    reasoning = export.get("reasoning") or {}
+    window = export.get("evaluation_window") or {}
+    usage = export.get("token_usage") or {}
+    fin = export.get("financial") or {}
+    context = export.get("context_summary") or {}
+    advancement = export.get("advancement_eligibility") or {}
+    billed = fin.get("provider_confirmed_usd") if fin.get("provider_confirmed_billing_available") is True else None
+    fingerprint = model.get("backend_fingerprint")
+    if isinstance(fingerprint, dict):
+        fingerprint = fingerprint.get("value")
+    lines = [
+        "#### Hosted API (hosted-baseline/1)", "",
+        f"<p>{v(export.get('evidence_kind'))} · {v(export.get('disposition'))}. "
+        f"Started {v(window.get('started_utc'))}; reported {v(window.get('reported_utc'))}.</p>",
+        f"<p>Provider: {v(provider.get('name'))} ({v(provider.get('id'))}). "
+        f"Requested model: {v(model.get('requested_model_id'))} ({v(model.get('model_key'))}). "
+        f"Provider-reported revision: {v(model.get('exposed_revision'))}; "
+        f"fingerprint: {v(fingerprint)}.</p>",
+        f"<p>Reasoning: {v(reasoning.get('arm'))}. Controls: {v(reasoning.get('controls'))}.</p>",
+        "<p>Backend hardware, weights, parameter count, quantization, inference engine and exact tokenizer: "
+        "UNKNOWN from API behavior. Do not pool scores with local baselines.</p>",
+        f"<p>{_hosted_summary(export)}</p>", "",
+    ]
+    category_rows = []
+    for category, counts in sorted((export.get("categories") or {}).items()):
+        if category == "performance":
+            continue
+        category_rows.append(f'<tr><th scope="row">{v(category)}</th>'
+                             f"<td>{v(counts.get('scored'))}</td><td>{v(counts.get('pass'))}</td>"
+                             f"<td>{v(counts.get('fail'))}</td><td>{v(counts.get('indeterminate'))}</td>"
+                             f"<td>{v(counts.get('budget_limited'))}</td><td>{v(counts.get('invalid'))}</td></tr>")
+    if category_rows:
+        lines.extend(["<table><thead><tr><th>Capability category</th><th>Scored</th>"
+                      "<th>PASS</th><th>FAIL</th><th>Indeterminate</th><th>Budget-limited</th>"
+                      "<th>Invalid</th></tr></thead><tbody>", *category_rows, "</tbody></table>", ""])
+    lines.extend([
+        f'<a id="{measurement_id}"></a>', "",
+        "##### API performance", "",
+        "Client-measured end-to-end (E2E) times. Effective completion throughput is derived over "
+        "the full request, not native GPU decode or prefill speed.", "",
+    ])
+    rows = []
+    for workload, record in (export.get("api_performance") or {}).items():
+        for sample in record.get("samples") or []:
+            rows.append(f"<tr><th scope=\"row\">{v(workload)} · {v(sample.get('sample'))}</th>"
+                        f"<td>{v(sample.get('end_to_end_latency_s'))}</td>"
+                        f"<td>{v(sample.get('time_to_first_reasoning_delta_s'))}</td>"
+                        f"<td>{v(sample.get('time_to_first_visible_content_s'))}</td>"
+                        f"<td>{v(sample.get('effective_completion_tps'))}</td></tr>")
+    if rows:
+        lines.extend(["<table><thead><tr><th>Workload · sample</th><th>E2E latency (s)</th>"
+                      "<th>First reasoning delta (s)</th><th>First visible content (s)</th>"
+                      "<th>Effective E2E completion (tokens/s)</th></tr></thead><tbody>",
+                      *rows, "</tbody></table>", ""])
+    else:
+        lines.extend(["API sample timings: UNKNOWN.", ""])
+    lines.extend([
+        "##### Usage and expenditure", "",
+        f"<p>Provider-reported tokens across {v(usage.get('metered_exchanges'))} metered exchanges: "
+        f"input {v(usage.get('prompt_tokens'))} (cached subset {v(usage.get('cached_tokens'))}), "
+        f"completion {v(usage.get('completion_tokens'))}, reasoning {v(usage.get('reasoning_tokens'))}. "
+        "Zero cached or reasoning totals may reflect missing reports; unreported counts are UNKNOWN.</p>",
+        f"<p>Pricing schedule: {v(fin.get('pricing_schedule_version'))}, "
+        f"effective {v(fin.get('pricing_effective_date'))} ({v(fin.get('pricing_provenance'))}). "
+        f"Reasoning billing: {v(fin.get('reasoning_billing'))}. "
+        f"Calculated expenditure (derived, not billed): USD {v(fin.get('calculated_expenditure_usd'))}. "
+        f"Provider-confirmed billing: USD {v(billed)}. Unresolved: USD {v(fin.get('unresolved_usd'))}.</p>", "",
+        "##### Practical context", "",
+        "Frozen UTF-8 byte bands. Acceptance does not prove intact input or retrieval. "
+        "The maxima are independent observations; usable context ceiling: UNKNOWN.", "",
+    ])
+    advertised = model.get("advertised_context_tokens") or {}
+    lines.append(f"<p>Advertised context (tokens): {v(advertised.get('value'))} "
+                 f"· provenance {v(advertised.get('provenance'))}. "
+                 "Not a verified usable context ceiling.</p>")
+    for label, key, field in (
+        ("Maximum accepted UTF-8 bytes", "max_accepted_utf8_input", "accepted_request_utf8_bytes"),
+        ("Maximum provider-reported input tokens", "max_provider_reported_input", "provider_reported_input_tokens"),
+    ):
+        origin = context.get(key) or {}
+        lines.append(f"<p>{label}: {v(origin.get(field))} · task {v(origin.get('unit_id'))} "
+                     f"· band {v(origin.get('band_label'))}.</p>")
+    for uid, obs in (export.get("context_observations") or {}).items():
+        lines.append(f"<p>{v(uid)} · {v(obs.get('band_label'))}: "
+                     f"{v(obs.get('accepted_request_utf8_bytes'))} accepted UTF-8 bytes; "
+                     f"{v(obs.get('provider_reported_input_tokens'))} provider-reported input tokens. "
+                     f"Transport: {v(obs.get('transport_and_context_disposition'))}; "
+                     f"integrity: {v(obs.get('input_integrity_classification'))}; "
+                     f"retrieval: {v(obs.get('scientific_retrieval_outcome'))}.</p>")
+    lines.extend(["", "##### Hosted advancement eligibility", "",
+                  "Eligibility is not execution. Hosted Advanced runners are future work. "
+                  "Tool-result correlation (`hosted-tool-correlation/1`) is behavioral only, not native render verification. "
+                  "Textual proxies alone do not qualify tool use.", ""])
+    decisions = advancement.get("decisions") or {}
+    for route in ("coding", "reasoning", "long-context", "tool-use", "agentic"):
+        decision = decisions.get(route) or {}
+        lines.append(f"<p>{route}: {v(decision.get('decision'))} · {v(decision.get('reason'))}</p>")
+    return [*lines, ""]
+
+
 def text_core_scope(section):
     if section.get("section") == "baseline" and section.get("methodology") in _TEXT_CORE_METHODS:
         return f"Text Core /{section['methodology'].rsplit('/', 1)[1]}: textual tool proxies only; native tool execution not measured."
@@ -988,6 +1127,8 @@ def text_core_scope(section):
 
 def section_title(section, entry):
     name = section.get("section") or "Evaluation"
+    if section.get("methodology") == "hosted-baseline/1":
+        return "Hosted API"
     if name == "baseline" and section.get("methodology") in _TEXT_CORE_METHODS:
         return "Text Core"
     if name == "coding" and "corrective" in (entry.get("event_title") or "").casefold():
@@ -996,6 +1137,8 @@ def section_title(section, entry):
 
 
 def event_title(entry, export):
+    if is_hosted(export):
+        return section_title(export, entry)
     sections = export.get("welp_sections") or []
     if sections:
         return " + ".join(dict.fromkeys(section_title(s, entry) for s in sections))
@@ -1026,6 +1169,8 @@ def unit_limits(section):
 
 
 def measurements_present(export):
+    if is_hosted(export):
+        return bool(export.get("api_performance"))
     return bool(export.get("performance") or any(
         s.get("performance_observations") or (s.get("performance_summary") or {}).get("workloads")
         for s in export.get("welp_sections", [])))
@@ -1055,6 +1200,12 @@ def result_card(entry, title, condition, body, target=None, *, heading_id=""):
 
 def _finding_cards(entry, export, condition, profiles, *, only_lane=None):
     cards = []
+    if is_hosted(export):
+        if only_lane in (None, "capability"):
+            body = [f"<p>{_hosted_summary(export)}</p>", ""]
+            cards.append(("capability", result_card(entry, event_title(entry, export), condition,
+                                                    body, heading_id="hosted-api-1")))
+        return cards
     for section in export.get("welp_sections") or []:
         if section.get("section") == "runtime-performance":
             continue
@@ -1100,6 +1251,8 @@ def _finding_cards(entry, export, condition, profiles, *, only_lane=None):
 
 
 def event_result_brief(entry, export, context_summary):
+    if is_hosted(export):
+        return [f"<li><strong>Hosted API:</strong> {_hosted_summary(export)}</li>"]
     lines = []
     for section in export.get("welp_sections") or []:
         title = section_title(section, entry)
@@ -1295,6 +1448,8 @@ def event_results(entry, export, narrative_body, fmt, opening_chart, model_produ
     """Render an event without replacing its authored or structured evidence."""
     lines: list[str] = []
     measurement_id = entry["event_id"] + "-measurements"
+    if is_hosted(export):
+        return hosted_results(export, measurement_id)
     perf = export.get("performance") or {}
     ctx = export.get("context") or {}
     context_graphs, plotted = context_charts(perf)
@@ -1833,6 +1988,8 @@ def render_findings_first_page(*, model, entries, entries_sorted, profile_ids,
             f"reasoning {reasoning}" if reasoning else "",
             f"{len(pevents)} event{'s' if len(pevents) != 1 else ''}",
         )))
+        if is_hosted(export):
+            summary = conditions[status_source["event_id"]]
         recommended = " · Recommended" if pid == recommended_id else ""
         lines.extend(details_block(
             f'{escape(full_name)}{recommended}<small>{escape(summary)}</small>',

@@ -683,7 +683,6 @@ def build_models_data(models: list[dict[str, Any]],
 
 
 CATALOG_SECTIONS = {
-    "baseline": "Model/Core",
     "coding": "Coding",
     "advanced-reasoning": "Reasoning",
     "advanced-long-context": "Long Context",
@@ -699,9 +698,12 @@ CATALOG_GPU_RE = re.compile(r"\b(RTX 5070|RTX 2060 SUPER|AI PRO R9700)\b")
 def catalog_evidence(entry: dict[str, Any], export: dict[str, Any]) -> tuple[str, list[str]]:
     if entry["publication_state"] != "published":
         return "", []
+    if labs_findings_render.is_hosted(export):
+        return "", [labs_findings_render.section_title(export, entry)]
     sections = export.get("welp_sections") or []
-    section_labels = sorted({CATALOG_SECTIONS[s["section"]] for s in sections
-                             if s["section"] in CATALOG_SECTIONS})
+    section_labels = sorted({labs_findings_render.section_title(s, entry) if s["section"] == "baseline"
+                             else CATALOG_SECTIONS[s["section"]] for s in sections
+                             if s["section"] == "baseline" or s["section"] in CATALOG_SECTIONS})
     # Only use explicitly named hardware and do not assign one accelerator to
     # multiple deployments or a section whose profile differs from the event's.
     hardware = labs_findings_render.presentation_gpu(export, entry.get("hardware"))
@@ -1739,7 +1741,7 @@ def selftest() -> int:
             "a newly projected central event automatically generates attributed findings, charts and configuration",
             "generated events preserve marked report geometry and visible deployment limitations",
             "explicit registry GPU fallback only replaces UNKNOWN presentation and preserves frozen export",
-            "methodology-aware Core and Text Core cards, separate workload denominators, Advanced lineage and recorded recovery strategy",
+            "methodology-aware Core, Text Core and Hosted API presentation, separate workload denominators, Advanced lineage and recorded recovery strategy",
         ]}, indent=2))
         return 0
 

@@ -122,7 +122,9 @@
                     <ul>
                       {% for event in evidence.events | filter(attribute="model_id", value=page.extra.model_id) | sort(attribute="event_date") | reverse %}
                         {% if event.public_evidence %}
-                          <li><a href="{{ event.model_url }}#{{ event.event_id }}" data-evidence-link data-gpu="{{ event.catalog_gpu }}" data-sections="{{ event.catalog_sections | join(sep='|') }}" data-type="{{ event.event_type }}">{{ event.event_title }} ({{ event.event_date }})</a></li>
+                          <li><a href="{{ event.model_url }}#{{ event.event_id }}" data-evidence-link data-gpu="{{ event.catalog_gpu }}" data-sections="{{ event.catalog_sections | join(sep='|') }}" data-type="{{ event.event_type }}">{{ event.event_title }} ({{ event.event_date }})</a>
+                            {% for family in event.catalog_sections %}{% if family in ["Model/Core", "Text Core", "Hosted API"] %}<small>{{ family }}</small>{% endif %}{% endfor %}
+                          </li>
                         {% endif %}
                       {% endfor %}
                     </ul>
