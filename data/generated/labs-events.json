@@ -30,6 +30,9 @@
     "welp-recharacterization": "WELP evaluation"
   },
   "model_hardware": {
+    "nemotron-3.5-bolt-e4b-artemis": {
+      "RTX 5070": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29"
+    },
     "nemochonk-nano-95b-a7b-preview": {
       "AI PRO R9700": "nemochonk-nano-ud-b13735-v5-match"
     },
@@ -162,7 +165,7 @@
       "AI PRO R9700": "devstral-r9700-vulkan-native-2026-11-27"
     },
     "nemotron-3.5-bolt-e4b": {
-      "RTX 5070": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27"
+      "RTX 5070": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29"
     },
     "gemma-4-31b-it": {
       "AI PRO R9700": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27"
@@ -385,6 +388,208 @@
               "AI PRO R9700"
             ],
             "configuration": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      }
+    ],
+    "nemotron-3.5-bolt-e4b": [
+      {
+        "key": "reports",
+        "label": "Original reports",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+            "label": "Original report",
+            "event": "Nemotron 3.5 Bolt E4B: NVIDIA Q4_K_M on RTX 5070",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/shared-events/bolt-e4b-artemis-text-comparison-2026-12-29/REPORT.md",
+            "label": "Original report",
+            "event": "Bolt E4B: what did Artemis compression change?",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md",
+            "label": "Original report",
+            "event": "Nemotron 3.5 Bolt E4B: Model/Core and Advanced Tool Use",
+            "date": "2026-11-27",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, reasoning OFF (thinking disabled)"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifacts",
+        "links": [
+          {
+            "url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF/blob/05bdadeeeab4678c065cf425ba7368c56f5dd224/NOTICE",
+            "label": "converter notice",
+            "event": "Nemotron 3.5 Bolt E4B: NVIDIA Q4_K_M on RTX 5070",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF/blob/05bdadeeeab4678c065cf425ba7368c56f5dd224/RESULTS.md",
+            "label": "TurinTech’s reported comparisons",
+            "event": "Bolt E4B: what did Artemis compression change?",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/tree/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be",
+            "label": "GGUF artifact",
+            "event": "Nemotron 3.5 Bolt E4B: Model/Core and Advanced Tool Use",
+            "date": "2026-11-27",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, reasoning OFF (thinking disabled)"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Nemotron 3.5 Bolt E4B: NVIDIA Q4_K_M on RTX 5070",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Nemotron 3.5 Bolt E4B: Model/Core and Advanced Tool Use",
+            "date": "2026-11-27",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, reasoning OFF (thinking disabled)"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citations",
+        "links": [
+          {
+            "url": "#bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29-citation",
+            "label": "Cite this event",
+            "event": "Nemotron 3.5 Bolt E4B: NVIDIA Q4_K_M on RTX 5070",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "#bolt-e4b-artemis-text-comparison-2026-12-29-citation",
+            "label": "Cite this event",
+            "event": "Bolt E4B: what did Artemis compression change?",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          },
+          {
+            "url": "#nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27-citation",
+            "label": "Cite this event",
+            "event": "Nemotron 3.5 Bolt E4B: Model/Core and Advanced Tool Use",
+            "date": "2026-11-27",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, reasoning OFF (thinking disabled)"
+          }
+        ]
+      }
+    ],
+    "nemotron-3.5-bolt-e4b-artemis": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+            "label": "Original report",
+            "event": "Nemotron 3.5 Bolt E4B: TurinTech Artemis Q3_K_XL on RTX 5070",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "TurinTech Artemis Q3_K_XL OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "artifacts",
+        "label": "Model artifact",
+        "links": [
+          {
+            "url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF/blob/05bdadeeeab4678c065cf425ba7368c56f5dd224/NOTICE",
+            "label": "converter notice",
+            "event": "Nemotron 3.5 Bolt E4B: TurinTech Artemis Q3_K_XL on RTX 5070",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "TurinTech Artemis Q3_K_XL OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Nemotron 3.5 Bolt E4B: TurinTech Artemis Q3_K_XL on RTX 5070",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "TurinTech Artemis Q3_K_XL OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29-citation",
+            "label": "Cite this event",
+            "event": "Nemotron 3.5 Bolt E4B: TurinTech Artemis Q3_K_XL on RTX 5070",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "TurinTech Artemis Q3_K_XL OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
           }
         ]
       }
@@ -4543,72 +4748,6 @@
         ]
       }
     ],
-    "nemotron-3.5-bolt-e4b": [
-      {
-        "key": "reports",
-        "label": "Original report",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md",
-            "label": "Original report",
-            "event": "Nemotron 3.5 Bolt E4B: Model/Core and Advanced Tool Use",
-            "date": "2026-11-27",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, reasoning OFF (thinking disabled)"
-          }
-        ]
-      },
-      {
-        "key": "artifacts",
-        "label": "Model artifact",
-        "links": [
-          {
-            "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/tree/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be",
-            "label": "GGUF artifact",
-            "event": "Nemotron 3.5 Bolt E4B: Model/Core and Advanced Tool Use",
-            "date": "2026-11-27",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, reasoning OFF (thinking disabled)"
-          }
-        ]
-      },
-      {
-        "key": "data",
-        "label": "Source data",
-        "links": [
-          {
-            "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/website-publication.json",
-            "label": "Structured evidence (JSON)",
-            "event": "Nemotron 3.5 Bolt E4B: Model/Core and Advanced Tool Use",
-            "date": "2026-11-27",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, reasoning OFF (thinking disabled)"
-          }
-        ]
-      },
-      {
-        "key": "citations",
-        "label": "Citation",
-        "links": [
-          {
-            "url": "#nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27-citation",
-            "label": "Cite this event",
-            "event": "Nemotron 3.5 Bolt E4B: Model/Core and Advanced Tool Use",
-            "date": "2026-11-27",
-            "gpu_labels": [
-              "RTX 5070"
-            ],
-            "configuration": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, reasoning OFF (thinking disabled)"
-          }
-        ]
-      }
-    ],
     "nanbeige4.2-3b": [
       {
         "key": "reports",
@@ -7139,10 +7278,151 @@
   },
   "recent_evaluations": [
     "nemochonk-nano-ud-b13735-v5-match",
-    "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
-    "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25"
+    "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29"
   ],
   "events": [
+    {
+      "event_id": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "slug": "eval-bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "model_id": "nemotron-3.5-bolt-e4b",
+      "model": "Nemotron 3.5 Bolt E4B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Nemotron 3.5 Bolt E4B: NVIDIA Q4_K_M on RTX 5070",
+      "profile_id": "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+      "profile_name": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+      "date": "2026-12-29",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 5070",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-29",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/nemotron-3-5-bolt-e4b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070"
+      ],
+      "published_date": "2026-12-29",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF/blob/05bdadeeeab4678c065cf425ba7368c56f5dd224/NOTICE",
+          "label": "converter notice"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "slug": "eval-bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "model_id": "nemotron-3.5-bolt-e4b-artemis",
+      "model": "Nemotron 3.5 Bolt E4B Artemis",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Nemotron 3.5 Bolt E4B: TurinTech Artemis Q3_K_XL on RTX 5070",
+      "profile_id": "nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29",
+      "profile_name": "TurinTech Artemis Q3_K_XL OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+      "date": "2026-12-29",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 5070",
+      "catalog_sections": [
+        "Coding",
+        "Model/Core"
+      ],
+      "event_date": "2026-12-29",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/nemotron-3-5-bolt-e4b-artemis/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070"
+      ],
+      "published_date": "2026-12-29",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF/blob/05bdadeeeab4678c065cf425ba7368c56f5dd224/NOTICE",
+          "label": "converter notice"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "bolt-e4b-artemis-text-comparison-2026-12-29",
+      "slug": "bolt-e4b-artemis-text-comparison-2026-12-29",
+      "model_id": "nemotron-3.5-bolt-e4b",
+      "model": "Nemotron 3.5 Bolt E4B",
+      "event_type": "follow-up",
+      "event_type_label": "Follow-up evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Bolt E4B: what did Artemis compression change?",
+      "profile_id": "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+      "profile_name": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+      "date": "2026-12-29",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 5070",
+      "catalog_sections": [],
+      "event_date": "2026-12-29",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": "bolt-e4b-artemis-text-comparison-2026-12-29",
+      "related_model_ids": [
+        "nemotron-3.5-bolt-e4b-artemis"
+      ],
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "headline": "Artemis saved 31.74% on disk and 168 MiB in sampled GPU occupancy. None of the earlier reasoning or reliability misses was recovered by Artemis alone.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/shared-events/bolt-e4b-artemis-text-comparison-2026-12-29/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/nemotron-3-5-bolt-e4b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070"
+      ],
+      "published_date": "2026-12-29",
+      "structured_url": "",
+      "long_report_url": "",
+      "artifacts": [
+        {
+          "url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF/blob/05bdadeeeab4678c065cf425ba7368c56f5dd224/NOTICE",
+          "label": "converter notice"
+        },
+        {
+          "url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF/blob/05bdadeeeab4678c065cf425ba7368c56f5dd224/RESULTS.md",
+          "label": "TurinTech’s reported comparisons"
+        }
+      ],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "nemochonk-nano-ud-b13735-v5-match",
       "slug": "eval-nemochonk-nano-ud-b13735-v5-match",

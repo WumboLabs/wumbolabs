@@ -668,7 +668,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.005, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 40, top_p 1.0.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0d0d4f66b45e8fb73e01065e987141470220e635/models/nemochonk-nano-95b-a7b-preview/profiles/nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/nemochonk-nano-95b-a7b-preview/profiles/nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20/profile.json)
 
 Events on this configuration:
 
@@ -691,7 +691,7 @@ Events on this configuration:
 - Sampling (as recorded): min_p 0.005, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 40, top_p 1.0.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0d0d4f66b45e8fb73e01065e987141470220e635/models/nemochonk-nano-95b-a7b-preview/profiles/nemochonk-nano-95b-a7b-preview-r9700-vulkan-b13735-on-2026-12-29/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/nemochonk-nano-95b-a7b-preview/profiles/nemochonk-nano-95b-a7b-preview-r9700-vulkan-b13735-on-2026-12-29/profile.json)
 
 Events on this configuration:
 
@@ -707,7 +707,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0d0d4f66b45e8fb73e01065e987141470220e635/models/nemochonk-nano-95b-a7b-preview)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/nemochonk-nano-95b-a7b-preview)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-29 Advanced Tool Use + Model/Core + Advanced Coding</summary>

@@ -687,6 +687,15 @@
       "http_status": 301
     },
     {
+      "old_url": "/labs/nemotron-3-5-bolt-e4b-artemis/",
+      "content_type": "model-page",
+      "model_id": "nemotron-3.5-bolt-e4b-artemis",
+      "event_id": null,
+      "new_url": "/evaluations/nemotron-3-5-bolt-e4b-artemis/",
+      "mechanism": "cloudflare-redirects",
+      "http_status": 301
+    },
+    {
       "old_url": "/labs/qwen3.8-27b/",
       "content_type": "event-url",
       "model_id": "qwen38-27b",

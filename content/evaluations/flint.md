@@ -2,7 +2,7 @@
 title = "Recursive Flint"
 description = "Tested configurations, results, and original evidence for Recursive Flint."
 template = "lab_model.html"
-weight = 15
+weight = 17
 
 [extra]
 kind = "model"
@@ -402,7 +402,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 20, top_p 0.95.
 - Reasoning arm: NOT_CONFIGURABLE.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0d0d4f66b45e8fb73e01065e987141470220e635/models/flint/profiles/flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/flint/profiles/flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13/profile.json)
 
 Events on this configuration:
 
@@ -418,7 +418,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0d0d4f66b45e8fb73e01065e987141470220e635/models/flint)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/flint)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-13 Model/Core + Advanced Coding</summary>

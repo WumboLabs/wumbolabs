@@ -2,7 +2,7 @@
 title = "MiniCPM5-2B"
 description = "Tested configurations, results, and original evidence for MiniCPM5-2B."
 template = "lab_model.html"
-weight = 64
+weight = 65
 
 [extra]
 kind = "model"
@@ -286,7 +286,7 @@ Expand a configuration to see its settings and related events.
 - Artifact (as recorded): model-00000-of-00001.safetensors (official BF16; no quantization or conversion)
 - Runtime (as recorded): vLLM 0.27.1 (g6e448d0ea), Torch 2.13.0+cu130, Transformers 5.15.0, FlashInfer 0.6.16.post3.
 - Hardware (as recorded): WumboJetsII (NVIDIA GeForce RTX 5070 12GB).
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0d0d4f66b45e8fb73e01065e987141470220e635/models/minicpm5-2b/profiles/minicpm5-2b-vllm-bf16/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/minicpm5-2b/profiles/minicpm5-2b-vllm-bf16/profile.json)
 
 Events on this configuration:
 
@@ -302,7 +302,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0d0d4f66b45e8fb73e01065e987141470220e635/models/minicpm5-2b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/minicpm5-2b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-09-10 Initial evaluation (full characterization)</summary>

@@ -2,6 +2,26 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29": {
+      "file": "data/generated/evaluations-exports/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29.json",
+      "sha256": "169d572316d25a60a52a556d63f02e9f757893294696e64c194ac8d1a195a510",
+      "repo": "WumboLabs/evaluations",
+      "ref": "6be1f879e0ff9d5f835c4d0eb061ace921523082",
+      "path": "models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+      "resolved_commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29": {
+      "file": "data/generated/evaluations-exports/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29.json",
+      "sha256": "a41df1814cc93ae975e15b66b6eba75a4dfccff5b4a120f2f51064e7c2b07f0a",
+      "repo": "WumboLabs/evaluations",
+      "ref": "6be1f879e0ff9d5f835c4d0eb061ace921523082",
+      "path": "models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+      "resolved_commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-nemochonk-nano-ud-b13735-v5-match": {
       "file": "data/generated/evaluations-exports/nemochonk-nano-ud-b13735-v5-match.json",
       "sha256": "10c6eec85a5f58aa9e466577e468c4aca28ca11211c6295d62cb3226e32e54ad",
@@ -953,6 +973,14 @@
       "campaign": "arete-27b-r9700-vulkan-batch07-2026-12-03"
     },
     {
+      "slug": "eval-bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "campaign": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29"
+    },
+    {
+      "slug": "eval-bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "campaign": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29"
+    },
+    {
       "slug": "eval-bonsai2-27b-welp-characterization-2026-09-18",
       "campaign": "bonsai-2-27b-rtx5070-welp-characterization-2026-09-18"
     },
@@ -1322,6 +1350,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 75,
-  "model_events": 150
+  "models": 76,
+  "model_events": 153
 }

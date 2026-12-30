@@ -2,7 +2,7 @@
 title = "Ministral 3 8B Instruct 2512"
 description = "Tested configurations, results, and original evidence for Ministral 3 8B Instruct 2512."
 template = "lab_model.html"
-weight = 13
+weight = 15
 
 [extra]
 kind = "model"
@@ -382,7 +382,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
 - Reasoning arm: NOT_CONFIGURABLE.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/0d0d4f66b45e8fb73e01065e987141470220e635/models/ministral-3-8b-instruct-2512/profiles/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/ministral-3-8b-instruct-2512/profiles/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14/profile.json)
 
 Events on this configuration:
 
@@ -398,7 +398,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/0d0d4f66b45e8fb73e01065e987141470220e635/models/ministral-3-8b-instruct-2512)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/ministral-3-8b-instruct-2512)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-14 Model/Core</summary>

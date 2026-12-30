@@ -12,6 +12,24 @@
       "latest_evidence_date": "2026-12-29"
     },
     {
+      "model_id": "nemotron-3.5-bolt-e4b",
+      "display_name": "Nemotron 3.5 Bolt E4B",
+      "page": "/evaluations/nemotron-3-5-bolt-e4b/",
+      "classification": null,
+      "profile_count": 3,
+      "event_count": 3,
+      "latest_evidence_date": "2026-12-29"
+    },
+    {
+      "model_id": "nemotron-3.5-bolt-e4b-artemis",
+      "display_name": "Nemotron 3.5 Bolt E4B Artemis",
+      "page": "/evaluations/nemotron-3-5-bolt-e4b-artemis/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-29"
+    },
+    {
       "model_id": "nemochonk-nano-gsq-rco",
       "display_name": "Mistral 5 Nano Preview (GSQ-RCO)",
       "page": "/evaluations/nemochonk-nano-gsq-rco/",
@@ -378,15 +396,6 @@
       "classification": null,
       "profile_count": 2,
       "event_count": 2,
-      "latest_evidence_date": "2026-11-27"
-    },
-    {
-      "model_id": "nemotron-3.5-bolt-e4b",
-      "display_name": "Nemotron 3.5 Bolt E4B",
-      "page": "/evaluations/nemotron-3-5-bolt-e4b/",
-      "classification": null,
-      "profile_count": 1,
-      "event_count": 1,
       "latest_evidence_date": "2026-11-27"
     },
     {
