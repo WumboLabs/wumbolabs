@@ -46,6 +46,8 @@ from urllib.parse import unquote, urlsplit
 
 
 from sync_labs import editorial_presentation
+from labs_findings_render import hosted_sections, hosted_section_summary, hosted_section_title
+import hosted_publication
 
 PUBLIC = Path("public")
 REGISTRY = Path("data/labs-registry.json")
@@ -546,6 +548,9 @@ def main() -> int:
             expected_search = " ".join(
                 (front.get("title") or model["display_name"], model_id, model["vendor"],
                  artifact, recommendation, context)).lower()
+            if front.get("hosted_api"):
+                expected_search += " hosted api"
+                check("Hosted API" in body, f"{model_id}: missing Hosted API catalog identity")
             actual_search = data_attr(attrs, "data-search") or ""
             check(actual_search == expected_search,
                   f"{model_id}: data-search must mirror the front-matter fields "
@@ -1034,7 +1039,10 @@ def main() -> int:
                     check_structured_evidence(label, entry, export, results, lo, hi)
                 continue
 
-            check_generated_event(label, entry, export, results, lo, hi)
+            if export.get("schema") == hosted_publication.SCHEMA:
+                check_hosted_event(label, entry, export, results, lo, hi)
+            else:
+                check_generated_event(label, entry, export, results, lo, hi)
 
     # 9. every local link in built HTML resolves, including #fragment targets
     # (redirect routes resolve through the recorded route mappings)
@@ -1197,6 +1205,32 @@ def check_timing_charts(label, export, raw):
                                              rel_tol=1e-9, abs_tol=1e-9) for y, value, _ in rows),
               f"{label}: occupied-context markers do not match their labels or axis")
     check(figures == context, f"{label}: occupied-context plots include an unsupported or missing observation")
+
+
+def check_hosted_event(label, entry, export, dom, lo, hi):
+    verification = entry.get("hosted_verification") or {}
+    raw = Path(entry["source"]["file"]).read_bytes()
+    receipt_raw = Path(verification["file"]).read_bytes()
+    receipt = json.loads(receipt_raw)
+    check(hashlib.sha256(receipt_raw).hexdigest() == verification["sha256"], f"{label}: verification pin mismatch")
+    try:
+        hosted_publication.validate(raw, receipt, entry)
+    except (ValueError, TypeError, KeyError) as exc:
+        check(False, f"{label}: Hosted publication verification: {exc}")
+    check_structured_evidence(label, entry, export, dom, lo, hi)
+    verification_url = f"https://github.com/{verification['repo']}/blob/{verification['ref']}/{verification['path']}"
+    check(any(lo <= off < hi and href == verification_url for off, href, _ in dom.links),
+          f"{label}: public verifier receipt link missing")
+    for sec in hosted_sections(export):
+        check(dom.locate(lo, hi, sec["methodology"], normalized_ok=True) is not None,
+              f"{label}: missing Hosted methodology {sec['methodology']}")
+        check(dom.locate(lo, hi, hosted_section_title(sec), normalized_ok=True) is not None,
+              f"{label}: missing section title")
+        # Check the exact summary count string, preserving per-section denominators and non-scored states.
+        check(dom.locate(lo, hi, html_unescape(hosted_section_summary(sec)), normalized_ok=True) is not None,
+              f"{label}: Hosted section counts or coverage missing")
+    check(dom.locate(lo, hi, "Backend weights, hardware, quantization", normalized_ok=True) is not None,
+          f"{label}: opaque backend boundary absent")
 
 
 def check_generated_event(label: str, entry: dict, export: dict,

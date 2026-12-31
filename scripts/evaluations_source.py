@@ -11,6 +11,8 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path, PurePosixPath
 
+import hosted_publication
+
 REPO = "WumboLabs/evaluations"
 PIN = Path("data/evaluations-source.json")
 SHA = re.compile(r"[0-9a-f]{40}")
@@ -89,6 +91,24 @@ def project(registry, pin, payloads):
             source = original["source"]
             raw = payloads[(source["commit"], source["path"])]
             rel = f"data/generated/evaluations-exports/{entry['event_id']}.json"
+            export = json.loads(raw)
+            if export.get("schema") == hosted_publication.SCHEMA:
+                verification = original.get("hosted_verification")
+                if not verification:
+                    raise ValueError("Hosted public derivative requires a pinned verification receipt")
+                verification_raw = payloads[(verification["commit"], verification["path"])]
+                if hashlib.sha256(raw).hexdigest() != source["sha256"] or \
+                        hashlib.sha256(verification_raw).hexdigest() != verification["sha256"]:
+                    raise ValueError("Hosted source or verifier receipt does not match central pin")
+                hosted_publication.validate(raw, json.loads(verification_raw), entry)
+                vrel = f"data/generated/evaluations-verifications/{entry['event_id']}.json"
+                outputs[vrel] = verification_raw
+                entry["hosted_verification"] = {
+                    "kind": "repository-cache", "repo": REPO, "ref": verification["commit"],
+                    "path": verification["path"], "sha256": verification["sha256"], "file": vrel,
+                }
+            elif original.get("hosted_verification") or str(export.get("schema")).startswith("welp.hosted-public-export/"):
+                raise ValueError("unsupported or mismatched Hosted public export")
             outputs[rel] = raw
             entry["source"] = {"kind": "repository-cache", "repo": REPO, "ref": source["commit"],
                                "path": source["path"], "sha256": source["sha256"], "file": rel}
@@ -117,7 +137,7 @@ def synchronize(base, check_only=False):
     registry = json.loads(fetch(pin["commit"], pin["path"], pin["sha256"]))
     sources = {}
     for event in registry["records"] + registry["shared_events"]:
-        for field in ("source", "body_source"):
+        for field in ("source", "body_source", "hosted_verification"):
             source = event.get(field)
             if source:
                 key = (source["commit"], source["path"])

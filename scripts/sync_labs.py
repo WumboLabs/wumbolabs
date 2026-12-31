@@ -49,6 +49,7 @@ from pathlib import Path
 from typing import Any
 
 import labs_findings_render  # findings-first Evaluation page renderer
+import hosted_publication
 
 REGISTRY_PATH = Path("data/labs-registry.json")
 EVENT_BODIES = Path("data")  # hand-authored event bodies resolve under data/
@@ -259,13 +260,20 @@ def validate_registry(registry: dict[str, Any]) -> None:
             legacy_urls[url] = slug
 
 
-def validate_export(raw: bytes, origin: str) -> dict[str, Any]:
+def validate_export(raw: bytes, origin: str, *, hosted_receipt=None, entry=None) -> dict[str, Any]:
     try:
         export = json.loads(raw.decode("utf-8"))
     except (UnicodeDecodeError, json.JSONDecodeError) as exc:
         fail(f"{origin}: export is not valid UTF-8 JSON: {exc}")
     if not isinstance(export, dict):
         fail(f"{origin}: export must be a JSON object")
+    if export.get("schema") == hosted_publication.SCHEMA:
+        if not hosted_receipt or not entry:
+            fail(f"{origin}: Hosted derivative requires pinned public verification")
+        try:
+            return hosted_publication.validate(raw, hosted_receipt, entry)
+        except (TypeError, KeyError, ValueError) as exc:
+            fail(f"{origin}: {exc}")
     if export.get("schema") != EXPORT_SCHEMA:
         fail(f"{origin}: unsupported schema {export.get('schema')!r}; expected {EXPORT_SCHEMA!r}")
     missing = [k for k in REQUIRED_EXPORT_KEYS if k not in export]
@@ -699,7 +707,7 @@ def catalog_evidence(entry: dict[str, Any], export: dict[str, Any]) -> tuple[str
     if entry["publication_state"] != "published":
         return "", []
     if labs_findings_render.is_hosted(export):
-        return "", [labs_findings_render.section_title(export, entry)]
+        return "", list(dict.fromkeys(["Hosted API", *(labs_findings_render.hosted_section_title(s) for s in labs_findings_render.hosted_sections(export) if s.get("section") != "hosted-baseline")]))
     sections = export.get("welp_sections") or []
     section_labels = sorted({labs_findings_render.section_title(s, entry) if s["section"] == "baseline"
                              else CATALOG_SECTIONS[s["section"]] for s in sections
@@ -796,6 +804,8 @@ def _model_resources(events):
             "event": title, "date": event["event_date"], "gpu_labels": event["gpu_labels"],
             "configuration": event["profile_name"],
         }
+        if "Hosted API" in event.get("catalog_sections", []):
+            scoped["hosted_api"] = True
         candidates = [
             ("reports", event["evidence_url"], "Original report"),
             ("data", event["structured_url"], "Structured evidence (JSON)"),
@@ -825,7 +835,10 @@ def build_events_data(registry: dict[str, Any], exports: dict[str, dict[str, Any
         evidence = entry.get("canonical_evidence") or {}
         hardware = entry.get("hardware")
         headline = entry.get("headline")
-        if export:
+        if export and labs_findings_render.is_hosted(export):
+            hardware = "Hosted API (backend UNKNOWN)"
+            headline = "Independent Hosted API sections; see recorded results and evaluation windows."
+        elif export:
             hw = export["hardware"]
             gpu = fmt(hw.get("gpu"))
             machine = hw.get("machine")
@@ -977,9 +990,28 @@ def run(local_exports: Path | None, check_only: bool) -> int:
         if entry.get("authoring") != "generated" and not entry.get("source"):
             continue
         raw, prov = resolve_source(entry, local_exports)
-        export = validate_export(raw, f"record {entry['slug']!r}")
+        verification = None
+        if entry.get("hosted_verification"):
+            if registry["version"] != 3 or prov.get("repo") != "WumboLabs/evaluations":
+                fail("Hosted publication requires the pinned central registry")
+            verification_raw, verification_pin = resolve_source(
+                dict(entry, source=entry["hosted_verification"]), local_exports)
+            if verification_pin.get("repo") != "WumboLabs/evaluations":
+                fail("Hosted verification requires pinned central evidence")
+            verification = json.loads(verification_raw)
+        export = validate_export(raw, f"record {entry['slug']!r}", hosted_receipt=verification, entry=entry)
+        hosted = export.get("schema") == hosted_publication.SCHEMA
+        if hosted:
+            if registry["version"] != 3 or prov.get("repo") != "WumboLabs/evaluations":
+                fail("Hosted publication requires the pinned central registry")
+            # Overlay presentation-only proof after validating frozen bytes.
+            export["website_verified_by"] = verification["verified_by"]
+            export["website_verification_url"] = (
+                f"https://github.com/WumboLabs/evaluations/blob/{verification_pin['ref']}/{verification_pin['path']}")
+        elif verification:
+            fail("Hosted verification must accompany a Hosted derivative")
         export_slug = export.get("website_record_slug")
-        if export_slug != entry["slug"]:
+        if not hosted and export_slug != entry["slug"]:
             fail(
                 f"record {entry['slug']!r}: export website_record_slug {export_slug!r} "
                 "does not match the registry slug (invalid evidence relationship)"

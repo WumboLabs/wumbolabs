@@ -17,7 +17,7 @@
   </nav>
 
   <header class="page-record-header" id="overview">
-    <p class="eyebrow">Model evaluation</p>
+    <p class="eyebrow">{% if page.extra | get(key="hosted_api", default=false) %}Hosted API evaluation{% else %}Model evaluation{% endif %}</p>
     <h1>{{ page.title }}</h1>
     <ul class="evaluation-meta">
       <li>{{ page.extra.vendor }}</li>
@@ -34,6 +34,9 @@
           {% endfor %}
         </ul>
         {% if hardware | length > 1 %}<p>Each result applies to its recorded deployment, not every GPU listed here.</p>{% endif %}
+        {% if page.extra | get(key="hosted_api", default=false) %}<p>Hosted API backend hardware is UNKNOWN; the listed accelerators apply only to local deployments.</p>{% endif %}
+      {% elif page.extra | get(key="hosted_api", default=false) %}
+        <p>Hosted API backend hardware and quantization are UNKNOWN.</p>
       {% else %}
         <p>GPU not recorded in the published evidence.</p>
       {% endif %}
@@ -58,7 +61,7 @@
                 {% for link in group.links %}
                   <li>
                     <a href="{{ link.url }}">{% if group.key == 'artifacts' %}{{ link.label }}: {% endif %}{{ link.event }}</a>
-                    <p><time datetime="{{ link.date }}">{{ link.date }}</time>{% if link.gpu_labels %} · <strong>{{ link.gpu_labels | join(sep=" / ") }}</strong>{% else %} · GPU not recorded{% endif %}{% if link.configuration %} · {{ link.configuration }}{% endif %}</p>
+                    <p><time datetime="{{ link.date }}">{{ link.date }}</time>{% if link.gpu_labels %} · <strong>{{ link.gpu_labels | join(sep=" / ") }}</strong>{% elif link | get(key="hosted_api", default=false) %} · Hosted API{% else %} · GPU not recorded{% endif %}{% if link.configuration %} · {{ link.configuration }}{% endif %}</p>
                   </li>
                 {% endfor %}
               </ul>

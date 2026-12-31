@@ -64,7 +64,12 @@ def _published_artifact(events, exports, profile, profile_id):
     for event in events:
         if event["profile_id"] != profile_id or event["publication_state"] != "published":
             continue
-        artifact = (exports.get(event["slug"]) or {}).get("artifact") or {}
+        export = exports.get(event["slug"]) or {}
+        if is_hosted(export):
+            if export.get("schema") == "welp.hosted-public-export/2":
+                return "Hosted API (artifact / quantization UNKNOWN)"
+            continue
+        artifact = export.get("artifact") or {}
         fmt = recorded(artifact.get("format"))
         precision = recorded(artifact.get("precision"))
         if precision:
@@ -178,6 +183,9 @@ def profile_short_labels(entries: list[dict[str, Any]],
                 or pevents[0].get("profile_name") or pid
             continue
         entry, export = pair
+        if export.get("schema") == "welp.hosted-public-export/2":
+            labels[pid] = event_conditions(entry, export, {}, pid)
+            continue
         artifact = export.get("artifact") or {}
         runtime = export.get("runtime") or {}
         gpu = presentation_gpu(export, entry.get("hardware")) or ""
@@ -956,7 +964,9 @@ def event_conditions(entry, export, profile, fallback):
         provider = export.get("provider") or {}
         model = export.get("model") or {}
         return " · ".join(("Hosted API", provider.get("name") or provider.get("id") or "UNKNOWN",
-                           model.get("requested_model_id") or "UNKNOWN"))
+                           model.get("requested_model_id") or "UNKNOWN",
+                           *([f"Reasoning {(export.get('reasoning') or {}).get('arm') or 'UNKNOWN'}"]
+                             if export.get("schema") == "welp.hosted-public-export/2" else [])))
     artifact = export.get("artifact") or {}
     runtime = export.get("runtime") or {}
     condition = profile_condition(export, entry["profile_id"])
@@ -990,8 +1000,35 @@ _TEXT_CORE_METHODS = {"model-baseline-text/1", "model-baseline-text/2"}
 
 
 def is_hosted(export):
-    return (export.get("schema") == "welp.hosted-public-export/1"
-            and export.get("methodology") == "hosted-baseline/1")
+    return (export.get("schema") == "welp.hosted-public-export/2"
+            or (export.get("schema") == "welp.hosted-public-export/1"
+                and export.get("methodology") == "hosted-baseline/1"))
+
+
+def hosted_sections(export):
+    if export.get("schema") == "welp.hosted-public-export/2":
+        return export.get("hosted_sections") or []
+    return [dict(export, section="hosted-baseline")]
+
+
+def hosted_section_title(section):
+    return {"hosted-baseline": "Hosted API", "hosted-advanced-coding": "Hosted Advanced Coding",
+            "hosted-advanced-reasoning": "Hosted Advanced Reasoning",
+            "hosted-advanced-long-context": "Hosted Advanced Long Context"}.get(section.get("section"), "Hosted API")
+
+
+def hosted_section_summary(section):
+    if section.get("section") == "hosted-baseline":
+        return _hosted_summary(section)
+    v = _hosted_value
+    t = section.get("totals") or {}
+    return (f"{v(t.get('scored'))} scored of {v(t.get('planned'))} tasks: "
+            f"{v(t.get('pass'))} PASS · {v(t.get('fail'))} FAIL. "
+            f"Coverage: {v(section.get('coverage_status'))}; {v(t.get('measured'))} measured. "
+            f"Outside the score: {v(t.get('budget_limited'))} BUDGET_LIMITED · "
+            f"{v(t.get('invalid'))} INVALID · {v(t.get('indeterminate'))} INDETERMINATE. "
+            f"Technical NOT_RUN: {v(t.get('not_run_technical'))}; "
+            f"estimated-headroom NOT_RUN: {v(t.get('not_run_estimated_headroom'))}.")
 
 
 def _hosted_value(value):
@@ -1017,7 +1054,9 @@ def _hosted_summary(export):
 
 
 def hosted_results(export, measurement_id):
-    """Render the held v1.11.1 public overlay, not a native section or a publication receipt."""
+    """Render independent Hosted sections; export/1 is retained only for preview regressions."""
+    if export.get("schema") == "welp.hosted-public-export/2":
+        return hosted_v2_results(export, measurement_id)
     v = _hosted_value
     provider = export.get("provider") or {}
     model = export.get("model") or {}
@@ -1121,6 +1160,152 @@ def hosted_results(export, measurement_id):
     return [*lines, ""]
 
 
+def hosted_v2_results(export, measurement_id):
+    v = _hosted_value
+    p, m, r = (export.get(key) or {} for key in ("provider", "model", "reasoning"))
+    lines = [
+        "#### Hosted API evaluation", "",
+        f"<p>{v(export.get('disposition'))}. Provider: {v(p.get('name'))} ({v(p.get('id'))}); "
+        f"requested model: {v(m.get('requested_model_id'))}; returned model: {v(m.get('returned_model_id'))}. "
+        f"Reasoning: {v(r.get('arm'))}; controls: {v(r.get('controls'))}.</p>",
+        "<p>Backend weights, hardware, quantization, parameter count, inference engine and exact tokenizer: UNKNOWN "
+        "unless independently verified. Independent section results are never pooled.</p>", "",
+    ]
+    combined = export.get("export_mode") == "COMBINED_MULTI_SECTION"
+    advertised = m.get("advertised_context_tokens") or {}
+    lines.append(f"<p>Advertised context (tokens, PROVIDER_REPORTED): {v(advertised.get('value'))}; "
+                 f"provenance: {v(advertised.get('provenance'))}. "
+                 f"Provider-reported revision: {v(m.get('exposed_revision'))}; fingerprint: {v(m.get('backend_fingerprint'))}. "
+                 + ("The shared model block belongs to the first included section only; other windows are UNKNOWN here. "
+                    if combined else "") + "Not a verified usable context ceiling.</p>")
+    lines.extend(["", f'<a id="{measurement_id}"></a>', ""])
+    for sec in hosted_sections(export):
+        name = sec["section"]
+        data = sec if combined else {**export, **sec}
+        window = data.get("evaluation_window") or (export.get("evaluation_windows_by_section") or {}).get(name) or {}
+        attr = data.get("implementation_attribution") or {}
+        lines.extend([
+            f"##### {hosted_section_title(sec)} ({v(sec.get('methodology'))})", "",
+            f"<p>Profile: {v(sec.get('profile_id'))}; revision {v(sec.get('profile_revision'))}. "
+            f"Started {v(window.get('started_utc'))}; reported {v(window.get('reported_utc'))}.</p>",
+            f"<p>{hosted_section_summary(sec)}</p>", "",
+        ])
+        if name == "hosted-baseline":
+            rows = []
+            for category, counts in (sec.get("categories") or {}).items():
+                if category == "performance":
+                    continue
+                rows.append(f"<tr><th scope='row'>{v(category)}</th>" + "".join(
+                    f"<td>{v(counts.get(k))}</td>" for k in ("scored", "pass", "fail", "budget_limited", "invalid", "indeterminate")) + "</tr>")
+            if rows:
+                lines.extend(["<table><thead><tr><th>Capability category</th><th>Scored</th><th>PASS</th><th>FAIL</th>"
+                              "<th>BUDGET_LIMITED</th><th>INVALID</th><th>INDETERMINATE</th></tr></thead><tbody>",
+                              *rows, "</tbody></table>", ""])
+            lines.extend(["<p><strong>API performance:</strong> client-measured E2E latency and first output times (MEASURED); "
+                          "effective E2E completion rates (DERIVED from usage and latency), not native GPU decode or prefill.</p>"])
+            perfrows = []
+            for work, record in (data.get("api_performance") or {}).items():
+                for sample in record.get("samples") or []:
+                    perfrows.append(f"<tr><th scope='row'>{v(work)} · {v(sample.get('sample'))}</th>" + "".join(
+                        f"<td>{v(sample.get(k))}</td>" for k in ("end_to_end_latency_s", "time_to_first_reasoning_delta_s",
+                        "time_to_first_visible_content_s", "effective_completion_tps")) + "</tr>")
+            if perfrows:
+                lines.extend(["", "<table><thead><tr><th>Workload · sample</th><th>E2E latency (s)</th><th>First reasoning (s)</th>"
+                              "<th>First visible content (s)</th><th>Effective E2E completion (tokens/s)</th></tr></thead><tbody>",
+                              *perfrows, "</tbody></table>", ""])
+            else:
+                lines.append("<p>API sample timings: UNKNOWN or not disclosed.</p>")
+            context = data.get("context_summary") or {}
+            for label, key, field in (
+                ("Maximum accepted measured UTF-8 bytes", "max_accepted_utf8_input", "accepted_request_utf8_bytes"),
+                ("Maximum PROVIDER_REPORTED input tokens", "max_provider_reported_input", "provider_reported_input_tokens"),
+            ):
+                origin = context.get(key) or {}
+                lines.append(f"<p>{label}: {v(origin.get(field))} · task {v(origin.get('unit_id'))} · band {v(origin.get('band_label'))}.</p>")
+            lines.append("<p>These independent maxima may originate from different requests; acceptance does not establish intact input, retrieval or usable context ceiling.</p>")
+            for uid, obs in (data.get("context_observations") or {}).items():
+                lines.append(f"<p>{v(uid)}: {v(obs.get('accepted_request_utf8_bytes'))} accepted UTF-8 bytes; "
+                             f"{v(obs.get('provider_reported_input_tokens'))} provider-reported input tokens; "
+                             f"integrity {v(obs.get('input_integrity_classification'))}; retrieval {v(obs.get('scientific_retrieval_outcome'))}.</p>")
+            for route, decision in ((data.get("advancement_eligibility") or {}).get("decisions") or {}).items():
+                lines.append(f"<p>Advancement {v(route)}: {v(decision.get('decision'))} · {v(decision.get('reason'))}.</p>")
+            for cap, val in (data.get("capability_qualification") or {}).items():
+                lines.append(f"<p>Qualification {v(cap)}: {v(val.get('state'))} · {v(val.get('provenance'))}.</p>")
+            lines.append("<p>Hosted Advanced Tool Use and Agentic are not implemented. Textual proxies and tool selection do not prove native execution or result association.</p>")
+        if rows := sec.get("unit_outcomes"):
+            lines.extend(["", "<details><summary>Individual task outcomes</summary>", "",
+                          "<table><thead><tr><th>Task</th><th>Outcome</th><th>Reason</th></tr></thead><tbody>"])
+            for row in rows:
+                lines.append(f"<tr><th scope='row'>{v(row.get('unit_id'))}</th><td>{v(row.get('outcome'))}</td><td>{v(row.get('reason'))}</td></tr>")
+            lines.extend(["</tbody></table>", "", "</details>", ""])
+        if name == "hosted-advanced-long-context":
+            lines.append("<p>Target bands: 48 / 48 / 72 / 128 KiB; these are task geometry, not provider tokens or a verified ceiling. "
+                         "Technical infeasibility and estimated headroom are different NOT_RUN dispositions.</p>")
+        continuity = data.get("deployment_continuity") or {}
+        if continuity:
+            lines.append(f"<p>Deployment continuity: {v(continuity.get('classification'))}. {v(continuity.get('reason'))}. "
+                         f"Uncertainty disclosure required: {v(continuity.get('requires_uncertainty_disclosure'))}. "
+                         f"Warnings: {v(continuity.get('warnings'))}; legitimate section deltas: {v(continuity.get('legitimate_section_deltas'))}.</p>")
+        source = data.get("source_baseline_provenance") or {}
+        if source:
+            lines.append(f"<p>Advancement source: {v(source.get('methodology'))}; witness {v(source.get('witness_decision'))}; "
+                         f"baseline manifest SHA-256 {v(source.get('section_manifest_sha256'))}. "
+                         "Advancement does not itself disclose the source baseline.</p>")
+        usage = data.get("token_usage") or {}
+        lines.append(f"<p>PROVIDER_REPORTED usage ({v(usage.get('metered_exchanges'))} metered exchanges): input {v(usage.get('prompt_tokens'))}; "
+                     f"cached input subset {v(usage.get('cached_tokens'))}; completion {v(usage.get('completion_tokens'))}; "
+                     f"reasoning {v(usage.get('reasoning_tokens'))}. Zero aggregate optional fields may reflect unreported usage; "
+                     "missing counts are UNKNOWN.</p>")
+        fin = ((export.get("financial_by_section") or {}).get(name) if combined else export.get("financial")) or {}
+        if fin.get("disclosure_restricted"):
+            lines.append("<p>Pricing and expenditure withheld by disclosure scope.</p>")
+        elif fin:
+            billed = fin.get("provider_confirmed_usd") if fin.get("provider_confirmed_billing_available") is True else None
+            lines.append(f"<p>Pricing schedule {v(fin.get('pricing_schedule_version'))}, effective {v(fin.get('pricing_effective_date'))}; "
+                         f"source {v(fin.get('pricing_provenance'))}; reasoning billing {v(fin.get('reasoning_billing'))}. "
+                         f"Calculated expenditure (DERIVED, not billed): USD {v(fin.get('calculated_expenditure_usd'))}. "
+                         f"Provider-confirmed billing: USD {v(billed)}; unresolved: USD {v(fin.get('unresolved_usd'))}.</p>")
+            if name == "hosted-baseline":
+                lines.append(f"<p>Qualification USD {v(fin.get('qualification_expenditure_usd'))}; "
+                             f"scientific USD {v(fin.get('scientific_expenditure_usd'))}; "
+                             f"campaign total USD {v(fin.get('campaign_total_expenditure_usd'))} (not additive across these phases).</p>")
+        else:
+            lines.append("<p>Pricing and expenditure: UNKNOWN or not disclosed.</p>")
+        lines.extend(["", "<details><summary>Section provenance</summary>", "",
+                      f"<p>Fixture {v(sec.get('fixture_id'))}; SHA-256 {v(sec.get('fixture_sha256'))}; manifest SHA-256 {v(sec.get('manifest_sha256'))}.</p>",
+                      f"<p>Executed by: {v(attr.get('executed_by'))}. Scored and finalized by: {v(attr.get('scored_and_finalized_by'))}.</p>",
+                      "", "</details>", ""])
+    lines.extend(["", "##### Scientific limits and verification", "",
+                  "<p>Each section preserves its own results and evaluation window. Observed interface continuity does not verify opaque backend revision continuity.</p>"])
+    for note in export.get("limitations_and_comparability") or []:
+        lines.append(f"<p>{v(note)}</p>")
+    for item in export.get("supplemental_evidence") or []:
+        lines.append(f"<p>Supplemental evidence (does not amend original scores or qualification): {v(item.get('date'))} · {v(item.get('scope'))}: "
+                     f"{v(item.get('summary'))}; manifest SHA-256 {v(item.get('manifest_sha256'))}.</p>")
+        if item.get("calculated_expenditure_usd") is not None:
+            lines.append(f"<p>Supplemental calculated expenditure (DERIVED): USD {v(item['calculated_expenditure_usd'])}.</p>")
+    implementation = export.get("implementation_attribution") or {}
+    acceptance_records = export.get("section_acceptances") or {}
+    if not acceptance_records and export.get("scientific_acceptance"):
+        acceptance_records = {hosted_sections(export)[0]["section"]: export["scientific_acceptance"]}
+    for section, receipt in acceptance_records.items():
+        lines.append(f"<p>Scientific acceptance: {v(section)} · {v(receipt.get('schema'))} · "
+                     f"{v(receipt.get('decision'))} · reviewed {v(receipt.get('reviewed_at'))}.</p>")
+    disclosure = export.get("combined_disclosure_authorization") or export.get("disclosure_authorization") or {}
+    if disclosure:
+        lines.append(f"<p>Separate disclosure: {v(disclosure.get('schema'))} · {v(disclosure.get('decision'))}; "
+                     f"authorized {v(disclosure.get('authorized_at'))}; mode {v(disclosure.get('authorization_mode'))}. "
+                     f"Rights review: {v((disclosure.get('rights_review') or {}).get('status'))}.</p>")
+    lines.extend(["", "<details><summary>Publication verification</summary>", "",
+                  f"<p>Derivative content SHA-256 {v(export.get('derivative_content_sha256'))}; envelope SHA-256 {v(export.get('derivative_envelope_sha256'))}.</p>",
+                  f"<p>Derivative prepared by: {v(implementation.get('derivative_prepared_by'))}. Current verification implementation: "
+                  f"{v(export.get('website_verified_by'))}.</p>"])
+    if url := export.get("website_verification_url"):
+        lines.extend(["", f"[Public WELP verification receipt]({url})", ""])
+    lines.extend(["", "</details>", ""])
+    return lines
+
+
 def text_core_scope(section):
     if section.get("section") == "baseline" and section.get("methodology") in _TEXT_CORE_METHODS:
         return f"Text Core /{section['methodology'].rsplit('/', 1)[1]}: textual tool proxies only; native tool execution not measured."
@@ -1143,7 +1328,7 @@ def section_title(section, entry):
 
 def event_title(entry, export):
     if is_hosted(export):
-        return section_title(export, entry)
+        return " + ".join(hosted_section_title(sec) for sec in hosted_sections(export))
     sections = export.get("welp_sections") or []
     if sections:
         return " + ".join(dict.fromkeys(section_title(s, entry) for s in sections))
@@ -1175,7 +1360,7 @@ def unit_limits(section):
 
 def measurements_present(export):
     if is_hosted(export):
-        return bool(export.get("api_performance"))
+        return any(sec.get("api_performance") for sec in hosted_sections(export)) or bool(export.get("api_performance"))
     return bool(export.get("performance") or any(
         s.get("performance_observations") or (s.get("performance_summary") or {}).get("workloads")
         for s in export.get("welp_sections", [])))
@@ -1207,9 +1392,15 @@ def _finding_cards(entry, export, condition, profiles, *, only_lane=None):
     cards = []
     if is_hosted(export):
         if only_lane in (None, "capability"):
-            body = [f"<p>{_hosted_summary(export)}</p>", ""]
-            cards.append(("capability", result_card(entry, event_title(entry, export), condition,
-                                                    body, heading_id="hosted-api-1")))
+            for sec in hosted_sections(export):
+                body = [f"<p>{hosted_section_summary(sec)}</p>", ""]
+                if export.get("schema") == "welp.hosted-public-export/2":
+                    window = sec.get("evaluation_window") or export.get("evaluation_window") or {}
+                    body.extend([f"<p><small>Evaluation window: {_hosted_value(window.get('started_utc'))} to "
+                                 f"{_hosted_value(window.get('reported_utc'))}.</small></p>", ""])
+                heading_id = "hosted-api-1" if export.get("schema").endswith("/1") else f"{entry['event_id']}-{sec['section']}"
+                cards.append(("capability", result_card(entry, hosted_section_title(sec), condition,
+                                                        body, heading_id=heading_id)))
         return cards
     for section in export.get("welp_sections") or []:
         if section.get("section") == "runtime-performance":
@@ -1257,7 +1448,8 @@ def _finding_cards(entry, export, condition, profiles, *, only_lane=None):
 
 def event_result_brief(entry, export, context_summary):
     if is_hosted(export):
-        return [f"<li><strong>Hosted API:</strong> {_hosted_summary(export)}</li>"]
+        return [f"<li><strong>{hosted_section_title(sec)}:</strong> {hosted_section_summary(sec)}</li>"
+                for sec in hosted_sections(export)]
     lines = []
     for section in export.get("welp_sections") or []:
         title = section_title(section, entry)
@@ -1454,7 +1646,14 @@ def event_results(entry, export, narrative_body, fmt, opening_chart, model_produ
     lines: list[str] = []
     measurement_id = entry["event_id"] + "-measurements"
     if is_hosted(export):
-        return hosted_results(export, measurement_id)
+        lines = hosted_results(export, measurement_id)
+        if narrative_body is not None:
+            ev_url = (entry.get("canonical_evidence") or {}).get("url", "")
+            narrative = _demote_headings(_dedupe_report_links(narrative_body, ev_url))
+            lines.extend([*details_block("Original narrative and provenance", narrative), ""])
+        if provenance := structured_evidence(entry, export):
+            lines.extend([*provenance, ""])
+        return lines
     perf = export.get("performance") or {}
     ctx = export.get("context") or {}
     context_graphs, plotted = context_charts(perf)
@@ -1726,6 +1925,8 @@ def render_findings_first_page(*, model, entries, entries_sorted, profile_ids,
                   "[extra]", 'kind = "model"', f'model_id = "{mid}"',
                   f'vendor = {json.dumps(fmt(model.get("vendor")), ensure_ascii=False)}',
                   'findings_first = true'])
+    if any((exports.get(e["slug"]) or {}).get("schema") == "welp.hosted-public-export/2" for e in entries):
+        lines.append("hosted_api = true")
     if cls_event:
         lines.append(f'classification = "{fmt(cls_event.get("welp_status"))}"')
     if rec_event and recommended_id:
@@ -1935,10 +2136,12 @@ def render_findings_first_page(*, model, entries, entries_sorted, profile_ids,
             f"- Profile identity: `{pid}`.",
             *([f"- Status: {status}."] if status else []),
         ]
+        if is_hosted(export) and export.get("schema") == "welp.hosted-public-export/2":
+            body.append("- Hosted API (artifact / quantization UNKNOWN).")
         if registry_profile.get("deployment_topology"):
             body.append(f"- Deployment topology (as recorded): "
                         f"{registry_profile['deployment_topology']}")
-        if registry_profile.get("artifact"):
+        if registry_profile.get("artifact") and not is_hosted(export):
             body.append(f"- Artifact (as recorded): {registry_profile['artifact']}")
         artifact = (export or {}).get("artifact") or {}
         if artifact.get("revision"):
@@ -1947,7 +2150,7 @@ def render_findings_first_page(*, model, entries, entries_sorted, profile_ids,
             body.append(f"- Artifact format: {artifact['format']}.")
         runtime = (export or {}).get("runtime") or {}
         rt_engine, rt_version = _runtime_values(runtime, registry_profile)
-        if rt_engine:
+        if rt_engine and not is_hosted(export):
             body.append(f"- Runtime (as recorded): {rt_engine}"
                         + (f" {rt_version}" if rt_version else "") + ".")
         hardware = (export or {}).get("hardware") or {}
@@ -1995,6 +2198,8 @@ def render_findings_first_page(*, model, entries, entries_sorted, profile_ids,
         )))
         if is_hosted(export):
             summary = conditions[status_source["event_id"]]
+            if export.get("schema") == "welp.hosted-public-export/2":
+                summary += " · Hosted API (artifact / quantization UNKNOWN)"
         recommended = " · Recommended" if pid == recommended_id else ""
         lines.extend(details_block(
             f'{escape(full_name)}{recommended}<small>{escape(summary)}</small>',

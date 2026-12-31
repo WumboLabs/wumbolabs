@@ -2,7 +2,7 @@
 
 The website is a derivative of accepted public scientific evidence, never a second
 source of model facts. The canonical operating contract lives in
-[WELP v1.11.1 publication documentation](https://github.com/WumboLabs/welp/blob/v1.11.1/docs/publication.md).
+[WELP v1.12.0 publication documentation](https://github.com/WumboLabs/welp/blob/v1.12.0/docs/publication.md).
 
 ## Four layers and scientific identity
 
@@ -187,22 +187,52 @@ for navigation, and `https://github.com/WumboLabs/evaluations/blob/FULL_SHA/PATH
 an exact scientific claim. Branch links are discovery, not immutable citations.
 Legacy links are historical provenance, never future publication targets.
 
-## Hosted API presentation is not publication
+## Hosted API presentation and ingestion
 
-The [Hosted API guide](https://github.com/WumboLabs/welp/blob/v1.11.1/docs/hosted-api.md)
-and [public exporter](https://github.com/WumboLabs/welp/blob/v1.11.1/welp_next/hosted_runner.py)
-define `welp.hosted-public-export/1` (`hosted-baseline/1`). This is a separate,
-held overlay, not a local section or an accepted publication envelope. Exercise
-the presentation with `python3 scripts/test_methodology_render.py` only. Never
-add synthetic fixtures to the registry, model pages or search. Authentic Hosted
-records need separate review, acceptance and authorization before registry
-integration. Do not convert a public-safe export into a publication decision.
+The [WELP v1.12.0 Hosted API guide](https://github.com/WumboLabs/welp/blob/v1.12.0/docs/hosted-api.md)
+and [publication contract](https://github.com/WumboLabs/welp/blob/v1.12.0/docs/publication.md)
+define `welp.hosted-public-export/2`. It preserves separate scientific
+sections, original execution, independent verifier, per-section windows and
+financial/usage attribution. The older held export/1 format is presentation-test
+only, never production ingestion.
 
-Keep API samples separate from native charts, preserve each context maximum's
-own task and band, and distinguish derived expenditure from confirmed billing.
-The tagged overlay exposes revision but not a dedicated fingerprint or raw
-qualification report. Use only exported evidence, including tool eligibility
-reasons; never fill gaps from private exchanges or a sibling profile.
+Local LLM Testing (trusted publisher) verifies the exact derivative using WELP
+`hosted verify-derivative` with the original campaigns, scientific acceptance,
+separate disclosure authorization, rights and authorization-source evidence;
+multi-section publication needs explicit combined authorization for the exact
+sections and content. This occurs **before** a registry commit and outside the
+website checkout. Keep all private evidence and held previews out of the registry
+and deployment pipeline. Authorship/custody and owner approval are not proven
+by convenient self-generated hashes, so a successful website validation is
+not a substitute for scientific verification.
+
+Use the existing central record's `source` commit/path/SHA-256 for the **unchanged**
+PUBLICATION_READY derivative bytes. Attach `hosted_verification` with the same
+commit/path/SHA-256 pin form for the public-safe WELP verification result
+(`verified: true`, exact derivative file/content/envelope digests, disposition,
+publication state, original exporter attribution, verifier implementation and
+included section identities as emitted). Publish the associated public-safe report
+and profile metadata under the existing central identity. That record a) is a
+published event, b) has a profile identity matching one included derivative
+section, and c) retains exact provenance for all section profiles. Never insert
+local hardware/artifact values to satisfy the local schema. The website checks the
+pinned verification receipt and reconstructs the derivative content/envelope
+digests before caching, and validates again before rendering; both files are
+frozen and read from the central registry, not from private campaign paths.
+
+Combined exports supply per-section evaluation windows, financial records,
+continuity, usage, API samples and context summary if disclosed. The shared model
+block comes from the first included section; it is not an independent later-window
+advertisement or verified backend revision. Per-section advertised capacity and
+individual context observations not present in export/2 remain UNKNOWN unless
+an independently authorized, pinned public-safe report or supplemental record
+actually documents them. Scope-restricted values are never backfilled. Section
+scores are never pooled, and provider-reported tokens are distinct from measured
+UTF-8 bytes. Calculated expenditure is not provider-confirmed billing; a zero
+confirmation sentinel with absent billing confirmation is UNKNOWN.
+
+No synthetic or held fixture is included in production. No site pin changes until
+the trusted publisher finishes the separate scientific and disclosure workflow.
 
 ## Successor WELP section exports (offline qualified)
 

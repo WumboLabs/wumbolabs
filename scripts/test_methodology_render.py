@@ -152,6 +152,7 @@ def check_methodology_rendering():
         if not condition:
             failures.append("methodology presentation: " + message)
     check_hosted(check)
+    check_hosted_v2()
     for method in [f"model-baseline/{i}" for i in range(2, 7)] + [
             "model-baseline-text/1", "model-baseline-text/2", None, "unknown/1"]:
         section = baseline_fixture(method)
@@ -213,6 +214,159 @@ def check_methodology_rendering():
         check(section_title(sec, ENTRY) == "Advanced Tool Use", f"{strategy}: heading unchanged")
     return failures
 
+
+# This fixture is constructed entirely within the test harness. It exercises
+# the shape of a trusted-publisher receipt, *not* real provider authenticity.
+# Never materialize it in the production registry, search data, or pages.
+def hosted_v2_fixture():
+    import hosted_publication as hp
+    old = hosted_fixture()
+    names = list(hp.METHODS)
+    base = {k: deepcopy(old[k]) for k in ("capability_totals", "performance_totals",
+            "categories", "evaluation_window", "api_performance", "context_summary",
+            "token_usage", "advancement_eligibility")}
+    base["capability_totals"].update(indeterminate=0, invalid=0, fail=4)
+    base["section"] = names[0]
+    base["capability_qualification"] = {"tool_result_association": {"state": "INCONCLUSIVE", "provenance": "MEASURED"}}
+    sections = [base]
+    for name, planned in [(n, hp.METHODS[n][1]) for n in names[1:]]:
+        partial = name.endswith("long-context")
+        sections.append({"section": name, "coverage_status": "PARTIAL_TECHNICAL_INFEASIBLE" if partial else "COMPLETE",
+            "full_coverage": not partial, "totals": {"planned": planned, "measured": planned-int(partial),
+            "scored": planned-int(partial), "pass": planned-int(partial)-1, "fail": 1,
+            "budget_limited": 0, "invalid": 0, "indeterminate": 0,
+            "not_run_technical": int(partial), "not_run_estimated_headroom": 0},
+            "evaluation_window": {"started_utc": "2026-01-02T01:00:00Z", "reported_utc": "2026-01-02T02:00:00Z"},
+            "deployment_continuity": {"classification": "OBSERVED_INTERFACE_CONTINUITY",
+                "requires_uncertainty_disclosure": True, "reason": "Opaque revision", "warnings": []},
+            "source_baseline_provenance": {"methodology": "hosted-baseline/1", "witness_decision": "ADVANCE_ELIGIBLE",
+                "section_manifest_sha256": "1"*64},
+            "unit_outcomes": [{"unit_id": "fixture-unrun", "outcome": "NOT_RUN", "reason": "TECHNICAL_INFEASIBLE_NOT_RUN"}] if partial else []})
+    for i, sec in enumerate(sections):
+        sec.update(methodology=hp.METHODS[sec["section"]][0], profile_id=f"fixture-profile-{i}", profile_revision=1,
+                   fixture_id="synthetic-fixture", fixture_sha256=hp.FIXTURES[sec["section"]], manifest_sha256=str(i+1)*64,
+                   implementation_attribution={"executed_by": {"source_sha256": "b"*64},
+                                               "scored_and_finalized_by": {"source_sha256": "c"*64}})
+    prep = {"source_sha256": "d"*64, "fixtures_sha256": "e"*64, "attribution_class": "FIXTURE_ONLY",
+            "exporter_schema": hp.SCHEMA, "prepared_utc": "2026-01-02T03:00:00Z"}
+    export = {"schema": hp.SCHEMA, "evaluation_family": "Hosted API", "synthetic": True,
+        "evidence_kind": "SYNTHETIC_HOSTED_TEST", "disposition": "NOT_FOR_PUBLICATION",
+        "publication_state": "HELD_PRIVATE", "export_mode": "COMBINED_MULTI_SECTION",
+        "provider": old["provider"], "model": old["model"], "reasoning": old["reasoning"],
+        "included_sections": names, "baseline_included": True, "hosted_sections": sections,
+        "financial_by_section": {names[0]: old["financial"], names[1]: {"disclosure_restricted": True}},
+        "implementation_attribution": {"derivative_prepared_by": prep, "verified_by": prep},
+        "supplemental_evidence": [{"date": "2026-01-02", "scope": "Synthetic diagnostic",
+                                  "summary": "No original scores changed", "manifest_sha256": "f"*64}]}
+    return export
+
+def check_hosted_v2():
+    import hosted_publication as hp
+    import hashlib
+    import json
+    from copy import deepcopy
+    from evaluations_source import project
+    export = hosted_v2_fixture()
+    original = deepcopy(export)
+    entry = dict(ENTRY, slug="synthetic", model_id="fixture", profile_id="fixture-profile-0",
+                 authoring="generated", publication_state="evidence-pending-human-gate", event_type="initial-evaluation")
+    model = {"model_id": "fixture", "display_name": "Synthetic fixture"}
+    page = render_model_page(model, [entry], {"synthetic": export}, 1)
+    for fact in ("Hosted API (hosted-baseline/1)", "Hosted Advanced Coding (hosted-coding-advanced/1)",
+                 "Hosted Advanced Reasoning (hosted-reasoning-advanced/1)",
+                 "Hosted Advanced Long Context (hosted-long-context-advanced/1)",
+                 "56 scored of 58 capability checks", "1 of 2 workloads complete (not scored)",
+                 "3 scored of 3 tasks", "3 scored of 4 tasks", "PARTIAL_TECHNICAL_INFEASIBLE",
+                 "NOT_RUN", "TECHNICAL_INFEASIBLE_NOT_RUN", "2026-01-01T02:00:00Z", "2026-01-02T02:00:00Z",
+                 "OBSERVED_INTERFACE_CONTINUITY", "other windows are UNKNOWN", "Provider-confirmed billing: USD UNKNOWN",
+                 "Pricing and expenditure withheld", "Qualification USD UNKNOWN", "8249", "32768",
+                 "INCONCLUSIVE", "Supplemental evidence", "fixture-profile-3", "Backend weights, hardware, quantization"):
+        assert fact in page, fact
+    assert export == original
+    assert "Provider-confirmed billing: USD 0" not in page
+    assert "Runtime (as recorded)" not in page
+    # Control fixture models shape of *already verified* public receipts; no actual
+    # publication or claim of scientific validity is made. Production trust still
+    # depends on the canonical pinned central registry + WELP upstream verifier.
+    fake = deepcopy(export)
+    fake.update(synthetic=False, evidence_kind="HOSTED_API", disposition="PUBLICATION_READY",
+                publication_state="PUBLICATION_READY")
+    fake["section_acceptances"] = {}
+    for sec in fake["hosted_sections"]:
+        n = sec["section"]
+        fake["section_acceptances"][n] = {"schema": "welp-hosted-scientific-acceptance/1",
+            "decision": "HUMAN_ACCEPTED", "profile_id": sec["profile_id"], "profile_revision": sec["profile_revision"],
+            "subject": {"provider_id": fake["provider"]["id"], "model_key": fake["model"]["model_key"],
+                "requested_model_id": fake["model"]["requested_model_id"],
+                "reasoning_arm": fake["reasoning"]["arm"], "reasoning_controls": fake["reasoning"]["controls"]},
+            "accepted_sections": {
+                n: {k: sec[k] for k in ("methodology", "fixture_sha256", "manifest_sha256")}}}
+    fake["derivative_content_sha256"] = hp.content_sha(fake)
+    accs = {n: hp.sha(acc) for n, acc in fake["section_acceptances"].items()}
+    fake["combined_disclosure_authorization"] = {"schema": "welp-hosted-disclosure-authorization/1",
+        "decision": "DISCLOSURE_AUTHORIZED", "authorization_mode": "COMBINED_MULTI_SECTION",
+        "included_sections": fake["included_sections"],
+        "authorized_sections": {s["section"]: s["manifest_sha256"] for s in fake["hosted_sections"]},
+        "section_acceptance_sha256s": accs, "acceptance_receipt_sha256": hp.sha(accs),
+        "proposed_derivative_sha256": fake["derivative_content_sha256"], "authorization_source_sha256": "1"*64,
+        "rights_review": {"status": "CLEARED_WITH_RESTRICTIONS"}}
+    fake["derivative_envelope_sha256"] = hp.envelope_sha(fake)
+    raw = json.dumps(fake, sort_keys=True).encode()
+    verification = {"verified": True, "schema": hp.SCHEMA, "publication_state": "PUBLICATION_READY",
+        "disposition": "PUBLICATION_READY", "export_mode": fake["export_mode"], "included_sections": fake["included_sections"],
+        "derivative_file_sha256": hashlib.sha256(raw).hexdigest(),
+        "derivative_content_sha256": fake["derivative_content_sha256"], "derivative_envelope_sha256": fake["derivative_envelope_sha256"],
+        "original_derivative_prepared_by": fake["implementation_attribution"]["derivative_prepared_by"],
+        "verified_by": fake["implementation_attribution"]["verified_by"]}
+    pub = dict(entry, publication_state="published")
+    assert hp.validate(raw, verification, pub) == fake
+    assert catalog_evidence(pub, fake) == ("", ["Hosted API", "Hosted Advanced Coding", "Hosted Advanced Reasoning", "Hosted Advanced Long Context"])
+    failures = 0
+    for key, value in (("synthetic", True), ("publication_state", "ACCEPTED_PRIVATE"),
+                       ("combined_disclosure_authorization", None), ("derivative_content_sha256", "0"*64),
+                       ("reasoning", {"arm": "wrong"})):
+        bad = deepcopy(fake); bad[key] = value
+        try:
+            hp.validate(json.dumps(bad).encode(), verification, pub)
+        except ValueError:
+            failures += 1
+    for key, value in (("verified", False), ("derivative_file_sha256", "0"*64),
+                       ("derivative_content_sha256", "0"*64), ("derivative_envelope_sha256", "0"*64),
+                       ("included_sections", ["hosted-baseline"]),
+                       ("original_derivative_prepared_by", {}), ("verified_by", {})):
+        bad = dict(verification, **{key: value})
+        try:
+            hp.validate(raw, bad, pub)
+        except ValueError:
+            failures += 1
+    try:
+        hp.validate(raw, verification, dict(pub, profile_id="unrelated"))
+    except ValueError:
+        failures += 1
+    assert failures == 13, failures
+    # Pinned central projection is the only publication path. In-memory test only.
+    pin = {"repo": "WumboLabs/evaluations", "commit": "a"*40, "path": "registry.json", "sha256": "a"*64}
+    ev = dict(pub, canonical_evidence={"repo": pin["repo"], "commit": "a"*40, "path": "report.md"},
+        source={"commit": "a"*40, "path": "export.json", "sha256": hashlib.sha256(raw).hexdigest()})
+    receipt_bytes = json.dumps(verification).encode()
+    ev["hosted_verification"] = {"commit": "a"*40, "path": "verification.json",
+                                "sha256": hashlib.sha256(receipt_bytes).hexdigest()}
+    registry = {"schema": "wumbolabs-evaluations/1", "models": [model],
+        "profiles": [{"profile_id": pub["profile_id"], "profile_path": "profiles/fixture"}],
+        "records": [ev], "shared_events": [], "legacy_sources": [], "website_event_order": [ev["event_id"]]}
+    payloads = {("a"*40, "export.json"): raw, ("a"*40, "verification.json"): receipt_bytes}
+    projected = project(registry, pin, payloads)
+    assert projected[f"data/generated/evaluations-exports/{ev['event_id']}.json"] == raw
+    assert projected[f"data/generated/evaluations-verifications/{ev['event_id']}.json"] == receipt_bytes
+    del ev["hosted_verification"]
+    try:
+        project(registry, pin, payloads)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("projection admitted missing receipt")
+    print("PASS: Hosted export/2 independent section rendering, 13 rejection controls and immutable central projection")
+    return fake, raw, verification
 
 if __name__ == "__main__":
     errors = check_methodology_rendering()

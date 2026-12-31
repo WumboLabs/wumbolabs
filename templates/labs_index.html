@@ -99,13 +99,13 @@
               {% set practical_context = page.extra | get(key="practical_context", default="Not recorded") %}
               {% set latest_evidence_date = page.extra | get(key="latest_evidence_date", default="") %}
               {% set hardware = evidence.model_hardware | get(key=page.extra.model_id) %}
-              <tr data-evaluation-row role="row" data-model-id="{{ page.extra.model_id }}" data-model="{{ page.title | lower }}" data-producer="{{ page.extra.vendor | lower }}" data-latest-evidence="{{ latest_evidence_date }}" data-search="{{ page.title | lower }} {{ page.extra.model_id | lower }} {{ page.extra.vendor | lower }} {{ artifact | lower }} {{ recommendation | lower }} {{ practical_context | lower }}">
-                <th scope="row" role="rowheader"><a href="{{ page.permalink }}">{{ page.title }}</a><small>{{ page.extra.vendor }}</small></th>
+              <tr data-evaluation-row role="row" data-model-id="{{ page.extra.model_id }}" data-model="{{ page.title | lower }}" data-producer="{{ page.extra.vendor | lower }}" data-latest-evidence="{{ latest_evidence_date }}" data-search="{{ page.title | lower }} {{ page.extra.model_id | lower }} {{ page.extra.vendor | lower }} {{ artifact | lower }} {{ recommendation | lower }} {{ practical_context | lower }}{% if page.extra | get(key="hosted_api", default=false) %} hosted api{% endif %}">
+                <th scope="row" role="rowheader"><a href="{{ page.permalink }}">{{ page.title }}</a><small>{{ page.extra.vendor }}</small>{% if page.extra | get(key="hosted_api", default=false) %}<small>Hosted API</small>{% endif %}</th>
                 <td class="catalog-hardware" role="cell">
                   <span class="catalog-mobile-label" aria-hidden="true">Tested hardware</span>
                   {% if hardware %}
                     {% for gpu, event_id in hardware %}<strong>{{ gpu }}</strong>{% endfor %}
-                  {% else %}<span>GPU not recorded</span>{% endif %}
+                  {% elif page.extra | get(key="hosted_api", default=false) %}<span>Hosted API (backend UNKNOWN)</span>{% else %}<span>GPU not recorded</span>{% endif %}
                 </td>
                 <td class="catalog-artifact" role="cell">
                   <span class="catalog-mobile-label" aria-hidden="true">Tested artifact</span>
