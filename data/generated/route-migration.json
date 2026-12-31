@@ -732,6 +732,33 @@
       "http_status": 301
     },
     {
+      "old_url": "/labs/loyal-6gb-ptq1-0/",
+      "content_type": "model-page",
+      "model_id": "loyal-6gb-ptq1-0",
+      "event_id": null,
+      "new_url": "/evaluations/loyal-6gb-ptq1-0/",
+      "mechanism": "cloudflare-redirects",
+      "http_status": 301
+    },
+    {
+      "old_url": "/labs/atlantic-lite-4b/",
+      "content_type": "model-page",
+      "model_id": "atlantic-lite-4b",
+      "event_id": null,
+      "new_url": "/evaluations/atlantic-lite-4b/",
+      "mechanism": "cloudflare-redirects",
+      "http_status": 301
+    },
+    {
+      "old_url": "/labs/mistral-small-3-2-24b-instruct-2506/",
+      "content_type": "model-page",
+      "model_id": "mistral-small-3.2-24b-instruct-2506",
+      "event_id": null,
+      "new_url": "/evaluations/mistral-small-3-2-24b-instruct-2506/",
+      "mechanism": "cloudflare-redirects",
+      "http_status": 301
+    },
+    {
       "old_url": "/labs/qwen3.8-27b/",
       "content_type": "event-url",
       "model_id": "qwen38-27b",

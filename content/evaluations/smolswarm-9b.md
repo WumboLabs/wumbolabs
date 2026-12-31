@@ -2,7 +2,7 @@
 title = "SmolSwarm-9B"
 description = "Tested configurations, results, and original evidence for SmolSwarm-9B."
 template = "lab_model.html"
-weight = 7
+weight = 10
 
 [extra]
 kind = "model"
@@ -475,7 +475,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 128, top_p 0.99.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/smolswarm-9b/profiles/smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/smolswarm-9b/profiles/smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29/profile.json)
 
 Events on this configuration:
 
@@ -491,7 +491,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/smolswarm-9b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/smolswarm-9b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-29 Text Core + Advanced Coding</summary>
@@ -524,3 +524,4 @@ Acceptance records, source pins and provenance for the results above.
 This model appears in shared multi-model comparisons. Each report is stored once in WumboLabs/evaluations/shared-events/; the model's measured entries remain attributed to the same historical event:
 
 - [Text Core Recovery A: four deployments under model-baseline-text/2 (2026-12-29)](/evaluations/atlantic-27b-1-0#text-core-recovery-a-comparison-2026-12-29): SmolSwarm-9B passed 46/58 Text Core /2 and 2/3 Advanced Coding on RTX 5070 CUDA b13810 (reasoning OFF). [Canonical evidence / full report](https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/shared-events/text-core-recovery-a-comparison-2026-12-29/REPORT.md)
+- [Seven previously blocked local models evaluated through WELP Text Core (2026-12-30)](/evaluations/atlantic-lite-4b#seven-model-text-core-recovery-2026-12-30): SmolSwarm-9B: 46/58 Text Core; 2/3 Advanced Coding. [Canonical evidence / full report](https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/shared-events/seven-model-text-core-recovery-2026-12-30/REPORT.md)

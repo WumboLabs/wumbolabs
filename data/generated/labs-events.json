@@ -277,9 +277,214 @@
     },
     "hermes-4-14b": {
       "AI PRO R9700": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29"
+    },
+    "loyal-6gb-ptq1-0": {
+      "RTX 5070": "text-core-recovery-b-comparison-2026-12-30",
+      "RTX 2060 SUPER": "text-core-recovery-b-comparison-2026-12-30"
+    },
+    "atlantic-lite-4b": {
+      "RTX 5070": "seven-model-text-core-recovery-2026-12-30",
+      "RTX 2060 SUPER": "seven-model-text-core-recovery-2026-12-30"
+    },
+    "mistral-small-3.2-24b-instruct-2506": {
+      "AI PRO R9700": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30"
     }
   },
   "model_resources": {
+    "loyal-6gb-ptq1-0": [
+      {
+        "key": "reports",
+        "label": "Original reports",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/shared-events/text-core-recovery-b-comparison-2026-12-30/REPORT.md",
+            "label": "Original report",
+            "event": "Recovery B: coding, context and response costs on three GPUs",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "RTX 5070",
+              "RTX 2060 SUPER"
+            ],
+            "configuration": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/REPORT.md",
+            "label": "Original report",
+            "event": "Loyal 6GB 27B: PTQ1_0 on RTX 5070 12 GB / CUDA (Text Core /2)",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Loyal 6GB 27B: PTQ1_0 on RTX 5070 12 GB / CUDA (Text Core /2)",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citations",
+        "links": [
+          {
+            "url": "#text-core-recovery-b-comparison-2026-12-30-citation",
+            "label": "Cite this event",
+            "event": "Recovery B: coding, context and response costs on three GPUs",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "RTX 5070",
+              "RTX 2060 SUPER"
+            ],
+            "configuration": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA"
+          },
+          {
+            "url": "#loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30-citation",
+            "label": "Cite this event",
+            "event": "Loyal 6GB 27B: PTQ1_0 on RTX 5070 12 GB / CUDA (Text Core /2)",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA"
+          }
+        ]
+      }
+    ],
+    "atlantic-lite-4b": [
+      {
+        "key": "reports",
+        "label": "Original reports",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/shared-events/seven-model-text-core-recovery-2026-12-30/REPORT.md",
+            "label": "Original report",
+            "event": "Seven previously blocked local models evaluated through WELP Text Core",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "RTX 5070",
+              "RTX 2060 SUPER"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30/REPORT.md",
+            "label": "Original report",
+            "event": "Atlantic Lite 4B 1.0: Q4_K_M on RTX 2060 SUPER 8 GB / SM75 CUDA (Text Core /2)",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "RTX 2060 SUPER"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Atlantic Lite 4B 1.0: Q4_K_M on RTX 2060 SUPER 8 GB / SM75 CUDA (Text Core /2)",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "RTX 2060 SUPER"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citations",
+        "links": [
+          {
+            "url": "#seven-model-text-core-recovery-2026-12-30-citation",
+            "label": "Cite this event",
+            "event": "Seven previously blocked local models evaluated through WELP Text Core",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "RTX 5070",
+              "RTX 2060 SUPER"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA"
+          },
+          {
+            "url": "#atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30-citation",
+            "label": "Cite this event",
+            "event": "Atlantic Lite 4B 1.0: Q4_K_M on RTX 2060 SUPER 8 GB / SM75 CUDA (Text Core /2)",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "RTX 2060 SUPER"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA"
+          }
+        ]
+      }
+    ],
+    "mistral-small-3.2-24b-instruct-2506": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/REPORT.md",
+            "label": "Original report",
+            "event": "Mistral Small 3.2 24B Instruct 2506: Q4_K_M on Radeon AI PRO R9700 32 GB / Vulkan (Text Core /2)",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M NOT_CONFIGURABLE: llama.cpp b13735 / Radeon AI PRO R9700 32 GB / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Mistral Small 3.2 24B Instruct 2506: Q4_K_M on Radeon AI PRO R9700 32 GB / Vulkan (Text Core /2)",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M NOT_CONFIGURABLE: llama.cpp b13735 / Radeon AI PRO R9700 32 GB / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30-citation",
+            "label": "Cite this event",
+            "event": "Mistral Small 3.2 24B Instruct 2506: Q4_K_M on Radeon AI PRO R9700 32 GB / Vulkan (Text Core /2)",
+            "date": "2026-12-30",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M NOT_CONFIGURABLE: llama.cpp b13735 / Radeon AI PRO R9700 32 GB / Vulkan"
+          }
+        ]
+      }
+    ],
     "atlantic-27b-1.0": [
       {
         "key": "reports",
@@ -7513,11 +7718,225 @@
     ]
   },
   "recent_evaluations": [
-    "text-core-recovery-a-comparison-2026-12-29",
-    "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
-    "nemochonk-nano-ud-b13735-v5-match"
+    "text-core-recovery-b-comparison-2026-12-30",
+    "seven-model-text-core-recovery-2026-12-30",
+    "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30"
   ],
   "events": [
+    {
+      "event_id": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+      "slug": "eval-loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+      "model_id": "loyal-6gb-ptq1-0",
+      "model": "Loyal 6GB 27B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Loyal 6GB 27B: PTQ1_0 on RTX 5070 12 GB / CUDA (Text Core /2)",
+      "profile_id": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30",
+      "profile_name": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA",
+      "date": "2026-12-30",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 5070",
+      "catalog_sections": [
+        "Coding",
+        "Long Context",
+        "Text Core"
+      ],
+      "event_date": "2026-12-30",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/loyal-6gb-ptq1-0/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070"
+      ],
+      "published_date": "2026-12-30",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+      "slug": "eval-atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+      "model_id": "atlantic-lite-4b",
+      "model": "Atlantic Lite 4B 1.0",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Atlantic Lite 4B 1.0: Q4_K_M on RTX 2060 SUPER 8 GB / SM75 CUDA (Text Core /2)",
+      "profile_id": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30",
+      "profile_name": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA",
+      "date": "2026-12-30",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 2060 SUPER",
+      "catalog_sections": [
+        "Coding",
+        "Long Context",
+        "Reasoning",
+        "Text Core"
+      ],
+      "event_date": "2026-12-30",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "NVIDIA GeForce RTX 2060 SUPER",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/atlantic-lite-4b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 2060 SUPER"
+      ],
+      "published_date": "2026-12-30",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+      "slug": "eval-mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+      "model_id": "mistral-small-3.2-24b-instruct-2506",
+      "model": "Mistral Small 3.2 24B Instruct 2506",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Mistral Small 3.2 24B Instruct 2506: Q4_K_M on Radeon AI PRO R9700 32 GB / Vulkan (Text Core /2)",
+      "profile_id": "mistral-small-3.2-24b-instruct-2506-r9700-vulkan-b13735-text2-not-configurable-2026-12-30",
+      "profile_name": "Q4_K_M NOT_CONFIGURABLE: llama.cpp b13735 / Radeon AI PRO R9700 32 GB / Vulkan",
+      "date": "2026-12-30",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Text Core"
+      ],
+      "event_date": "2026-12-30",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/mistral-small-3-2-24b-instruct-2506/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-30",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "text-core-recovery-b-comparison-2026-12-30",
+      "slug": "text-core-recovery-b-comparison-2026-12-30",
+      "model_id": "loyal-6gb-ptq1-0",
+      "model": "Loyal 6GB 27B",
+      "event_type": "follow-up",
+      "event_type_label": "Follow-up evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Recovery B: coding, context and response costs on three GPUs",
+      "profile_id": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30",
+      "profile_name": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA",
+      "date": "2026-12-30",
+      "publication_state": "published",
+      "catalog_gpu": "",
+      "catalog_sections": [],
+      "event_date": "2026-12-30",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": "text-core-recovery-b-comparison-2026-12-30",
+      "related_model_ids": [
+        "atlantic-lite-4b",
+        "mistral-small-3.2-24b-instruct-2506"
+      ],
+      "hardware": "RTX 5070 / CUDA · RTX 2060 SUPER / CUDA · R9700 / Vulkan",
+      "headline": "Loyal passed all three Advanced Coding and Long Context tasks. Atlantic Lite fit in 3.40 GiB sampled baseline occupancy but exhausted one answer budget. Mistral Small missed both structured-output tasks.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/shared-events/text-core-recovery-b-comparison-2026-12-30/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/loyal-6gb-ptq1-0/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070",
+        "RTX 2060 SUPER"
+      ],
+      "published_date": "2026-12-30",
+      "structured_url": "",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "seven-model-text-core-recovery-2026-12-30",
+      "slug": "seven-model-text-core-recovery-2026-12-30",
+      "model_id": "atlantic-lite-4b",
+      "model": "Atlantic Lite 4B 1.0",
+      "event_type": "follow-up",
+      "event_type_label": "Follow-up evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Seven previously blocked local models evaluated through WELP Text Core",
+      "profile_id": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30",
+      "profile_name": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA",
+      "date": "2026-12-30",
+      "publication_state": "published",
+      "catalog_gpu": "",
+      "catalog_sections": [],
+      "event_date": "2026-12-30",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": "seven-model-text-core-recovery-2026-12-30",
+      "related_model_ids": [
+        "affine-i-9b",
+        "smolswarm-9b",
+        "atlantic-27b-1.0",
+        "hermes-4-14b",
+        "loyal-6gb-ptq1-0",
+        "mistral-small-3.2-24b-instruct-2506"
+      ],
+      "hardware": "RTX 5070 / CUDA · RTX 2060 SUPER / CUDA · R9700 / Vulkan",
+      "headline": "Two batches, seven deployments, 20 accepted sections and 459 replayed identities. Text Core separated measured language capability from native-tool compatibility.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/shared-events/seven-model-text-core-recovery-2026-12-30/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/atlantic-lite-4b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070",
+        "RTX 2060 SUPER"
+      ],
+      "published_date": "2026-12-30",
+      "structured_url": "",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
       "slug": "eval-affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",

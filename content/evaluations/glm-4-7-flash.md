@@ -2,7 +2,7 @@
 title = "GLM-4.7-Flash"
 description = "Tested configurations, results, and original evidence for GLM-4.7-Flash."
 template = "lab_model.html"
-weight = 39
+weight = 42
 
 [extra]
 kind = "model"
@@ -483,7 +483,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.01, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 0, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/glm-4.7-flash/profiles/glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/glm-4.7-flash/profiles/glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03/profile.json)
 
 Events on this configuration:
 
@@ -500,7 +500,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/glm-4.7-flash)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/glm-4.7-flash)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-03 Model/Core + Advanced Coding</summary>

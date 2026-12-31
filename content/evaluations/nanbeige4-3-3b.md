@@ -2,7 +2,7 @@
 title = "Nanbeige4.3-3B"
 description = "Tested configurations, results, and original evidence for Nanbeige4.3-3B."
 template = "lab_model.html"
-weight = 13
+weight = 16
 
 [extra]
 kind = "model"
@@ -390,7 +390,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.6, top_k 20, top_p 0.95.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/nanbeige4.3-3b/profiles/nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/nanbeige4.3-3b/profiles/nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16/profile.json)
 
 Events on this configuration:
 
@@ -406,7 +406,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/nanbeige4.3-3b)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/nanbeige4.3-3b)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-16 Model/Core</summary>

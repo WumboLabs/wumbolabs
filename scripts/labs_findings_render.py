@@ -95,6 +95,9 @@ def _runtime_values(runtime: dict[str, Any],
                     profile: dict[str, Any] | None = None) -> tuple[Any, Any]:
     """Read both frozen export schemas before falling back to profile metadata."""
     profile = profile or {}
+    if (runtime.get("version") == "b0-unknown" and profile.get("runtime_family")
+            and profile.get("runtime_version")):
+        return profile["runtime_family"], profile["runtime_version"]
     return (
         runtime.get("engine") or runtime.get("name") or profile.get("runtime_family"),
         runtime.get("version") or runtime.get("tag") or runtime.get("commit")
@@ -947,6 +950,8 @@ def profile_condition(export, profile_id):
 
 def event_conditions(entry, export, profile, fallback):
     """Summarize only this event and its own registry profile."""
+    if entry.get("shared_event_id") and len(event_gpu_labels(entry, export)) > 1:
+        return "Comparison across deployments"
     if is_hosted(export):
         provider = export.get("provider") or {}
         model = export.get("model") or {}
@@ -1601,7 +1606,7 @@ def event_results(entry, export, narrative_body, fmt, opening_chart, model_produ
         f"| Record date | {date} |", "",
         "#### Runtime and hardware", "",
         "| Field | Value |", "|---|---|",
-        f'| Engine | {fmt(_runtime_values(runtime)[0])}'
+        f'| {"Engine build string (unidentified)" if runtime.get("version") == "b0-unknown" else "Engine"} | {fmt(_runtime_values(runtime)[0])}'
         + (f' {_runtime_values(runtime)[1]}' if _runtime_values(runtime)[1] else "") + " |",
     ])
     for key in ("tag", "commit", "build", "backend"):

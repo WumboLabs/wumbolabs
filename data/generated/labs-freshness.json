@@ -2,6 +2,36 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30": {
+      "file": "data/generated/evaluations-exports/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30.json",
+      "sha256": "1fed9508ef5ebeb960bd8aa062dbf117a52c3902eac2e5151675534224be0160",
+      "repo": "WumboLabs/evaluations",
+      "ref": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+      "path": "models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/website-publication.json",
+      "resolved_commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30": {
+      "file": "data/generated/evaluations-exports/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30.json",
+      "sha256": "5d907992c8b6351c03e6395a1f71367f837b0af2b3b3c65a355f7a449eefbe97",
+      "repo": "WumboLabs/evaluations",
+      "ref": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+      "path": "models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30/website-publication.json",
+      "resolved_commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30": {
+      "file": "data/generated/evaluations-exports/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30.json",
+      "sha256": "9478dee8655cddd7ed5c4b2a38b7d12e4ebd45d255db3ef28560148bcc63c069",
+      "repo": "WumboLabs/evaluations",
+      "ref": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+      "path": "models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/website-publication.json",
+      "resolved_commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29": {
       "file": "data/generated/evaluations-exports/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29.json",
       "sha256": "11d0a0d4da4eb18ce99d7bc276f3073e0de50cdf63b08e6bf615e2a0a3a8ead1",
@@ -1021,6 +1051,10 @@
       "campaign": "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2"
     },
     {
+      "slug": "eval-atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+      "campaign": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30"
+    },
+    {
       "slug": "eval-bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
       "campaign": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29"
     },
@@ -1165,6 +1199,10 @@
       "campaign": "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22"
     },
     {
+      "slug": "eval-loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+      "campaign": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30"
+    },
+    {
       "slug": "eval-mellum2-12b-a25b-recharacterization-2026-09-15",
       "campaign": "mellum2-12b-a2.5b-rtx5070-welp-recharacterization-2026-09-15"
     },
@@ -1191,6 +1229,10 @@
     {
       "slug": "eval-ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
       "campaign": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13"
+    },
+    {
+      "slug": "eval-mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+      "campaign": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30"
     },
     {
       "slug": "eval-muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
@@ -1406,6 +1448,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 80,
-  "model_events": 158
+  "models": 83,
+  "model_events": 163
 }

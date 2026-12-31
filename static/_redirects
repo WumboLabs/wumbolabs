@@ -94,3 +94,6 @@
 /labs/smolswarm-9b/ /evaluations/smolswarm-9b/ 301
 /labs/atlantic-27b-1-0/ /evaluations/atlantic-27b-1-0/ 301
 /labs/hermes-4-14b/ /evaluations/hermes-4-14b/ 301
+/labs/loyal-6gb-ptq1-0/ /evaluations/loyal-6gb-ptq1-0/ 301
+/labs/atlantic-lite-4b/ /evaluations/atlantic-lite-4b/ 301
+/labs/mistral-small-3-2-24b-instruct-2506/ /evaluations/mistral-small-3-2-24b-instruct-2506/ 301

@@ -2,7 +2,7 @@
 title = "Atlantic 27B 1.0"
 description = "Tested configurations, results, and original evidence for Atlantic 27B 1.0."
 template = "lab_model.html"
-weight = 2
+weight = 5
 
 [extra]
 kind = "model"
@@ -480,7 +480,7 @@ Configuration: Q4_K_M ON: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan ·
 <div class="evaluation-event-identity">
 <time datetime="2026-12-29">2026-12-29</time>
 <h3><a href="#text-core-recovery-a-comparison-2026-12-29">Text Core Recovery A: four deployments under model-baseline-text/2</a></h3>
-<p class="evaluation-condition">Q4_K_M · RTX 5070 · llama.cpp (Vulkan) b13735</p>
+<p class="evaluation-condition">Comparison across deployments</p>
 <p class="evaluation-condition">Recorded hardware scope: NVIDIA GeForce RTX 5070 / CUDA · AMD Radeon AI PRO R9700 / Vulkan</p>
 </div>
 <div class="evaluation-event-brief">
@@ -490,9 +490,9 @@ Configuration: Q4_K_M ON: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan ·
 </div>
 <div class="evaluation-event-links">
 <a href="https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/shared-events/text-core-recovery-a-comparison-2026-12-29/REPORT.md">Original report</a>
-<a href="https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/affine-i-9b/profiles/affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29/profile.json">Related profile: affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29</a>
-<a href="https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/smolswarm-9b/profiles/smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29/profile.json">Related profile: smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29</a>
-<a href="https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/hermes-4-14b/profiles/hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29/profile.json">Related profile: hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29</a>
+<a href="https://github.com/WumboLabs/evaluations/blob/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/affine-i-9b/profiles/affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29/profile.json">Related profile: affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29</a>
+<a href="https://github.com/WumboLabs/evaluations/blob/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/smolswarm-9b/profiles/smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29/profile.json">Related profile: smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29</a>
+<a href="https://github.com/WumboLabs/evaluations/blob/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/hermes-4-14b/profiles/hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29/profile.json">Related profile: hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29</a>
 </div>
 </div>
 
@@ -602,7 +602,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 0.2, top_k 20, top_p 0.95.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/atlantic-27b-1.0/profiles/atlantic-27b-1.0-r9700-vulkan-b13735-text2-on-2026-12-29/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/atlantic-27b-1.0/profiles/atlantic-27b-1.0-r9700-vulkan-b13735-text2-on-2026-12-29/profile.json)
 
 Events on this configuration:
 
@@ -620,7 +620,7 @@ Events on this configuration:
 - Deployment topology (as recorded): One 16,384-position slot; 34/34 GPU layers; FP16 K/V; FlashAttention; reasoning ON; text only; no speculative decoding.
 - Artifact (as recorded): ggufvault/Affine-I-9B-GGUF; revision 2a758b82360ac2be6282dec0d53aeac972b7dd44; 6435907520 bytes; SHA-256 a0144a66cc2de0ffba4d6c6c6bb7c496b44ca64ae8850c54452edd7a3b686705
 - Runtime (as recorded): llama.cpp (CUDA) b13810-2bbde6cd123cb9e344cb7fe4f58746c7f28a204d.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/affine-i-9b/profiles/affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/affine-i-9b/profiles/affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29/profile.json)
 
 Events on this configuration:
 
@@ -637,7 +637,7 @@ Events on this configuration:
 - Deployment topology (as recorded): One 16,384-position slot; 33/33 GPU layers; FP16 K/V; FlashAttention; reasoning OFF; text only; no speculative decoding.
 - Artifact (as recorded): HuggingFaceSwarms/SmolSwarm-9B-GGUF; revision 610fb7db8056e97f54ee9ade9e97d038504cda4b; 5680522464 bytes; SHA-256 325e01002d8832098c6ef927afe2831ef1dc217112c166993389a0975ed84a10
 - Runtime (as recorded): llama.cpp (CUDA) b13810-2bbde6cd123cb9e344cb7fe4f58746c7f28a204d.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/smolswarm-9b/profiles/smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/smolswarm-9b/profiles/smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29/profile.json)
 
 Events on this configuration:
 
@@ -654,7 +654,7 @@ Events on this configuration:
 - Deployment topology (as recorded): One 16,384-position slot; 41/41 GPU layers; FP16 K/V; FlashAttention; reasoning OFF; text only; no speculative decoding.
 - Artifact (as recorded): bartowski/NousResearch_Hermes-4-14B-GGUF; revision 0693c8f45031215d6734406947e6b43d1b3ee0de; 9001753536 bytes; SHA-256 7ad9be1e446e3da0c149fdf55284c90be666d3e13c6e2581587853f4f9538073
 - Runtime (as recorded): llama.cpp (Vulkan) b13735-fd36a77cf9f29abaabf0ab43dbd0667110077e15.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/hermes-4-14b/profiles/hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/hermes-4-14b/profiles/hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29/profile.json)
 
 Events on this configuration:
 
@@ -670,7 +670,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/atlantic-27b-1.0)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/74ec9ce1b29021ce48d98f5acab7692be63874c4/models/atlantic-27b-1.0)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-29 Advanced Long Context + Advanced Reasoning + Text Core + Advanced Coding</summary>
@@ -699,3 +699,9 @@ Acceptance records, source pins and provenance for the results above.
 <p><small>Historical publication provenance note (as recorded): Text Core /2, Advanced Coding /2, Advanced Reasoning /1, and Advanced Long Context /1 only (corrected -r2 campaign).</small></p>
 
 </details>
+
+## Shared comparison events
+
+This model appears in shared multi-model comparisons. Each report is stored once in WumboLabs/evaluations/shared-events/; the model's measured entries remain attributed to the same historical event:
+
+- [Seven previously blocked local models evaluated through WELP Text Core (2026-12-30)](/evaluations/atlantic-lite-4b#seven-model-text-core-recovery-2026-12-30): Atlantic 27B 1.0: 55/58 Text Core; 3/3 Advanced Coding. [Canonical evidence / full report](https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/shared-events/seven-model-text-core-recovery-2026-12-30/REPORT.md)

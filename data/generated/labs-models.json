@@ -3,6 +3,33 @@
   "generated_by": "scripts/sync_labs.py (model-centric) from data/labs-registry.json",
   "models": [
     {
+      "model_id": "atlantic-lite-4b",
+      "display_name": "Atlantic Lite 4B 1.0",
+      "page": "/evaluations/atlantic-lite-4b/",
+      "classification": null,
+      "profile_count": 7,
+      "event_count": 2,
+      "latest_evidence_date": "2026-12-30"
+    },
+    {
+      "model_id": "loyal-6gb-ptq1-0",
+      "display_name": "Loyal 6GB 27B",
+      "page": "/evaluations/loyal-6gb-ptq1-0/",
+      "classification": null,
+      "profile_count": 3,
+      "event_count": 2,
+      "latest_evidence_date": "2026-12-30"
+    },
+    {
+      "model_id": "mistral-small-3.2-24b-instruct-2506",
+      "display_name": "Mistral Small 3.2 24B Instruct 2506",
+      "page": "/evaluations/mistral-small-3-2-24b-instruct-2506/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-30"
+    },
+    {
       "model_id": "affine-i-9b",
       "display_name": "Affine-I-9B",
       "page": "/evaluations/affine-i-9b/",
