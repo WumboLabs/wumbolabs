@@ -2,7 +2,7 @@
 title = "Mistral 5 Nano Preview (GSQ-RCO)"
 description = "Tested configurations, results, and original evidence for Mistral 5 Nano Preview (GSQ-RCO)."
 template = "lab_model.html"
-weight = 4
+weight = 8
 
 [extra]
 kind = "model"
@@ -435,7 +435,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.005, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 40, top_p 1.0.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/nemochonk-nano-gsq-rco/profiles/nemochonk-nano-gsq-rco-r9700-vulkan-on-2026-12-27/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/nemochonk-nano-gsq-rco/profiles/nemochonk-nano-gsq-rco-r9700-vulkan-on-2026-12-27/profile.json)
 
 Events on this configuration:
 
@@ -451,7 +451,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/nemochonk-nano-gsq-rco)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/nemochonk-nano-gsq-rco)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-27 Advanced Tool Use + Model/Core + Advanced Coding</summary>

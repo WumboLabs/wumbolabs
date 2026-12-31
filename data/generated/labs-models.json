@@ -3,6 +3,33 @@
   "generated_by": "scripts/sync_labs.py (model-centric) from data/labs-registry.json",
   "models": [
     {
+      "model_id": "affine-i-9b",
+      "display_name": "Affine-I-9B",
+      "page": "/evaluations/affine-i-9b/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-29"
+    },
+    {
+      "model_id": "atlantic-27b-1.0",
+      "display_name": "Atlantic 27B 1.0",
+      "page": "/evaluations/atlantic-27b-1-0/",
+      "classification": null,
+      "profile_count": 4,
+      "event_count": 2,
+      "latest_evidence_date": "2026-12-29"
+    },
+    {
+      "model_id": "hermes-4-14b",
+      "display_name": "Hermes 4 14B",
+      "page": "/evaluations/hermes-4-14b/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-29"
+    },
+    {
       "model_id": "nemochonk-nano-95b-a7b-preview",
       "display_name": "Mistral 5 Nano Preview",
       "page": "/evaluations/nemochonk-nano-95b-a7b-preview/",
@@ -24,6 +51,15 @@
       "model_id": "nemotron-3.5-bolt-e4b-artemis",
       "display_name": "Nemotron 3.5 Bolt E4B Artemis",
       "page": "/evaluations/nemotron-3-5-bolt-e4b-artemis/",
+      "classification": null,
+      "profile_count": 1,
+      "event_count": 1,
+      "latest_evidence_date": "2026-12-29"
+    },
+    {
+      "model_id": "smolswarm-9b",
+      "display_name": "SmolSwarm-9B",
+      "page": "/evaluations/smolswarm-9b/",
       "classification": null,
       "profile_count": 1,
       "event_count": 1,

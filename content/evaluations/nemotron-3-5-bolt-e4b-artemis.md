@@ -2,7 +2,7 @@
 title = "Nemotron 3.5 Bolt E4B Artemis"
 description = "Tested configurations, results, and original evidence for Nemotron 3.5 Bolt E4B Artemis."
 template = "lab_model.html"
-weight = 3
+weight = 6
 
 [extra]
 kind = "model"
@@ -463,7 +463,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): min_p 0.0, presence_penalty 0.0, repeat_penalty 1.0, seed 42, temperature 1.0, top_k 0, top_p 0.95.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/nemotron-3.5-bolt-e4b-artemis/profiles/nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/nemotron-3.5-bolt-e4b-artemis/profiles/nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29/profile.json)
 
 Events on this configuration:
 
@@ -479,7 +479,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/nemotron-3.5-bolt-e4b-artemis)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/nemotron-3.5-bolt-e4b-artemis)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-29 Text Core + Advanced Coding</summary>

@@ -264,9 +264,144 @@
     },
     "nemochonk-nano-gsq-rco": {
       "AI PRO R9700": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19"
+    },
+    "affine-i-9b": {
+      "RTX 5070": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29"
+    },
+    "smolswarm-9b": {
+      "RTX 5070": "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29"
+    },
+    "atlantic-27b-1.0": {
+      "RTX 5070": "text-core-recovery-a-comparison-2026-12-29",
+      "AI PRO R9700": "text-core-recovery-a-comparison-2026-12-29"
+    },
+    "hermes-4-14b": {
+      "AI PRO R9700": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29"
     }
   },
   "model_resources": {
+    "atlantic-27b-1.0": [
+      {
+        "key": "reports",
+        "label": "Original reports",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/shared-events/text-core-recovery-a-comparison-2026-12-29/REPORT.md",
+            "label": "Original report",
+            "event": "Text Core Recovery A: four deployments under model-baseline-text/2",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070",
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/atlantic-27b-1.0/events/atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2/REPORT.md",
+            "label": "Original report",
+            "event": "Atlantic 27B 1.0: Q4_K_M on R9700 Vulkan (Text Core /2, -r2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/atlantic-27b-1.0/events/atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Atlantic 27B 1.0: Q4_K_M on R9700 Vulkan (Text Core /2, -r2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citations",
+        "links": [
+          {
+            "url": "#text-core-recovery-a-comparison-2026-12-29-citation",
+            "label": "Cite this event",
+            "event": "Text Core Recovery A: four deployments under model-baseline-text/2",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070",
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan"
+          },
+          {
+            "url": "#atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2-citation",
+            "label": "Cite this event",
+            "event": "Atlantic 27B 1.0: Q4_K_M on R9700 Vulkan (Text Core /2, -r2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      }
+    ],
+    "smolswarm-9b": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md",
+            "label": "Original report",
+            "event": "SmolSwarm-9B: Q4_K_M on RTX 5070 (Text Core /2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "SmolSwarm-9B: Q4_K_M on RTX 5070 (Text Core /2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29-citation",
+            "label": "Cite this event",
+            "event": "SmolSwarm-9B: Q4_K_M on RTX 5070 (Text Core /2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      }
+    ],
     "nemochonk-nano-95b-a7b-preview": [
       {
         "key": "reports",
@@ -389,6 +524,56 @@
               "AI PRO R9700"
             ],
             "configuration": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      }
+    ],
+    "hermes-4-14b": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/REPORT.md",
+            "label": "Original report",
+            "event": "Hermes 4 14B: Q4_K_M on R9700 Vulkan (Text Core /2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M OFF: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Hermes 4 14B: Q4_K_M on R9700 Vulkan (Text Core /2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M OFF: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29-citation",
+            "label": "Cite this event",
+            "event": "Hermes 4 14B: Q4_K_M on R9700 Vulkan (Text Core /2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "AI PRO R9700"
+            ],
+            "configuration": "Q4_K_M OFF: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan"
           }
         ]
       }
@@ -591,6 +776,56 @@
               "RTX 5070"
             ],
             "configuration": "TurinTech Artemis Q3_K_XL OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      }
+    ],
+    "affine-i-9b": [
+      {
+        "key": "reports",
+        "label": "Original report",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md",
+            "label": "Original report",
+            "event": "Affine-I-9B: Q4_K_M on RTX 5070 (Text Core /2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "data",
+        "label": "Source data",
+        "links": [
+          {
+            "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/website-publication.json",
+            "label": "Structured evidence (JSON)",
+            "event": "Affine-I-9B: Q4_K_M on RTX 5070 (Text Core /2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
+          }
+        ]
+      },
+      {
+        "key": "citations",
+        "label": "Citation",
+        "links": [
+          {
+            "url": "#affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29-citation",
+            "label": "Cite this event",
+            "event": "Affine-I-9B: Q4_K_M on RTX 5070 (Text Core /2)",
+            "date": "2026-12-29",
+            "gpu_labels": [
+              "RTX 5070"
+            ],
+            "configuration": "Q4_K_M ON: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA"
           }
         ]
       }
@@ -7278,11 +7513,221 @@
     ]
   },
   "recent_evaluations": [
-    "nemochonk-nano-ud-b13735-v5-match",
-    "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
-    "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29"
+    "text-core-recovery-a-comparison-2026-12-29",
+    "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "nemochonk-nano-ud-b13735-v5-match"
   ],
   "events": [
+    {
+      "event_id": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+      "slug": "eval-affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+      "model_id": "affine-i-9b",
+      "model": "Affine-I-9B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Affine-I-9B: Q4_K_M on RTX 5070 (Text Core /2)",
+      "profile_id": "affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29",
+      "profile_name": "Q4_K_M ON: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+      "date": "2026-12-30",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 5070",
+      "catalog_sections": [
+        "Coding",
+        "Reasoning",
+        "Text Core"
+      ],
+      "event_date": "2026-12-29",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/affine-i-9b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070"
+      ],
+      "published_date": "2026-12-30",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+      "slug": "eval-smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+      "model_id": "smolswarm-9b",
+      "model": "SmolSwarm-9B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "SmolSwarm-9B: Q4_K_M on RTX 5070 (Text Core /2)",
+      "profile_id": "smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+      "profile_name": "Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+      "date": "2026-12-30",
+      "publication_state": "published",
+      "catalog_gpu": "RTX 5070",
+      "catalog_sections": [
+        "Coding",
+        "Text Core"
+      ],
+      "event_date": "2026-12-29",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "NVIDIA GeForce RTX 5070",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/smolswarm-9b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070"
+      ],
+      "published_date": "2026-12-30",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
+      "slug": "eval-atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
+      "model_id": "atlantic-27b-1.0",
+      "model": "Atlantic 27B 1.0",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Atlantic 27B 1.0: Q4_K_M on R9700 Vulkan (Text Core /2, -r2)",
+      "profile_id": "atlantic-27b-1.0-r9700-vulkan-b13735-text2-on-2026-12-29",
+      "profile_name": "Q4_K_M ON: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-30",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Long Context",
+        "Reasoning",
+        "Text Core"
+      ],
+      "event_date": "2026-12-29",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/atlantic-27b-1.0/events/atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/atlantic-27b-1-0/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-30",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/atlantic-27b-1.0/events/atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+      "slug": "eval-hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+      "model_id": "hermes-4-14b",
+      "model": "Hermes 4 14B",
+      "event_type": "welp-recharacterization",
+      "event_type_label": "WELP evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Hermes 4 14B: Q4_K_M on R9700 Vulkan (Text Core /2)",
+      "profile_id": "hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29",
+      "profile_name": "Q4_K_M OFF: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-30",
+      "publication_state": "published",
+      "catalog_gpu": "AI PRO R9700",
+      "catalog_sections": [
+        "Coding",
+        "Text Core"
+      ],
+      "event_date": "2026-12-29",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": null,
+      "related_model_ids": null,
+      "hardware": "AMD Radeon AI PRO R9700",
+      "headline": "Finalized configuration-specific WELP sections with original negative and limited outcomes retained. No composite model score, public release or operational activation is implied.",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/hermes-4-14b/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-30",
+      "structured_url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/website-publication.json",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
+    {
+      "event_id": "text-core-recovery-a-comparison-2026-12-29",
+      "slug": "text-core-recovery-a-comparison-2026-12-29",
+      "model_id": "atlantic-27b-1.0",
+      "model": "Atlantic 27B 1.0",
+      "event_type": "follow-up",
+      "event_type_label": "Follow-up evaluation",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_title": "Text Core Recovery A: four deployments under model-baseline-text/2",
+      "profile_id": "atlantic-27b-1.0-r9700-vulkan-b13735-text2-on-2026-12-29",
+      "profile_name": "Q4_K_M ON: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan",
+      "date": "2026-12-30",
+      "publication_state": "published",
+      "catalog_gpu": "",
+      "catalog_sections": [],
+      "event_date": "2026-12-29",
+      "status": "NOT_ASSIGNED",
+      "evidence_maturity": "CURRENT_WELP",
+      "shared_event_id": "text-core-recovery-a-comparison-2026-12-29",
+      "related_model_ids": [
+        "affine-i-9b",
+        "smolswarm-9b",
+        "hermes-4-14b"
+      ],
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA · AMD Radeon AI PRO R9700 / Vulkan",
+      "headline": "Atlantic 27B 1.0 led at 55/58 Text Core /2 (3/3 Coding, 3/3 Reasoning, 2/3 Long Context). Affine-I-9B passed 49/58 (3/3 Reasoning), SmolSwarm-9B 46/58, and Hermes 4 14B 39/58 (3/3 Coding).",
+      "evidence_url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/shared-events/text-core-recovery-a-comparison-2026-12-29/REPORT.md",
+      "evidence_state": "published",
+      "model_url": "/evaluations/atlantic-27b-1-0/",
+      "report_page": null,
+      "public_evidence": true,
+      "is_localmaxxing": false,
+      "gpu_labels": [
+        "RTX 5070",
+        "AI PRO R9700"
+      ],
+      "published_date": "2026-12-30",
+      "structured_url": "",
+      "long_report_url": "",
+      "artifacts": [],
+      "result_url": "",
+      "workload": ""
+    },
     {
       "event_id": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
       "slug": "eval-bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",

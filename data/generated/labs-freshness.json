@@ -2,6 +2,46 @@
   "version": 2,
   "generated_by": "scripts/sync_labs.py (model-centric)",
   "source_identities": {
+    "eval-affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29": {
+      "file": "data/generated/evaluations-exports/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29.json",
+      "sha256": "11d0a0d4da4eb18ce99d7bc276f3073e0de50cdf63b08e6bf615e2a0a3a8ead1",
+      "repo": "WumboLabs/evaluations",
+      "ref": "60b91729d8235b1a83f35592d1caee3882321523",
+      "path": "models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/website-publication.json",
+      "resolved_commit": "60b91729d8235b1a83f35592d1caee3882321523",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/60b91729d8235b1a83f35592d1caee3882321523/models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29": {
+      "file": "data/generated/evaluations-exports/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29.json",
+      "sha256": "5729835335e0fd1ff6ad47fa1361ddcd530ec8e8f640eb3b01e27e5b81839f31",
+      "repo": "WumboLabs/evaluations",
+      "ref": "60b91729d8235b1a83f35592d1caee3882321523",
+      "path": "models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/website-publication.json",
+      "resolved_commit": "60b91729d8235b1a83f35592d1caee3882321523",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/60b91729d8235b1a83f35592d1caee3882321523/models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2": {
+      "file": "data/generated/evaluations-exports/atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2.json",
+      "sha256": "6edf6b9cc0b2f49cf58f027d9cf2700c73d29b7f65ba0004fa9b12f9693e1e3c",
+      "repo": "WumboLabs/evaluations",
+      "ref": "60b91729d8235b1a83f35592d1caee3882321523",
+      "path": "models/atlantic-27b-1.0/events/atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2/website-publication.json",
+      "resolved_commit": "60b91729d8235b1a83f35592d1caee3882321523",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/60b91729d8235b1a83f35592d1caee3882321523/models/atlantic-27b-1.0/events/atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2/website-publication.json",
+      "kind": "repository-cache"
+    },
+    "eval-hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29": {
+      "file": "data/generated/evaluations-exports/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29.json",
+      "sha256": "b115ac5a92bd94f8a827d8333d1d4a962f02cdb53e010ebcb6a2a782ea421029",
+      "repo": "WumboLabs/evaluations",
+      "ref": "60b91729d8235b1a83f35592d1caee3882321523",
+      "path": "models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/website-publication.json",
+      "resolved_commit": "60b91729d8235b1a83f35592d1caee3882321523",
+      "url": "https://raw.githubusercontent.com/WumboLabs/evaluations/60b91729d8235b1a83f35592d1caee3882321523/models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/website-publication.json",
+      "kind": "repository-cache"
+    },
     "eval-bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29": {
       "file": "data/generated/evaluations-exports/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29.json",
       "sha256": "169d572316d25a60a52a556d63f02e9f757893294696e64c194ac8d1a195a510",
@@ -965,12 +1005,20 @@
   },
   "latest_represented_campaigns": [
     {
+      "slug": "eval-affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+      "campaign": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29"
+    },
+    {
       "slug": "eval-aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
       "campaign": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05"
     },
     {
       "slug": "eval-arete-27b-r9700-vulkan-batch07-2026-12-03",
       "campaign": "arete-27b-r9700-vulkan-batch07-2026-12-03"
+    },
+    {
+      "slug": "eval-atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
+      "campaign": "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2"
     },
     {
       "slug": "eval-bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
@@ -1051,6 +1099,10 @@
     {
       "slug": "eval-granite-42-8b-rtx5070-welp-context-completion-20260924",
       "campaign": "granite-4.2-8b-rtx5070-welp-context-outcome-completion-2026-09-24"
+    },
+    {
+      "slug": "eval-hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+      "campaign": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29"
     },
     {
       "slug": "eval-inkling-2-mini-maya-r9700-association-2026-12-23",
@@ -1309,6 +1361,10 @@
       "campaign": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05"
     },
     {
+      "slug": "eval-smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+      "campaign": "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29"
+    },
+    {
       "slug": "eval-spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
       "campaign": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28"
     },
@@ -1350,6 +1406,6 @@
     }
   ],
   "pending_public_evidence": [],
-  "models": 76,
-  "model_events": 153
+  "models": 80,
+  "model_events": 158
 }

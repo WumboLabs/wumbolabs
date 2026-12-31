@@ -2,7 +2,7 @@
 title = "Ling-3.2-Air"
 description = "Tested configurations, results, and original evidence for Ling-3.2-Air."
 template = "lab_model.html"
-weight = 5
+weight = 9
 
 [extra]
 kind = "model"
@@ -754,7 +754,7 @@ Expand a configuration to see its settings and related events.
 - Sampling (as recorded): seed 42, temperature 0.0, top_p 0.95.
 - Reasoning arm: OFF.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/ling-3.2-air/profiles/ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/ling-3.2-air/profiles/ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22/profile.json)
 
 Events on this configuration:
 
@@ -777,7 +777,7 @@ Events on this configuration:
 - Sampling (as recorded): seed 42, temperature 0.0, top_p 1.0.
 - Reasoning arm: ON.
 - Configured capacity: 16,384 tokens.
-- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/ling-3.2-air/profiles/ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25/profile.json)
+- [Profile Metadata](https://github.com/WumboLabs/evaluations/blob/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/ling-3.2-air/profiles/ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25/profile.json)
 
 Events on this configuration:
 
@@ -793,7 +793,7 @@ Events on this configuration:
 
 Acceptance records, source pins and provenance for the results above.
 
-[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c64af0410f2a8a5439a2e284227e60bf50b8c4a8/models/ling-3.2-air)
+[Model evidence tree (GitHub)](https://github.com/WumboLabs/evaluations/tree/c5ee46d2dffec9c2c53a0c685c6d52cf89148eda/models/ling-3.2-air)
 
 <details class="lab-findings-provenance">
 <summary>Event provenance: 2026-12-25 Advanced Reasoning + Advanced Tool Use + Model/Core + Advanced Coding</summary>
